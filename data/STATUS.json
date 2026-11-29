@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T03:01:31.953163+08:00",
+  "updated_at": "2026-11-29T08:44:46.332351+08:00",
   "latest_commit": "451df6e",
   "data_files_defaults": "data_files 沒寫 source＝通用解析（讀 generated_at）；沒寫 detail＝無補充說明",
   "data_files": [
@@ -20,7 +20,7 @@
       "path": "data/audit_report.json",
       "generated_at": "2026-11-28T07:35:04.112615+08:00",
       "records": 75,
-      "status": "ok"
+      "status": "stale"
     },
     {
       "path": "data/auto_heartbeat.json",
@@ -138,15 +138,15 @@
     },
     {
       "path": "data/events.json",
-      "generated_at": "2026-11-28T22:18:49.924005+08:00",
-      "records": 16062,
+      "generated_at": "2026-11-29T05:48:31.033294+08:00",
+      "records": 16111,
       "source": "通用解析（讀 fetched_at）",
       "status": "ok"
     },
     {
       "path": "data/events_search.json",
-      "generated_at": "2026-11-28T22:18:49.924005+08:00",
-      "records": 16062,
+      "generated_at": "2026-11-29T05:48:31.033294+08:00",
+      "records": 16111,
       "source": "通用解析（讀 top.fetched_at）",
       "status": "ok"
     },
@@ -253,8 +253,8 @@
     },
     {
       "path": "data/ir_events.json",
-      "generated_at": "2026-11-28T22:18:49.924005+08:00",
-      "records": 824,
+      "generated_at": "2026-11-29T05:48:31.033294+08:00",
+      "records": 831,
       "source": "通用解析（讀 fetched_at）",
       "status": "ok"
     },
@@ -263,7 +263,7 @@
       "generated_at": "2026-11-28T07:35:02.941142+08:00",
       "records": 2970,
       "source": "通用解析（讀 meta.generated_at）",
-      "status": "ok"
+      "status": "stale"
     },
     {
       "path": "data/live_endpoints.json",
@@ -318,22 +318,22 @@
     },
     {
       "path": "data/news.json",
-      "generated_at": "2026-11-28T22:18:49.924005+08:00",
+      "generated_at": "2026-11-29T05:48:31.033294+08:00",
       "records": 300,
       "source": "通用解析（讀 fetched_at）",
       "status": "ok"
     },
     {
       "path": "data/news_evidence.json",
-      "generated_at": "2026-11-28T22:26:44.662425+08:00",
-      "records": 90765,
+      "generated_at": "2026-11-29T05:55:30.470924+08:00",
+      "records": 90965,
       "source": "通用解析（讀 meta.generated_at）",
       "status": "ok"
     },
     {
       "path": "data/news_urls.json",
-      "generated_at": "2026-11-28T22:20:03.338022+08:00",
-      "records": 105451,
+      "generated_at": "2026-11-29T05:48:49.463248+08:00",
+      "records": 105509,
       "source": "通用解析（讀 meta.generated_at）",
       "status": "ok"
     },
@@ -657,7 +657,7 @@
     },
     {
       "path": "data/smoke_cloud.json",
-      "generated_at": "2026-11-28T01:40:16.483000+00:00",
+      "generated_at": "2026-11-28T23:58:38.044000+00:00",
       "records": 2,
       "status": "ok"
     },
@@ -670,9 +670,9 @@
     },
     {
       "path": "data/status_lite.json",
-      "generated_at": "2026-11-28T11:00:34+00:00",
+      "generated_at": "2026-11-28T19:01:33+00:00",
       "records": 1,
-      "status": "stale"
+      "status": "ok"
     },
     {
       "path": "data/stock_detail.json",
@@ -753,7 +753,7 @@
     },
     {
       "path": "data/themes.json",
-      "generated_at": "2026-11-28T22:26:53.383125+08:00",
+      "generated_at": "2026-11-29T05:55:39.285766+08:00",
       "records": 210,
       "source": "通用解析（讀 meta.generated_at）",
       "status": "ok"
@@ -969,7 +969,7 @@
     }
   ],
   "schedule_health": {
-    "checked_at": "2026-11-29T03:01:31+08:00",
+    "checked_at": "2026-11-29T08:44:46+08:00",
     "any_overdue": true,
     "overdue_names": [
       "台股逐筆tick（本機Shioaji）",
@@ -1095,8 +1095,8 @@
     "status": "ok",
     "reason": "在 GitHub Actions runner 上執行，沒有本機產出檔",
     "note": "在沒有本機產出檔的環境（例如 GitHub Actions runner）跑這支時，這一段必然取不到值，屬預期行為，不是故障。本機管線新鮮度請看本機產生的版本或 data/audit_report.json 的 local_task_health。",
-    "status_checked_at": "2026-11-28T19:01:31.953163+00:00",
-    "status_age_hours": 15.4
+    "status_checked_at": "2026-11-29T00:44:46.332351+00:00",
+    "status_age_hours": 21.1
   },
   "adjustment_anomaly_warnings": {
     "n_warnings": 7032,
@@ -1496,14 +1496,14 @@
   "any_overdue": true,
   "updated_by": "scripts/check_local_schedule_heartbeat.py（local_schedule_watchdog.yml 每 30 分鐘）",
   "local_schedule_heartbeat": {
-    "checked_at": "2026-11-28T19:01:31.855157+00:00",
+    "checked_at": "2026-11-29T00:44:46.183225+00:00",
     "stall_threshold_minutes": 60,
     "track_stall_threshold_minutes": 360,
     "tracks": {
       "devqueue": {
         "last_commit_sha": "bcd81b020531617bbdb1e0a77d5b924f3dc0d522",
         "last_commit_at": "2026-11-11T14:58:45+00:00",
-        "minutes_since": 24722.8,
+        "minutes_since": 25066.0,
         "track_stalled": true
       },
       "marathon": {
@@ -1521,7 +1521,7 @@
       "connectivity": {
         "last_commit_sha": "b021862fef6784712c553627def7ef0a66b15e2a",
         "last_commit_at": "2026-11-11T17:12:15+00:00",
-        "minutes_since": 24589.3,
+        "minutes_since": 24932.5,
         "track_stalled": true
       },
       "market_catchup": {
@@ -1533,7 +1533,7 @@
     },
     "claude_auth": {
       "overall_status": "STALLED_3H",
-      "detail": "devqueue:STALLED_3H(412.05h)",
+      "detail": "devqueue:STALLED_3H(417.77h)",
       "launchers": {
         "devqueue": {
           "status": "STALLED_3H",
@@ -1542,7 +1542,7 @@
           "last_cycle_id": "20261111-223102",
           "last_attempt_at": "2026-11-11T22:58:43+08:00",
           "last_ok_at": "2026-11-11T22:13:57+08:00",
-          "hours_since_last_attempt": 412.05
+          "hours_since_last_attempt": 417.77
         },
         "marathon": {
           "status": "STALLED_3H",
@@ -1551,7 +1551,7 @@
           "last_cycle_id": "20261020-191357",
           "last_attempt_at": "2026-10-20T19:15:45+08:00",
           "last_ok_at": "2026-10-20T19:15:45+08:00",
-          "hours_since_last_attempt": 943.76
+          "hours_since_last_attempt": 949.48
         },
         "hypothesis_queue": {
           "status": "STALLED_3H",
@@ -1560,17 +1560,17 @@
           "last_cycle_id": "2026-10-20 19:25:14",
           "last_attempt_at": "2026-10-20T19:25:15+08:00",
           "last_ok_at": "2026-10-20T19:25:15+08:00",
-          "hours_since_last_attempt": 943.6
+          "hours_since_last_attempt": 949.33
         }
       },
-      "checked_at": "2026-11-28T19:01:31.855157+00:00"
+      "checked_at": "2026-11-29T00:44:46.183225+00:00"
     },
     "ibkr_quotes": {
       "last_commit_sha": null,
       "last_commit_at": null,
       "minutes_since": null,
       "file_fetched_at": "2026-10-18T11:01:05.500839+08:00",
-      "file_minutes_since": 60000.4,
+      "file_minutes_since": 60343.7,
       "note": "只記錄不判定停擺——盤外時段與IBKR Gateway每週人工登入空窗都會讓這個數字變大，那是預期行為不是故障，見本檔案docstring。2026-10-01【先.六-三】起IBKR排程盤中最多每30分鐘才commit一次（commit洪水修法），所以minutes_since在盤中落在30分鐘內是正常；file_fetched_at是已commit的quotes_ibkr.json內的抓取時間，同樣只記錄、不得拿來當停擺判定（停擺判定只看三軌）"
     },
     "stalled": true,
@@ -1582,10 +1582,10 @@
       "market_catchup"
     ],
     "judged_by": "any_of_local_heartbeats",
-    "stall_minutes": 24589.3,
+    "stall_minutes": 24932.5,
     "note": "本機排程最後活動時間；2026-09-27【乾.三主體第八點】裁示改為「DevQueue／Marathon／Hypothesis-queue三軌任一有新鮮心跳（≤60分鐘）即視為本機整體存活」（取代原本只看DevQueue單一訊號的版本，因為DevQueue的既有碰撞防護機制在互動視窗長時間編輯檔案時會正確YIELD但不留心跳，容易誤判——詳見PENDING_QUEUE.md查.一條目的根因分析）。個別軌道超過360分鐘另外標記track_stalled警告，不影響本機整體存活的判定，但值得單獨留意。偵測放在雲端是因為本機push被卡住時無法自己通知任何人。"
   },
-  "data_files_checked_at": "2026-11-29T03:01:31.953163+08:00",
+  "data_files_checked_at": "2026-11-29T08:44:46.332351+08:00",
   "orphan_processes": {
     "count": 0,
     "total_private_mb": 0,
