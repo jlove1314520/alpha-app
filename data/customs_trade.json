@@ -1,9 +1,11 @@
 {
-  "fetched_at": "2026-11-28T03:35:10+00:00",
+  "fetched_at": "2026-11-30T15:58:58+00:00",
   "source": "財政部關務署官方開放資料（data.gov.tw #6053，海關進出口貿易統計），免金鑰",
   "unit": "新臺幣千元",
   "note": "官方每月更新，資料通常落後1個月；出入超=出口總值-進口總值，正值為貿易順差、負值為逆差",
-  "errors": [],
+  "errors": [
+    "customs_trade: HTTPSConnectionPool(host='opendata.customs.gov.tw', port=443): Max retries exceeded with url: /data/6053/csv.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='opendata.customs.gov.tw', port=443) at 0x7c97c0b97b00>, 'Connection to opendata.customs.gov.tw timed out. (connect timeout=20)'))"
+  ],
   "latest": {
     "date": "2026-09",
     "export_total": 2771747986.0,
@@ -15,5 +17,7 @@
     "export_yoy_pct": 68.16,
     "import_yoy_pct": 58.47
   },
-  "history_months": 153
+  "history_months": 153,
+  "kept_previous_latest": true,
+  "previous_fetched_at": "2026-11-28T03:35:10+00:00"
 }
