@@ -33,7 +33,7 @@
       "generated_at": "2026-09-29T23:33:27.123025+08:00"
     },
     "official_industry_2026_10_13": {
-      "applied_at": "2026-11-24T10:23:31+08:00",
+      "applied_at": "2026-12-01T13:55:50+08:00",
       "sources": [
         "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
         "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O",
@@ -43,16 +43,16 @@
       "note": "官方清單內的上市／上櫃／興櫃公司 industry 改用官方產業別代碼對應名稱；清單外（ETF 等）維持原值。腳本 scripts/apply_official_industry.py。",
       "counts": {
         "twse_t187ap03_L": 1098,
-        "tpex_t187ap03_O": 898,
-        "tpex_t187ap03_R": 375,
-        "added_company": 2,
-        "changed": 2
+        "tpex_t187ap03_O": 899,
+        "tpex_t187ap03_R": 377,
+        "added_company": 3,
+        "changed": 3
       },
       "unknown_codes": {},
       "code_name_conflicts": {},
       "ambiguity_before": {
         "label_differs_from_official": 0,
-        "missing": 2,
+        "missing": 3,
         "codes_with_multiple_spellings": 0,
         "extra_spellings": 0,
         "examples": {}
@@ -6090,7 +6090,7 @@
       "official_domain": "horngyu.com",
       "official_website_source": "tpex_R",
       "industry_code": "05",
-      "industry_source": "tpex_t187ap03_R"
+      "industry_source": "tpex_t187ap03_O"
     },
     "7870": {
       "name": "聯剛科技",
@@ -24521,6 +24521,24 @@
       "name": "璦司柏",
       "industry": "通信網路業",
       "industry_code": "27",
+      "industry_source": "tpex_t187ap03_R"
+    },
+    "6623": {
+      "name": "施吉生技",
+      "industry": "生技醫療",
+      "industry_code": "22",
+      "industry_source": "tpex_t187ap03_R"
+    },
+    "7972": {
+      "name": "三福生醫",
+      "industry": "生技醫療",
+      "industry_code": "22",
+      "industry_source": "tpex_t187ap03_R"
+    },
+    "7973": {
+      "name": "數位至匯",
+      "industry": "數位雲端",
+      "industry_code": "36",
       "industry_source": "tpex_t187ap03_R"
     }
   }
