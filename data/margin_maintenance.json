@@ -1,21 +1,5 @@
 [
   {
-    "date": "2026-09-02",
-    "finmind_margin_money_date": "2026-09-02",
-    "collateral_value": 1113537766150,
-    "margin_money": 585675285000,
-    "matched_stocks": 1232,
-    "ratio_pct": null,
-    "data_incomplete": true,
-    "incomplete_reason": "分子取自紀錄日 2026-09-03 的資料、分母為 2026-09-02，日期不同不相除（先.四十三-三 追溯標記，原值存 ratio_pct_unpaired）",
-    "source": "分子=TWSE官方MI_MARGN(逐股融資餘額)×STOCK_DAY_ALL(逐股收盤價)加總；分母=FinMind TaiwanStockTotalMarginPurchaseShortSale(全市場融資金額，一天一次)",
-    "generated_at": "2026-09-02T23:29:33Z",
-    "generated_at_note": "2026-09-03回填：取自檔案最後一次git commit時間；之後每筆由update_margin_maintenance.py寫入真正產生時間",
-    "numerator_date_verified": false,
-    "ratio_pct_unpaired": 190.13,
-    "recorded_on": "2026-09-03"
-  },
-  {
     "date": "2026-09-03",
     "finmind_margin_money_date": "2026-09-03",
     "collateral_value": 1067357693740,
@@ -992,5 +976,23 @@
     "source": "分子=TWSE官方www.twse.com.tw/rwd MI_MARGN 融資融券彙總(逐股融資今日餘額，與分母同一天同一回應)×同日收盤價（STOCK_DAY_ALL；日期不同改用price_history.json同日收盤）加總；分母=同一回應信用交易統計「融資金額(仟元)」今日餘額×1000（2026-10-07 先.四十三-三 起分子分母強制同一天）",
     "ratio_pct_ck": 149.3,
     "recorded_on": "2026-12-02"
+  },
+  {
+    "date": "2026-12-02",
+    "margin_money_date": "2026-12-02",
+    "numerator_margin_date": "2026-12-02",
+    "numerator_close_date": "2026-12-02",
+    "numerator_close_source": "price_history.json",
+    "definition_note": "本站算法：上市（TWSE）全部可融資證券（含 ETF）融資餘額×當日收盤÷信用交易統計融資金額；與籌碼K等外部數值約差 0.88 倍、原因未查明，見 research/MARGIN_RATIO_RECONCILE.md",
+    "collateral_value": 731721748080,
+    "margin_money": 434179602000,
+    "matched_stocks": 1246,
+    "ratio_pct": 168.53,
+    "data_incomplete": false,
+    "incomplete_reason": null,
+    "generated_at": "2026-12-03T01:07:31.522255+08:00",
+    "source": "分子=TWSE官方www.twse.com.tw/rwd MI_MARGN 融資融券彙總(逐股融資今日餘額，與分母同一天同一回應)×同日收盤價（STOCK_DAY_ALL；日期不同改用price_history.json同日收盤）加總；分母=同一回應信用交易統計「融資金額(仟元)」今日餘額×1000（2026-10-07 先.四十三-三 起分子分母強制同一天）",
+    "ratio_pct_ck": 144.8,
+    "recorded_on": "2026-12-03"
   }
 ]
