@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-03T19:30:01.654408+08:00",
+    "generated_at": "2026-12-03T20:55:15.633718+08:00",
     "financials_source": "TWSE openapi t187ap06_L_ci(綜合損益表-一般業) + t187ap07_L_ci(資產負債表-一般業)",
     "financials_updated_count": 1050,
     "errors": [],
@@ -1033,8 +1033,8 @@
       "dropped_cumulative_as_single_codes": []
     },
     "margin_data_dates": {
-      "twse": "2026-12-02",
-      "twse_basis": "openapi 與 rwd 2026-12-02 逐股融資今日餘額 1248/1248 相同",
+      "twse": null,
+      "twse_basis": "openapi 與 rwd 2026-12-03 只有 15.9% 相同（<98%），不推定",
       "tpex": "2026-12-02",
       "tpex_basis": "TPEx 回應 Date 欄",
       "tpex_codes": [
@@ -1964,7 +1964,7 @@
         "9960",
         "9962"
       ],
-      "recorded_at": "2026-12-03T19:33:24+08:00"
+      "recorded_at": "2026-12-03T20:58:14+08:00"
     },
     "roe_cleared_nonconsecutive_codes": [],
     "financials_backfill_display_merge": {
@@ -1973,7 +1973,7 @@
       "rows_added": 0,
       "rejected": {},
       "eps_mismatch_passed": {},
-      "generated_at": "2026-12-03T19:30:01.689701+08:00",
+      "generated_at": "2026-12-03T20:55:15.679387+08:00",
       "mode": "daily"
     },
     "financials_half_year_period": {
@@ -2183,7 +2183,7 @@
         "q2_q4_pair": 1326,
         "prior_year_half": 4
       },
-      "generated_at": "2026-12-03T19:30:01.835013+08:00",
+      "generated_at": "2026-12-03T20:55:15.861791+08:00",
       "mode": "daily"
     },
     "roe_recomputed_after_backfill_merge": {
@@ -2198,14 +2198,14 @@
       "fixed_by_neighbor_shares": 0,
       "fixed_codes": [],
       "left_unverifiable": 208,
-      "generated_at": "2026-12-03T19:30:01.839925+08:00",
+      "generated_at": "2026-12-03T20:55:15.868331+08:00",
       "mode": "daily"
     },
     "financials_backfill_eps_outlier_fix": {
       "note": "回補季 EPS 推得股數低於前後兩季（兩季彼此一致）平均 >30% 時，EPS 改成淨利÷相鄰季平均股數，原值存 eps_raw（先.一三五-1mu）",
       "fixed_rows": 0,
       "fixed": {},
-      "generated_at": "2026-12-03T19:30:01.852037+08:00",
+      "generated_at": "2026-12-03T20:55:15.884582+08:00",
       "mode": "daily"
     },
     "financials_share_base_restate": {
@@ -2329,7 +2329,7 @@
       },
       "skipped_rows_with_other_basis": [],
       "errors": [],
-      "generated_at": "2026-12-03T19:30:02.066610+08:00",
+      "generated_at": "2026-12-03T20:55:16.167791+08:00",
       "mode": "daily"
     },
     "financials_shares_implied_fix": {
@@ -2458,7 +2458,7 @@
         "9943 股本÷10=125172 推得=84633"
       ],
       "errors": [],
-      "generated_at": "2026-12-03T19:30:02.078320+08:00",
+      "generated_at": "2026-12-03T20:55:16.182213+08:00",
       "mode": "daily"
     },
     "financials_official_eps_outlier_fix": {
@@ -2470,7 +2470,7 @@
         "6514 2023Q4 eps=0.8：再外一季股數不一致或缺",
         "8480 2021Q2 eps=1.48：再外一季股數不一致或缺"
       ],
-      "generated_at": "2026-12-03T19:30:01.958405+08:00",
+      "generated_at": "2026-12-03T20:55:16.026447+08:00",
       "mode": "daily"
     }
   },
@@ -6070,7 +6070,7 @@
       "institutional": {
         "date": "20261203",
         "foreign_lots": 4463.1,
-        "trust_lots": 1207.9,
+        "trust_lots": 733.9,
         "dealer_lots": 3452.1,
         "history": [
           {
@@ -6100,7 +6100,7 @@
           {
             "date": "20261203",
             "foreign_lots": 4463.1,
-            "trust_lots": 1207.9,
+            "trust_lots": 733.9,
             "dealer_lots": 3452.1
           }
         ]
@@ -36218,7 +36218,7 @@
       "institutional": {
         "date": "20261203",
         "foreign_lots": 3307.3,
-        "trust_lots": 791.0,
+        "trust_lots": 790.0,
         "dealer_lots": 22.7,
         "history": [
           {
@@ -36248,7 +36248,7 @@
           {
             "date": "20261203",
             "foreign_lots": 3307.3,
-            "trust_lots": 791.0,
+            "trust_lots": 790.0,
             "dealer_lots": 22.7
           }
         ]
@@ -38368,7 +38368,7 @@
       "institutional": {
         "date": "20261203",
         "foreign_lots": -655.8,
-        "trust_lots": -518.2,
+        "trust_lots": -444.2,
         "dealer_lots": 58.8,
         "history": [
           {
@@ -38398,7 +38398,7 @@
           {
             "date": "20261203",
             "foreign_lots": -655.8,
-            "trust_lots": -518.2,
+            "trust_lots": -444.2,
             "dealer_lots": 58.8
           }
         ]
@@ -39292,7 +39292,7 @@
       "institutional": {
         "date": "20261203",
         "foreign_lots": 2585.3,
-        "trust_lots": 22.0,
+        "trust_lots": -43.0,
         "dealer_lots": 1783.4,
         "history": [
           {
@@ -39322,7 +39322,7 @@
           {
             "date": "20261203",
             "foreign_lots": 2585.3,
-            "trust_lots": 22.0,
+            "trust_lots": -43.0,
             "dealer_lots": 1783.4
           }
         ]
@@ -39430,7 +39430,7 @@
       "institutional": {
         "date": "20261203",
         "foreign_lots": 826.8,
-        "trust_lots": 163.0,
+        "trust_lots": 244.0,
         "dealer_lots": 41.5,
         "history": [
           {
@@ -39460,7 +39460,7 @@
           {
             "date": "20261203",
             "foreign_lots": 826.8,
-            "trust_lots": 163.0,
+            "trust_lots": 244.0,
             "dealer_lots": 41.5
           }
         ]
@@ -43018,7 +43018,7 @@
       "institutional": {
         "date": "20261203",
         "foreign_lots": 281.7,
-        "trust_lots": -61.0,
+        "trust_lots": -62.0,
         "dealer_lots": 117.0,
         "history": [
           {
@@ -43048,7 +43048,7 @@
           {
             "date": "20261203",
             "foreign_lots": 281.7,
-            "trust_lots": -61.0,
+            "trust_lots": -62.0,
             "dealer_lots": 117.0
           }
         ]
@@ -59859,7 +59859,7 @@
       },
       "institutional": {
         "date": "20261203",
-        "foreign_lots": -4552.8,
+        "foreign_lots": -22802.8,
         "trust_lots": -195.0,
         "dealer_lots": 47.3,
         "history": [
@@ -59889,7 +59889,7 @@
           },
           {
             "date": "20261203",
-            "foreign_lots": -4552.8,
+            "foreign_lots": -22802.8,
             "trust_lots": -195.0,
             "dealer_lots": 47.3
           }
@@ -69612,7 +69612,7 @@
       "institutional": {
         "date": "20261203",
         "foreign_lots": 7327.6,
-        "trust_lots": 121.0,
+        "trust_lots": 114.2,
         "dealer_lots": 262.5,
         "history": [
           {
@@ -69642,7 +69642,7 @@
           {
             "date": "20261203",
             "foreign_lots": 7327.6,
-            "trust_lots": 121.0,
+            "trust_lots": 114.2,
             "dealer_lots": 262.5
           }
         ]
@@ -73500,7 +73500,7 @@
       "institutional": {
         "date": "20261203",
         "foreign_lots": 2531.8,
-        "trust_lots": -3516.0,
+        "trust_lots": -2468.0,
         "dealer_lots": 728.2,
         "history": [
           {
@@ -73530,7 +73530,7 @@
           {
             "date": "20261203",
             "foreign_lots": 2531.8,
-            "trust_lots": -3516.0,
+            "trust_lots": -2468.0,
             "dealer_lots": 728.2
           }
         ]
@@ -75390,7 +75390,7 @@
       "institutional": {
         "date": "20261203",
         "foreign_lots": -239.4,
-        "trust_lots": -73.0,
+        "trust_lots": -66.0,
         "dealer_lots": -6.9,
         "history": [
           {
@@ -75420,7 +75420,7 @@
           {
             "date": "20261203",
             "foreign_lots": -239.4,
-            "trust_lots": -73.0,
+            "trust_lots": -66.0,
             "dealer_lots": -6.9
           }
         ]
@@ -122786,7 +122786,7 @@
       "institutional": {
         "date": "20261203",
         "foreign_lots": 3103.1,
-        "trust_lots": -2542.0,
+        "trust_lots": -2820.0,
         "dealer_lots": 243.5,
         "history": [
           {
@@ -122816,7 +122816,7 @@
           {
             "date": "20261203",
             "foreign_lots": 3103.1,
-            "trust_lots": -2542.0,
+            "trust_lots": -2820.0,
             "dealer_lots": 243.5
           }
         ]
@@ -128450,7 +128450,7 @@
       "institutional": {
         "date": "20261203",
         "foreign_lots": 809.2,
-        "trust_lots": 151.0,
+        "trust_lots": 152.0,
         "dealer_lots": 49.7,
         "history": [
           {
@@ -128480,7 +128480,7 @@
           {
             "date": "20261203",
             "foreign_lots": 809.2,
-            "trust_lots": 151.0,
+            "trust_lots": 152.0,
             "dealer_lots": 49.7
           }
         ]
@@ -158291,7 +158291,7 @@
       "institutional": {
         "date": "20261203",
         "foreign_lots": -1409.2,
-        "trust_lots": 2711.0,
+        "trust_lots": 2339.0,
         "dealer_lots": 1012.7,
         "history": [
           {
@@ -158321,7 +158321,7 @@
           {
             "date": "20261203",
             "foreign_lots": -1409.2,
-            "trust_lots": 2711.0,
+            "trust_lots": 2339.0,
             "dealer_lots": 1012.7
           }
         ]
@@ -169872,7 +169872,7 @@
       "institutional": {
         "date": "20261203",
         "foreign_lots": -479.9,
-        "trust_lots": 142.7,
+        "trust_lots": 33.7,
         "dealer_lots": 18.3,
         "history": [
           {
@@ -169902,7 +169902,7 @@
           {
             "date": "20261203",
             "foreign_lots": -479.9,
-            "trust_lots": 142.7,
+            "trust_lots": 33.7,
             "dealer_lots": 18.3
           }
         ]
@@ -171732,7 +171732,7 @@
       "institutional": {
         "date": "20261203",
         "foreign_lots": -32.8,
-        "trust_lots": 286.9,
+        "trust_lots": 338.9,
         "dealer_lots": 38.8,
         "history": [
           {
@@ -171762,7 +171762,7 @@
           {
             "date": "20261203",
             "foreign_lots": -32.8,
-            "trust_lots": 286.9,
+            "trust_lots": 338.9,
             "dealer_lots": 38.8
           }
         ]
@@ -201705,7 +201705,7 @@
       "institutional": {
         "date": "20261203",
         "foreign_lots": -31.3,
-        "trust_lots": 38.9,
+        "trust_lots": 26.9,
         "dealer_lots": 3.5,
         "history": [
           {
@@ -201735,7 +201735,7 @@
           {
             "date": "20261203",
             "foreign_lots": -31.3,
-            "trust_lots": 38.9,
+            "trust_lots": 26.9,
             "dealer_lots": 3.5
           }
         ]
@@ -285444,7 +285444,7 @@
       "institutional": {
         "date": "20261203",
         "foreign_lots": -85.6,
-        "trust_lots": 3.9,
+        "trust_lots": -32.1,
         "dealer_lots": 5.9,
         "history": [
           {
@@ -285474,7 +285474,7 @@
           {
             "date": "20261203",
             "foreign_lots": -85.6,
-            "trust_lots": 3.9,
+            "trust_lots": -32.1,
             "dealer_lots": 5.9
           }
         ]
