@@ -2,8 +2,8 @@
  "meta": {
   "created_at": "2026-10-11T14:17:33.521387+08:00",
   "schema_note": "B19 前瞻訊號台帳（非回測）：每筆在事件發生後 4 日內事前寫入，寫入後內容不可修改；entry_close 為寫入日之後第一個交易日收盤（避免前視）；returns.t5/t20/t60 由 update_signal_ledger_returns.py 只回填 null 欄位。status=待驗證線索 者不得影響任何評分。規格 research/B19_SIGNAL_LEDGER_SPEC.md。非投資建議。",
-  "last_build_at": "2026-12-04T18:54:26.059779+08:00",
-  "total_signals": 6651,
+  "last_build_at": "2026-12-05T02:00:29.497906+08:00",
+  "total_signals": 6666,
   "source": ".github/scripts/build_signal_ledger.py（讀 events.json L1＋news.json L3＋price_history.json）",
   "last_returns_backfill_at": "2026-12-04T18:54:27.714267+08:00",
   "entry_skipped": {
@@ -266687,6 +266687,536 @@
    "anchor_trade_date": "2026-12-04",
    "weight": 1.0,
    "ref_close": 2260.0,
+   "ref_close_date": "2026-12-04",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "778a2b16a107a7b2",
+   "recorded_at": "2026-12-05T02:00:29.497906+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5607/9921136",
+   "type": "媒體報導",
+   "code": "020041",
+   "event_date": "2026-12-05",
+   "title": "ETN趨勢導航／兆豐半導體氣候N漲20.4%",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.2041,
+   "pre_vol_spike": 1.231,
+   "reflected": "caution",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-04",
+   "weight": 0.5,
+   "ref_close": 15.16,
+   "ref_close_date": "2026-12-04",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "e32104c89c996130",
+   "recorded_at": "2026-12-05T02:00:29.497906+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5710/9921030",
+   "type": "媒體報導",
+   "code": "2383",
+   "event_date": "2026-12-04",
+   "title": "台光電、聯茂 營收雙高",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.2399,
+   "pre_vol_spike": 1.286,
+   "reflected": "caution",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-04",
+   "weight": 0.5,
+   "ref_close": 4470.0,
+   "ref_close_date": "2026-12-04",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "5c76d1d47d021536",
+   "recorded_at": "2026-12-05T02:00:29.497906+08:00",
+   "layer": "L3",
+   "source": "經濟日報焦點",
+   "source_id": "https://money.udn.com/money/story/5599/9921297",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-04",
+   "title": "川普將赴台積電亞利桑那廠會魏哲家 稱沒看到黃仁勳違法跡象",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0367,
+   "pre_vol_spike": 0.568,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-04",
+   "weight": 1.0,
+   "ref_close": 2260.0,
+   "ref_close_date": "2026-12-04",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "693de6a8d20da967",
+   "recorded_at": "2026-12-05T02:00:29.497906+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9921255",
+   "type": "媒體報導",
+   "code": "2887",
+   "event_date": "2026-12-04",
+   "title": "台灣健康網路平台完成4億增資 與台新新光金簽 MOU 探索健康服務商機",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.036,
+   "pre_vol_spike": 1.245,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-04",
+   "weight": 1.0,
+   "ref_close": 33.45,
+   "ref_close_date": "2026-12-04",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "b647859470b228ac",
+   "recorded_at": "2026-12-05T02:00:29.497906+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9921139",
+   "type": "媒體報導",
+   "code": "2029",
+   "event_date": "2026-12-04",
+   "title": "潤弘法說會／莫惟瀚：科技建廠訂單能見度上看2029 搶攻機電工程領域",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0121,
+   "pre_vol_spike": 0.873,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-04",
+   "weight": 1.0,
+   "ref_close": 20.85,
+   "ref_close_date": "2026-12-04",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "ea0f440ec53ae66e",
+   "recorded_at": "2026-12-05T02:00:29.497906+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9921113",
+   "type": "媒體報導",
+   "code": "8463",
+   "event_date": "2026-12-04",
+   "title": "潤泰材法說會／預拌砂漿市占率擴大 林依潔：擴大建材代理添營運動能",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0098,
+   "pre_vol_spike": 0.55,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-04",
+   "weight": 1.0,
+   "ref_close": 20.7,
+   "ref_close_date": "2026-12-04",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "c2020fc83bf4a5ba",
+   "recorded_at": "2026-12-05T02:00:29.497906+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E7%87%A6%E6%98%9F%E7%B6%B2%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8%E5%BB%88%E9%96%80%E7%87%A6%E5%9D%A4%E5%AF%A6%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%AC%E5%91%8A%E7%AC%AC%E4%BA%8C%E6%AC%A1%E8%82%A1%E4%BB%BD%E5%9B%9E%E8%B3%BC%E6%A1%88-140519979.html",
+   "type": "媒體報導",
+   "code": "4930",
+   "event_date": "2026-12-04",
+   "title": "【公告】燦星網代子公司廈門燦坤實業股份有限公司公告第二次股份回購案",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0227,
+   "pre_vol_spike": 0.219,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-04",
+   "weight": 1.0,
+   "ref_close": 12.9,
+   "ref_close_date": "2026-12-04",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "6de9bdf9e491ae3f",
+   "recorded_at": "2026-12-05T02:00:29.497906+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E7%87%A6%E6%98%9F%E7%B6%B2%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8%E5%BB%88%E9%96%80%E7%87%A6%E5%9D%A4%E5%AF%A6%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%AC%E5%91%8A%E8%91%A3%E4%BA%8B%E6%9C%83%E7%A7%98%E6%9B%B8%E7%95%B0%E5%8B%95-140516074.html",
+   "type": "媒體報導",
+   "code": "4930",
+   "event_date": "2026-12-04",
+   "title": "【公告】燦星網代子公司廈門燦坤實業股份有限公司公告董事會秘書異動",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0227,
+   "pre_vol_spike": 0.219,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-04",
+   "weight": 1.0,
+   "ref_close": 12.9,
+   "ref_close_date": "2026-12-04",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "6331005d0484bf57",
+   "recorded_at": "2026-12-05T02:00:29.497906+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E7%87%A6%E6%98%9F%E7%B6%B2%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8%E5%BB%88%E9%96%80%E7%87%A6%E5%9D%A4%E5%AF%A6%E6%A5%AD%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%AC%E5%91%8A%E8%82%A1%E7%A5%A8%E5%8F%AF%E8%83%BD%E8%A2%AB%E7%B5%82%E6%AD%A2%E4%B8%8A%E5%B8%82%E9%A2%A8%E9%9A%AA%E6%8F%90%E7%A4%BA-140414184.html",
+   "type": "媒體報導",
+   "code": "4930",
+   "event_date": "2026-12-04",
+   "title": "【公告】燦星網代子公司廈門燦坤實業股份有限公司公告股票可能被終止上市風險提示",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0227,
+   "pre_vol_spike": 0.219,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-04",
+   "weight": 1.0,
+   "ref_close": 12.9,
+   "ref_close_date": "2026-12-04",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "700cc6d16b07cabd",
+   "recorded_at": "2026-12-05T02:00:29.497906+08:00",
+   "layer": "L3",
+   "source": "經濟日報焦點",
+   "source_id": "https://money.udn.com/money/story/5599/9921106",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-04",
+   "title": "川普：沒看到黃仁勳有任何犯罪行為 台積電可能將在德州設廠",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0367,
+   "pre_vol_spike": 0.568,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-04",
+   "weight": 1.0,
+   "ref_close": 2260.0,
+   "ref_close_date": "2026-12-04",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "9fbc0d4673c69b07",
+   "recorded_at": "2026-12-05T02:00:29.497906+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9921075",
+   "type": "媒體報導",
+   "code": "2344",
+   "event_date": "2026-12-04",
+   "title": "因應長期資金規劃 華新董事會通過處分華邦電3萬張",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.1346,
+   "pre_vol_spike": 1.404,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-04",
+   "weight": 1.0,
+   "ref_close": 118.0,
+   "ref_close_date": "2026-12-04",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "14caa00a6f2400d4",
+   "recorded_at": "2026-12-05T02:00:29.497906+08:00",
+   "layer": "L3",
+   "source": "中央社財經",
+   "source_id": "https://www.cna.com.tw/news/afe/202612040290.aspx",
+   "type": "媒體報導",
+   "code": "2344",
+   "event_date": "2026-12-04",
+   "title": "因應長期資金規劃 華新董事會通過處分華邦電3萬張",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.1346,
+   "pre_vol_spike": 1.404,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-04",
+   "weight": 1.0,
+   "ref_close": 118.0,
+   "ref_close_date": "2026-12-04",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "3f8b61b99ef54825",
+   "recorded_at": "2026-12-05T02:00:29.497906+08:00",
+   "layer": "L3",
+   "source": "中央社財經",
+   "source_id": "https://www.cna.com.tw/news/afe/202612040262.aspx",
+   "type": "媒體報導",
+   "code": "2887",
+   "event_date": "2026-12-04",
+   "title": "台新新光金聖誕祭點亮雙北8據點 吳東亮邀駐台代表參與",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.036,
+   "pre_vol_spike": 1.245,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-04",
+   "weight": 1.0,
+   "ref_close": 33.45,
+   "ref_close_date": "2026-12-04",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "5c4800113b54ee89",
+   "recorded_at": "2026-12-05T02:00:29.497906+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9920884",
+   "type": "媒體報導",
+   "code": "2412",
+   "event_date": "2026-12-04",
+   "title": "中華電信整合低軌衛星、5G 專網 助力國泰醫院打造韌性醫療通訊網",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0272,
+   "pre_vol_spike": 0.815,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-04",
+   "weight": 1.0,
+   "ref_close": 161.0,
+   "ref_close_date": "2026-12-04",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "cb99a35646a87030",
+   "recorded_at": "2026-12-05T02:00:29.497906+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9920880",
+   "type": "媒體報導",
+   "code": "8432",
+   "event_date": "2026-12-04",
+   "title": "東生華老花眼新藥合作 擴及東南亞市場",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0077,
+   "pre_vol_spike": 1.017,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-04",
+   "weight": 1.0,
+   "ref_close": 64.5,
    "ref_close_date": "2026-12-04",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
    "entry_close": null,
