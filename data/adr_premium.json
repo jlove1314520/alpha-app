@@ -1,62 +1,62 @@
 {
-  "computed_at": "2026-12-04T16:47:50+00:00",
+  "computed_at": "2026-12-04T23:35:22+00:00",
   "source": "quotes_us.json × fx.json ÷ ADR比率，對 quotes_all_tw.json（台股盤後收盤）計算溢價（比率來源見各檔ADR_RATIOS/rows.source，三來源查證紀錄見本檔檔頭docstring）",
   "rows": {
     "TSM": {
       "tw_code": "2330",
       "ratio": 5,
       "source": "SEC EDGAR 20-F CIK 1046179；1 ADS＝5股普通股（1997年掛牌以來未變）",
-      "us_price": 359.81,
-      "us_quote_time": 1796402839,
+      "us_price": 358.41,
+      "us_quote_time": 1796418000,
       "tw_price": 2260.0,
       "tw_quote_date": "2026-12-04",
       "tw_price_kind": "台股盤後收盤（quotes_all_tw.json）",
       "fx_rate": 32.981,
       "fx_date": "2026-12-04",
-      "implied_tw_price": 2373.379,
-      "premium_pct": 5.017
+      "implied_tw_price": 2364.144,
+      "premium_pct": 4.608
     },
     "UMC": {
       "tw_code": "2303",
       "ratio": 5,
       "source": "UMC官方FAQ（umc.com/en/Html/faqs）+ SEC EDGAR 20-F CIK 1033767；1 ADS＝5股普通股",
-      "us_price": 13.93,
-      "us_quote_time": 1796402839,
+      "us_price": 13.84,
+      "us_quote_time": 1796418000,
       "tw_price": 91.5,
       "tw_quote_date": "2026-12-04",
       "tw_price_kind": "台股盤後收盤（quotes_all_tw.json）",
       "fx_rate": 32.981,
       "fx_date": "2026-12-04",
-      "implied_tw_price": 91.885,
-      "premium_pct": 0.421
+      "implied_tw_price": 91.291,
+      "premium_pct": -0.228
     },
     "ASX": {
       "tw_code": "3711",
       "ratio": 2,
       "source": "Nasdaq官方上市名稱 + SEC EDGAR CIK 1122411；1 ADS＝2股普通股",
-      "us_price": 34.32,
-      "us_quote_time": 1796402860,
+      "us_price": 34.17,
+      "us_quote_time": 1796418000,
       "tw_price": 579.0,
       "tw_quote_date": "2026-12-04",
       "tw_price_kind": "台股盤後收盤（quotes_all_tw.json）",
       "fx_rate": 32.981,
       "fx_date": "2026-12-04",
-      "implied_tw_price": 565.954,
-      "premium_pct": -2.253
+      "implied_tw_price": 563.48,
+      "premium_pct": -2.68
     },
     "CHT": {
       "tw_code": "2412",
       "ratio": 10,
       "source": "SEC EDGAR 20-F CIK 1132924；1 ADS＝10股普通股",
-      "us_price": 49.13,
-      "us_quote_time": 1796402818,
+      "us_price": 49.21,
+      "us_quote_time": 1796418000,
       "tw_price": 161.0,
       "tw_quote_date": "2026-12-04",
       "tw_price_kind": "台股盤後收盤（quotes_all_tw.json）",
       "fx_rate": 32.981,
       "fx_date": "2026-12-04",
-      "implied_tw_price": 162.036,
-      "premium_pct": 0.643
+      "implied_tw_price": 162.3,
+      "premium_pct": 0.807
     }
   },
   "errors": []
