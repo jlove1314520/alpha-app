@@ -2,8 +2,8 @@
  "meta": {
   "created_at": "2026-10-11T14:17:33.521387+08:00",
   "schema_note": "B19 前瞻訊號台帳（非回測）：每筆在事件發生後 4 日內事前寫入，寫入後內容不可修改；entry_close 為寫入日之後第一個交易日收盤（避免前視）；returns.t5/t20/t60 由 update_signal_ledger_returns.py 只回填 null 欄位。status=待驗證線索 者不得影響任何評分。規格 research/B19_SIGNAL_LEDGER_SPEC.md。非投資建議。",
-  "last_build_at": "2026-12-07T18:43:21.856768+08:00",
-  "total_signals": 6777,
+  "last_build_at": "2026-12-08T06:53:45.563664+08:00",
+  "total_signals": 6794,
   "source": ".github/scripts/build_signal_ledger.py（讀 events.json L1＋news.json L3＋price_history.json）",
   "last_returns_backfill_at": "2026-12-07T18:43:23.881035+08:00",
   "entry_skipped": {
@@ -275543,6 +275543,610 @@
    "anchor_trade_date": "2026-12-04",
    "weight": 1.0,
    "ref_close": 2140.0,
+   "ref_close_date": "2026-12-07",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "057b287af5ea2d27",
+   "recorded_at": "2026-12-08T06:53:45.563664+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "4716",
+   "event_date": "2026-12-06",
+   "title": "公告本公司將於115年12月07日召開法人說明會",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0039,
+   "pre_vol_spike": 1.18,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-04",
+   "weight": 1.0,
+   "ref_close": 12.6,
+   "ref_close_date": "2026-12-07",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "f655d186bed23d76",
+   "recorded_at": "2026-12-08T06:53:45.563664+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9925782",
+   "type": "媒體報導",
+   "code": "7867",
+   "event_date": "2026-12-07",
+   "title": "特力屋士林店全新型態強勢回歸！淨水系列體驗升級 情境燈區首登場",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0082,
+   "pre_vol_spike": 0.567,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-07",
+   "weight": 1.0,
+   "ref_close": 42.55,
+   "ref_close_date": "2026-12-07",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "de2cdfb7ceafba4b",
+   "recorded_at": "2026-12-08T06:53:45.563664+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5607/9925779",
+   "type": "媒體報導",
+   "code": "2912",
+   "event_date": "2026-12-07",
+   "title": "今日最夯股／統一超本業表現穩健 能守穩200元大關？",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0264,
+   "pre_vol_spike": 0.532,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-07",
+   "weight": 1.0,
+   "ref_close": 202.5,
+   "ref_close_date": "2026-12-07",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "8a5072d06ac515be",
+   "recorded_at": "2026-12-08T06:53:45.563664+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9925777",
+   "type": "媒體報導",
+   "code": "2915",
+   "event_date": "2026-12-07",
+   "title": "潤泰全法說會／南山人壽挹注獲利！另握百億土地增值利益",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0275,
+   "pre_vol_spike": 0.678,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-07",
+   "weight": 1.0,
+   "ref_close": 49.6,
+   "ref_close_date": "2026-12-07",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "8d03625185b65353",
+   "recorded_at": "2026-12-08T06:53:45.563664+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5607/9925765",
+   "type": "媒體報導",
+   "code": "3045",
+   "event_date": "2026-12-07",
+   "title": "今日最夯股／台灣大三事業飛輪全速運轉 市場資金湧入電信股",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.008,
+   "pre_vol_spike": 1.079,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-07",
+   "weight": 1.0,
+   "ref_close": 125.5,
+   "ref_close_date": "2026-12-07",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "7d6c5098f8310eba",
+   "recorded_at": "2026-12-08T06:53:45.563664+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E6%93%AC%E5%86%8D%E9%AC%86%E7%B6%81%E7%81%AB%E7%AE%AD%E7%99%BC%E5%B0%84%E7%9B%A3%E7%AE%A1-%E6%8B%9A2035%E6%AF%8F%E5%B9%B4%E7%99%BC%E5%B0%841%E8%90%AC%E6%AC%A1-124502119.html",
+   "type": "媒體報導",
+   "code": "2035",
+   "event_date": "2026-12-07",
+   "title": "美國擬再鬆綁火箭發射監管 拚2035每年發射1萬次",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0247,
+   "pre_vol_spike": 1.761,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-07",
+   "weight": 1.0,
+   "ref_close": 27.0,
+   "ref_close_date": "2026-12-07",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "0930de16fb24f225",
+   "recorded_at": "2026-12-08T06:53:45.563664+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5710/9925735",
+   "type": "媒體報導",
+   "code": "2356",
+   "event_date": "2026-12-07",
+   "title": "英業達11月營收創同期高 評估輝達加強審查無影響",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0696,
+   "pre_vol_spike": 0.527,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-07",
+   "weight": 1.0,
+   "ref_close": 39.45,
+   "ref_close_date": "2026-12-07",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "820641ec6c5c98fc",
+   "recorded_at": "2026-12-08T06:53:45.563664+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E8%8B%B1%E6%A5%AD%E9%81%9411%E6%9C%88%E7%87%9F%E6%94%B6%E5%89%B5%E5%90%8C%E6%9C%9F%E9%AB%98-%E8%A9%95%E4%BC%B0%E8%BC%9D%E9%81%94%E5%8A%A0%E5%BC%B7%E5%AF%A9%E6%9F%A5%E7%84%A1%E5%BD%B1%E9%9F%BF-121651611.html",
+   "type": "媒體報導",
+   "code": "2356",
+   "event_date": "2026-12-07",
+   "title": "英業達11月營收創同期高 評估輝達加強審查無影響",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0696,
+   "pre_vol_spike": 0.527,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-07",
+   "weight": 1.0,
+   "ref_close": 39.45,
+   "ref_close_date": "2026-12-07",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "90dcb87a1e919b20",
+   "recorded_at": "2026-12-08T06:53:45.563664+08:00",
+   "layer": "L3",
+   "source": "中央社財經",
+   "source_id": "https://www.cna.com.tw/news/afe/202612070274.aspx",
+   "type": "媒體報導",
+   "code": "2356",
+   "event_date": "2026-12-07",
+   "title": "英業達11月營收創同期高 評估輝達加強審查無影響",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0696,
+   "pre_vol_spike": 0.527,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-07",
+   "weight": 1.0,
+   "ref_close": 39.45,
+   "ref_close_date": "2026-12-07",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "2caf3e71ea9a66e1",
+   "recorded_at": "2026-12-08T06:53:45.563664+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E6%98%8E%E8%BC%9D-dr-%E5%AD%90%E5%85%AC%E5%8F%B8%E6%94%B6%E5%88%B0%E6%B3%95%E5%BE%8B%E7%B4%A2%E5%84%9F%E9%80%9A%E7%9F%A5%E4%B9%8B%E5%85%AC%E5%91%8A-120900326.html",
+   "type": "媒體報導",
+   "code": "911608",
+   "event_date": "2026-12-07",
+   "title": "明輝-DR 子公司收到法律索償通知之公告",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0625,
+   "pre_vol_spike": 0.748,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-07",
+   "weight": 1.0,
+   "ref_close": 2.4,
+   "ref_close_date": "2026-12-07",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "51c1cbf2eb0979ac",
+   "recorded_at": "2026-12-08T06:53:45.563664+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%A8%81%E4%B8%96%E6%B3%A2%E4%B8%89%E6%AC%BEcw-laser%E5%B7%B2%E9%81%94%E9%87%8F%E7%94%A2%E6%96%B0%E5%B8%83%E5%B1%80400mw%E6%96%BC%E6%98%8E%E5%B9%B4h1%E5%AE%8C%E6%88%90%E9%96%8B%E7%99%BC-114630490.html",
+   "type": "媒體報導",
+   "code": "7930",
+   "event_date": "2026-12-07",
+   "title": "威世波三款CW Laser已達量產新布局400mW於明年H1完成開發",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0327,
+   "pre_vol_spike": 0.413,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-09-24",
+   "weight": 1.0,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "1efd969a4200c97b",
+   "recorded_at": "2026-12-08T06:53:45.563664+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9925575",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2026-12-07",
+   "title": "亞旭電腦將參展 CES 2027 秀新世代網路通訊解決方案",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0278,
+   "pre_vol_spike": 0.744,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-07",
+   "weight": 1.0,
+   "ref_close": 46.25,
+   "ref_close_date": "2026-12-07",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "9d6e26ef11fd9744",
+   "recorded_at": "2026-12-08T06:53:45.563664+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9925570",
+   "type": "媒體報導",
+   "code": "6263",
+   "event_date": "2026-12-07",
+   "title": "普萊德前進中東最大資通訊科技展 GITEX 2026 搶攻 AI 與智慧城市",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0412,
+   "pre_vol_spike": 1.988,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-07",
+   "weight": 1.0,
+   "ref_close": 151.5,
+   "ref_close_date": "2026-12-07",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "13cc9400aab6f372",
+   "recorded_at": "2026-12-08T06:53:45.563664+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5710/9925569",
+   "type": "媒體報導",
+   "code": "2356",
+   "event_date": "2026-12-07",
+   "title": "英業達營收／11月851億元、年增63.23% 創同期新高",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0696,
+   "pre_vol_spike": 0.527,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-07",
+   "weight": 1.0,
+   "ref_close": 39.45,
+   "ref_close_date": "2026-12-07",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "dd56816060c1d5ae",
+   "recorded_at": "2026-12-08T06:53:45.563664+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9925481",
+   "type": "媒體報導",
+   "code": "7930",
+   "event_date": "2026-12-07",
+   "title": "威世波 CW Laser 邁向量產 導入4吋 InP 晶圓與 DUV 製程提升效率",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0327,
+   "pre_vol_spike": 0.413,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-09-24",
+   "weight": 1.0,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "22fc30e651c19aaf",
+   "recorded_at": "2026-12-08T06:53:45.563664+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9925439",
+   "type": "媒體報導",
+   "code": "7930",
+   "event_date": "2026-12-07",
+   "title": "威世波：3款高功率雷射晶片達量產階段 同步建置中壢新廠",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0327,
+   "pre_vol_spike": 0.413,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-09-24",
+   "weight": 1.0,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "692e0722fc9e147e",
+   "recorded_at": "2026-12-08T06:53:45.563664+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9925420",
+   "type": "媒體報導",
+   "code": "4116",
+   "event_date": "2026-12-07",
+   "title": "明基醫：歐洲設倉儲台灣供應 上海廠供中國市場",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0256,
+   "pre_vol_spike": 0.35,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-07",
+   "weight": 1.0,
+   "ref_close": 39.9,
    "ref_close_date": "2026-12-07",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
    "entry_close": null,
