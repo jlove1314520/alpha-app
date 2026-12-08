@@ -33,7 +33,7 @@
       "generated_at": "2026-09-29T23:33:27.123025+08:00"
     },
     "official_industry_2026_10_13": {
-      "applied_at": "2026-12-01T13:55:50+08:00",
+      "applied_at": "2026-12-08T12:31:18+08:00",
       "sources": [
         "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
         "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O",
@@ -43,8 +43,8 @@
       "note": "官方清單內的上市／上櫃／興櫃公司 industry 改用官方產業別代碼對應名稱；清單外（ETF 等）維持原值。腳本 scripts/apply_official_industry.py。",
       "counts": {
         "twse_t187ap03_L": 1098,
-        "tpex_t187ap03_O": 899,
-        "tpex_t187ap03_R": 377,
+        "tpex_t187ap03_O": 900,
+        "tpex_t187ap03_R": 378,
         "added_company": 3,
         "changed": 3
       },
@@ -6252,7 +6252,7 @@
       "official_domain": "tsagroup.com.tw",
       "official_website_source": "tpex_R",
       "industry_code": "02",
-      "industry_source": "tpex_t187ap03_R"
+      "industry_source": "tpex_t187ap03_O"
     },
     "7890": {
       "name": "明曜科技",
@@ -24539,6 +24539,24 @@
       "name": "數位至匯",
       "industry": "數位雲端",
       "industry_code": "36",
+      "industry_source": "tpex_t187ap03_R"
+    },
+    "6475": {
+      "name": "智賦科",
+      "industry": "電子零組件業",
+      "industry_code": "28",
+      "industry_source": "tpex_t187ap03_R"
+    },
+    "7974": {
+      "name": "數聯資安",
+      "industry": "數位雲端",
+      "industry_code": "36",
+      "industry_source": "tpex_t187ap03_R"
+    },
+    "7975": {
+      "name": "佳宸",
+      "industry": "半導體業",
+      "industry_code": "24",
       "industry_source": "tpex_t187ap03_R"
     }
   }
