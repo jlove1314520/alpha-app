@@ -6872,7 +6872,7 @@ log 印 `ConnectionRefusedError ... Make sure API port on TWS/IBG is open`。
 → 外部一改.1 解除暫停。
 
 <!-- FLOW_COUNTDOWN_BEGIN -->
-- [ ] **金流一.4** **視窗已足夠，可以動工**——法人歷史 63 個交易日，5／20／60 日視窗全部可用。
+- [ ] **金流一.4** **視窗已足夠，可以動工**——法人歷史 64 個交易日，5／20／60 日視窗全部可用。
 <!-- FLOW_COUNTDOWN_END -->
 
 ---

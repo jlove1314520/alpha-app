@@ -1,31 +1,32 @@
 {
   "meta": {
     "backfill_note": "2026-08-27一次性回補：讀research端FinMind歷史parquet快取（TaiwanStockPrice）補上約90個交易日OHLCV歷史，供generate_scores_live.py的technical因子(站上60日均線×20/60日均量比)使用。close為原始收盤價（未還原權息，MA60在除權息當天附近會有跳空失真，是刻意的簡化，見generate_scores_live.py檔頭說明）。2026-08-27新增adj_close（還原權息收盤價，讀本機FinMind TaiwanStockDividend快取算出，跟research/adjust.py同一條TWSE官方公式），供generate_scores_momentum.py的relative_strength因子改用，修正除息跳空被誤判成下跌的P0 bug——之後由update_price_history.py每日排程用TWSE官方TWT48U接續回溯調整新事件。merge-safe，既有較新資料不會被覆蓋。",
-    "generated_at": "2026-12-09T14:15:20.394863+08:00",
-    "twse_updated_count": 1375,
-    "tpex_updated_count": 983,
-    "errors": [],
-    "ex_dividend_events_added": 0,
+    "generated_at": "2026-12-10T08:09:59.503371+08:00",
+    "twse_updated_count": 1378,
+    "tpex_updated_count": 978,
+    "errors": [
+      "exright_twse_result: 404 Client Error:  for url: https://www.twse.com.tw/rwd/zh/exRight/TWT49U?startDate=20261126&endDate=20261209&response=json",
+      "capital_reduction_fetch: 404 Client Error:  for url: https://www.twse.com.tw/rwd/zh/reducation/TWTAUU?response=json&startDate=20260811&endDate=20270207",
+      "split_twse_twtcau: Expecting value: line 1 column 1 (char 0)",
+      "parvalue_twse_twtb8u: Expecting value: line 1 column 1 (char 0)"
+    ],
+    "ex_dividend_events_added": 5,
     "ex_dividend_events_applied": 0,
     "gap_backfill_note": "2026-08-28一次性回補（B23第一步）：對動能榜候選宇宙中深度不足（<60列）的股票，改用FinMind即時線上API（不經過本機parquet快取/holdout）從2026-04-01補齊——這批股票的research端FinMind本機快取已經過期很久，daily排程單靠一天一筆要等數月才會自然補滿。TWSE官方STOCK_DAY單股端點本輪先試過，實測被反爬蟲整批擋下（53檔測試全部428），才改走這條路（見模組docstring「方法演進紀錄」）。本輪：目標1826檔、成功補進228檔、1597檔查詢失敗（配額/無資料）、1檔查到資料但沒有新增天數。",
     "gap_backfill_note_round2": "2026-08-28 03點場保守測試批次：目標80檔，成功0、失敗56",
     "source": "TWSE STOCK_DAY_ALL（上市）+ TPEx tpex_mainboard_quotes（上櫃）每日累積式寫回；adj_close由TWSE TWT48U除權息預告＋TWT49U／TPEx exDailyQ官方計算結果（最近10個交易日補帳）回溯調整；起始種子=research/build_price_history.py（FinMind快取）",
-    "mixed_date_warning": {
-      "twse_date": "2026-12-09",
-      "tpex_date": "2026-12-08",
-      "delta_days": 1
-    },
-    "twse_openapi_date": "2026-12-08",
-    "twse_gap_filled_dates": [
-      "2026-12-09"
+    "mixed_date_warning": null,
+    "twse_openapi_date": "2026-12-09",
+    "twse_gap_filled_dates": [],
+    "twse_no_data_dates": [
+      "2026-12-10"
     ],
-    "twse_no_data_dates": [],
     "twse_latest_check": {
       "expected_latest_trading_day": "2026-12-09",
       "actual_0050_last_date": "2026-12-09",
       "ok": true
     },
-    "capital_reduction_events_added": 2,
+    "capital_reduction_events_added": 0,
     "capital_reduction_events_applied": 0,
     "etf_gap_backfill_note": "2026-10-10 先.五十七-A2：0050／00646（TWSE STOCK_DAY）、00697B（TPEx tradingStock）官方單股月資料補缺日，只補不覆蓋，逐筆標 source；adj_close 暫等於 close。",
     "gap_backfill_2026_10_12": {
@@ -35,11 +36,13 @@
         "2026-09-28",
         "2026-10-09",
         "2026-10-23",
-        "2026-10-26",
-        "2026-12-09"
+        "2026-10-26"
       ],
-      "rows_added": 978,
-      "errors": []
+      "rows_added": 0,
+      "errors": [
+        "TPEx 2026-09-25：ConnectTimeout: HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Max retries exceeded with url: /www/zh-tw/afterTrading/otc?date=2026%2F09%2F25&type=EW&response=json (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.tpex.org.tw', port=443) at 0x7cc63c0f2ba0>, 'Connection to www.tpex.org.tw timed out. (connect timeout=30)'))",
+        "TWSE 2026-10-26：HTTPError: 404 Client Error:  for url: https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261026&type=ALLBUT0999&response=json"
+      ]
     },
     "splits_applied": [
       "00631L@2026-03-31x22.0",
@@ -51,10 +54,10 @@
     ],
     "splits_note": "股票分割還原（先.八十-12）：分割前 adj_close ÷ 分割比例；close 為原始成交價",
     "whitelist_fill": {
-      "generated_at": "2026-12-09T14:15:18.044032+08:00",
+      "generated_at": "2026-12-10T08:09:59.475443+08:00",
       "target_dates": {
         "twse": "2026-12-09",
-        "tpex": "2026-12-08"
+        "tpex": "2026-12-09"
       },
       "codes": {
         "0050": {
@@ -78,17 +81,15 @@
         "00697B": {
           "market": "tpex",
           "filled": [],
-          "missing": [
-            "2026-12-09"
-          ],
+          "missing": [],
           "errors": [],
-          "last_date": "2026-12-08",
+          "last_date": "2026-12-09",
           "last_source": "all_market_endpoint",
-          "ok": false
+          "ok": true
         }
       },
-      "all_ok": false,
-      "warning": "白名單 ETF 價格缺漏：00697B（官方單股端點也補不到），自動交易的價格新鮮度檢查可能擋單"
+      "all_ok": true,
+      "warning": null
     },
     "adj_recompute_2026_10_13": {
       "note": "先.八十一-49：6/1 以後 adj_close 以最後一列為錨、依官方除權息（TWT49U／exDailyQ，6/1～8/25）＋帳本除權息與減資係數整段重算",
@@ -133,12 +134,12 @@
       "added": 0,
       "added_already_folded": 0,
       "official_factor_attached": 0,
-      "already_applied": 29,
+      "already_applied": 10,
       "window": [
         "2026-11-26",
         "2026-12-09"
       ],
-      "fetched": 29
+      "fetched": 10
     },
     "split_parvalue_events_added": 0
   },
