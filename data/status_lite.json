@@ -1,11 +1,11 @@
 {
  "_note": "由 scripts/build_status_lite.py 從 data/STATUS.json 抽出首頁用的欄位；完整內容看 STATUS.json",
- "source_updated_at": "2026-12-11T10:40:06.108229+08:00",
- "generated_at": "2026-12-11T02:40:08+00:00",
+ "source_updated_at": "2026-12-11T12:00:20.266832+08:00",
+ "generated_at": "2026-12-11T04:00:26+00:00",
  "workflows": [
   {
    "file": ".github/workflows/market.yml",
-   "name": null,
+   "name": "大盤/類股/三大法人/期貨/美股指數",
    "schedule": "台股收盤後 17:13（補救 18:41） 台北／美股收盤後 05:43 台北（隔日），週一至週五（GitHub 排程常延遲數小時）",
    "crons": [
     {
@@ -30,15 +30,20 @@
      "comment": "台北隔日 05:43 — 美股班次"
     }
    ],
-   "last_run": null,
-   "last_status": null,
-   "today_runs": null
+   "last_run": "2026-12-11T03:52:18Z",
+   "last_status": "in_progress",
+   "today_runs": {
+    "date_tw": "2026-12-11",
+    "total": 2,
+    "in_progress": 1,
+    "success": 1
+   }
   }
  ],
  "data_files": [
   {
    "path": "data/fundamentals.json",
-   "generated_at": "2026-12-11T10:37:34.525074+08:00",
+   "generated_at": "2026-12-11T11:56:42.108811+08:00",
    "records": 2610,
    "source": "起始種子=research端FinMind快取整理；此後累積更新=TWSE openapi(BWIBBU_ALL/t187ap05_L)",
    "detail": "ratios_updated=1085 revenue_updated=1091 errors=[]",
