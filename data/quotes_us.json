@@ -1,27 +1,28 @@
 {
-  "fetched_at": "2026-12-11T04:31:16+00:00",
+  "fetched_at": "2026-12-11T14:54:46+00:00",
   "source": "Finnhub /quote（免費額度，regular quote）+ yfinance Ticker.info（extended_hours：pre/post market，2026-08-27新增）",
   "meta": {
-    "trading_window": false,
-    "market_session": "closed",
+    "trading_window": true,
+    "market_session": "regular",
     "queried": 9,
     "matched": 9,
     "extended_hours_matched": 9,
-    "sparkline_stale_tickers": [],
+    "sparkline_stale_tickers": [
+      "AMZN"
+    ],
     "extended_hours_disclaimer": "延長交易時段（盤前/盤後）流動性低、價差大，僅接受限價單，價格常於隔日開盤反轉。"
   },
   "quotes": {
     "NVDA": {
-      "price": 125.57,
-      "prev_close": 132.82,
-      "change": -7.25,
-      "change_pct": -5.459,
-      "high": 132.89,
-      "low": 125.08,
-      "open": 130.735,
-      "quote_time": 1796936400,
+      "price": 125.6,
+      "prev_close": 125.57,
+      "change": 0.03,
+      "change_pct": 0.024,
+      "high": 126.48,
+      "low": 123.88,
+      "open": 124.5775,
+      "quote_time": 1797000857,
       "sparkline": [
-        166.19,
         162.85,
         156.14,
         155.46,
@@ -40,37 +41,32 @@
         130.87,
         129.86,
         132.82,
-        125.57
+        125.57,
+        125.6
       ],
       "extended_hours": {
-        "market_state": "POSTPOST",
+        "market_state": "REGULAR",
         "regular": {
-          "price": 125.57,
-          "prev_close": 132.82,
-          "change": -7.25,
-          "change_pct": -5.459,
-          "time": 1796936400
+          "price": 125.6,
+          "prev_close": 125.57,
+          "change": 0.03,
+          "change_pct": 0.024,
+          "time": 1797000884
         },
         "pre": null,
-        "post": {
-          "price": 125.15,
-          "change": -0.41999817,
-          "change_pct": -0.33447334,
-          "time": 1796950798
-        }
+        "post": null
       }
     },
     "AAPL": {
-      "price": 341.43,
-      "prev_close": 352.27,
-      "change": -10.84,
-      "change_pct": -3.077,
-      "high": 351.78,
-      "low": 340.87,
-      "open": 348.2,
-      "quote_time": 1796936400,
+      "price": 340.57,
+      "prev_close": 341.43,
+      "change": -0.86,
+      "change_pct": -0.252,
+      "high": 342.3525,
+      "low": 339.9,
+      "open": 341.035,
+      "quote_time": 1797000857,
       "sparkline": [
-        354.88,
         356.27,
         352.78,
         351.91,
@@ -89,37 +85,32 @@
         349.46,
         354.05,
         352.27,
-        341.43
+        341.43,
+        340.79
       ],
       "extended_hours": {
-        "market_state": "POSTPOST",
+        "market_state": "REGULAR",
         "regular": {
-          "price": 341.43,
-          "prev_close": 352.27,
-          "change": -10.84,
-          "change_pct": -3.077,
-          "time": 1796936401
+          "price": 340.79,
+          "prev_close": 341.43,
+          "change": -0.64,
+          "change_pct": -0.187,
+          "time": 1797000882
         },
         "pre": null,
-        "post": {
-          "price": 341.4,
-          "change": -0.02999878,
-          "change_pct": -0.008786216,
-          "time": 1796950768
-        }
+        "post": null
       }
     },
     "MSFT": {
-      "price": 441.6,
-      "prev_close": 457.89,
-      "change": -16.29,
-      "change_pct": -3.558,
-      "high": 463.36,
-      "low": 440.65,
-      "open": 452.72,
-      "quote_time": 1796936400,
+      "price": 437.41,
+      "prev_close": 441.6,
+      "change": -4.19,
+      "change_pct": -0.949,
+      "high": 440.71,
+      "low": 435.701,
+      "open": 436.64,
+      "quote_time": 1797000856,
       "sparkline": [
-        523.0,
         523.88,
         517.99,
         506.24,
@@ -138,37 +129,32 @@
         458.57,
         476.88,
         457.89,
-        441.6
+        441.6,
+        437.98
       ],
       "extended_hours": {
-        "market_state": "POSTPOST",
+        "market_state": "REGULAR",
         "regular": {
-          "price": 441.6,
-          "prev_close": 457.89,
-          "change": -16.29,
-          "change_pct": -3.558,
-          "time": 1796936401
+          "price": 438.02,
+          "prev_close": 441.6,
+          "change": -3.58,
+          "change_pct": -0.811,
+          "time": 1797000884
         },
         "pre": null,
-        "post": {
-          "price": 440.02,
-          "change": -1.5800171,
-          "change_pct": -0.35779372,
-          "time": 1796950782
-        }
+        "post": null
       }
     },
     "TSM": {
-      "price": 324.26,
-      "prev_close": 341.43,
-      "change": -17.17,
-      "change_pct": -5.029,
-      "high": 340.58,
-      "low": 323.66,
-      "open": 334.5,
-      "quote_time": 1796936400,
+      "price": 325.1,
+      "prev_close": 324.26,
+      "change": 0.84,
+      "change_pct": 0.259,
+      "high": 325.9163,
+      "low": 321.585,
+      "open": 321.585,
+      "quote_time": 1797000856,
       "sparkline": [
-        405.49,
         398.73,
         373.45,
         359.69,
@@ -187,37 +173,32 @@
         340.8,
         337.64,
         341.43,
-        324.26
+        324.26,
+        325.16
       ],
       "extended_hours": {
-        "market_state": "POSTPOST",
+        "market_state": "REGULAR",
         "regular": {
-          "price": 324.26,
-          "prev_close": 340.37,
-          "change": -16.11,
-          "change_pct": -4.733,
-          "time": 1796936402
+          "price": 325.03,
+          "prev_close": 324.26,
+          "change": 0.77,
+          "change_pct": 0.237,
+          "time": 1797000884
         },
         "pre": null,
-        "post": {
-          "price": 322.25,
-          "change": -2.0100098,
-          "change_pct": -0.6198759,
-          "time": 1796950790
-        }
+        "post": null
       }
     },
     "GOOGL": {
-      "price": 271.98,
-      "prev_close": 282.54,
-      "change": -10.56,
-      "change_pct": -3.738,
-      "high": 282.29,
-      "low": 270.56,
-      "open": 279.37,
-      "quote_time": 1796936400,
+      "price": 264.9,
+      "prev_close": 271.98,
+      "change": -7.08,
+      "change_pct": -2.603,
+      "high": 269.399,
+      "low": 263.75,
+      "open": 266.825,
+      "quote_time": 1797000857,
       "sparkline": [
-        298.7,
         295.77,
         283.72,
         280.2,
@@ -236,35 +217,31 @@
         287.75,
         284.55,
         282.54,
-        271.98
+        271.98,
+        265.15
       ],
       "extended_hours": {
-        "market_state": "POSTPOST",
+        "market_state": "REGULAR",
         "regular": {
-          "price": 271.98,
-          "prev_close": 282.54,
-          "change": -10.56,
-          "change_pct": -3.738,
-          "time": 1796936401
+          "price": 265.11,
+          "prev_close": 271.98,
+          "change": -6.87,
+          "change_pct": -2.526,
+          "time": 1797000885
         },
         "pre": null,
-        "post": {
-          "price": 269.87,
-          "change": -2.1100159,
-          "change_pct": -0.77579814,
-          "time": 1796950789
-        }
+        "post": null
       }
     },
     "AMZN": {
-      "price": 249.89,
-      "prev_close": 257.55,
-      "change": -7.66,
-      "change_pct": -2.974,
-      "high": 258.53,
-      "low": 249.185,
-      "open": 254.77,
-      "quote_time": 1796936400,
+      "price": 251.81,
+      "prev_close": 249.89,
+      "change": 1.92,
+      "change_pct": 0.768,
+      "high": 253.94,
+      "low": 249.37,
+      "open": 249.37,
+      "quote_time": 1797000857,
       "sparkline": [
         267.44,
         266.66,
@@ -288,34 +265,28 @@
         249.89
       ],
       "extended_hours": {
-        "market_state": "POSTPOST",
+        "market_state": "REGULAR",
         "regular": {
-          "price": 249.89,
-          "prev_close": 257.55,
-          "change": -7.66,
-          "change_pct": -2.974,
-          "time": 1796936400
+          "price": 251.935,
+          "prev_close": 249.89,
+          "change": 2.045,
+          "change_pct": 0.818,
+          "time": 1797000883
         },
         "pre": null,
-        "post": {
-          "price": 249.45,
-          "change": -0.44000244,
-          "change_pct": -0.17607845,
-          "time": 1796950797
-        }
+        "post": null
       }
     },
     "UMC": {
-      "price": 13.06,
-      "prev_close": 13.63,
-      "change": -0.57,
-      "change_pct": -4.182,
-      "high": 13.575,
-      "low": 13,
-      "open": 13.37,
-      "quote_time": 1796936400,
+      "price": 12.88,
+      "prev_close": 13.06,
+      "change": -0.18,
+      "change_pct": -1.378,
+      "high": 12.945,
+      "low": 12.695,
+      "open": 12.695,
+      "quote_time": 1797000856,
       "sparkline": [
-        15.76,
         15.4,
         14.34,
         14.14,
@@ -334,37 +305,32 @@
         13.27,
         13.34,
         13.63,
-        13.06
+        13.06,
+        12.89
       ],
       "extended_hours": {
-        "market_state": "POSTPOST",
+        "market_state": "REGULAR",
         "regular": {
-          "price": 13.06,
-          "prev_close": 13.63,
-          "change": -0.57,
-          "change_pct": -4.182,
-          "time": 1796936402
+          "price": 12.89,
+          "prev_close": 13.06,
+          "change": -0.17,
+          "change_pct": -1.302,
+          "time": 1797000874
         },
         "pre": null,
-        "post": {
-          "price": 12.92,
-          "change": -0.14000034,
-          "change_pct": -1.0719781,
-          "time": 1796949901
-        }
+        "post": null
       }
     },
     "ASX": {
-      "price": 31.22,
-      "prev_close": 32.98,
-      "change": -1.76,
-      "change_pct": -5.337,
-      "high": 32.91,
-      "low": 31.135,
-      "open": 32.03,
-      "quote_time": 1796936400,
+      "price": 30.15,
+      "prev_close": 31.22,
+      "change": -1.07,
+      "change_pct": -3.427,
+      "high": 30.49,
+      "low": 29.755,
+      "open": 29.985,
+      "quote_time": 1797000857,
       "sparkline": [
-        36.29,
         35.55,
         32.8,
         31.83,
@@ -383,37 +349,32 @@
         32.16,
         32.07,
         32.98,
-        31.22
+        31.22,
+        30.19
       ],
       "extended_hours": {
-        "market_state": "POSTPOST",
+        "market_state": "REGULAR",
         "regular": {
-          "price": 31.22,
-          "prev_close": 32.98,
-          "change": -1.76,
-          "change_pct": -5.337,
-          "time": 1796936402
+          "price": 30.17,
+          "prev_close": 31.22,
+          "change": -1.05,
+          "change_pct": -3.363,
+          "time": 1797000884
         },
         "pre": null,
-        "post": {
-          "price": 30.5,
-          "change": -0.7199993,
-          "change_pct": -2.3062117,
-          "time": 1796950707
-        }
+        "post": null
       }
     },
     "CHT": {
-      "price": 51.49,
-      "prev_close": 51.01,
-      "change": 0.48,
-      "change_pct": 0.941,
-      "high": 51.5999,
-      "low": 50.81,
-      "open": 50.81,
-      "quote_time": 1796936400,
+      "price": 51.43,
+      "prev_close": 51.49,
+      "change": -0.06,
+      "change_pct": -0.117,
+      "high": 51.45,
+      "low": 51.07,
+      "open": 51.305,
+      "quote_time": 1797000599,
       "sparkline": [
-        49.09,
         49.87,
         49.8,
         49.38,
@@ -432,24 +393,20 @@
         50.7,
         50.58,
         51.01,
-        51.49
+        51.49,
+        51.27
       ],
       "extended_hours": {
-        "market_state": "POSTPOST",
+        "market_state": "REGULAR",
         "regular": {
-          "price": 51.49,
-          "prev_close": 51.01,
-          "change": 0.48,
-          "change_pct": 0.941,
-          "time": 1796936402
+          "price": 51.27,
+          "prev_close": 51.49,
+          "change": -0.22,
+          "change_pct": -0.427,
+          "time": 1796999670
         },
         "pre": null,
-        "post": {
-          "price": 51.49,
-          "change": 0.0,
-          "change_pct": 0.0,
-          "time": 1796936912
-        }
+        "post": null
       }
     }
   }
