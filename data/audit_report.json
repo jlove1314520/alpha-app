@@ -1,56 +1,59 @@
 {
- "generated_at": "2026-12-10T13:50:56.610324+08:00",
- "duration_sec": 7.4,
+ "generated_at": "2026-12-11T15:43:52.636249+08:00",
+ "duration_sec": 8.9,
  "reference": {
   "twse": {
    "ok": true,
-   "rows": 1398,
-   "usable": 1236
+   "rows": 1399,
+   "usable": 1235
   },
   "tpex": {
    "ok": true,
    "rows": 1023,
-   "usable": 874
+   "usable": 890
   }
  },
- "universe": 2110,
- "reference_date": "2026-12-09",
- "listed_universe_size": 2158,
+ "universe": 2125,
+ "reference_date": "2026-12-10",
+ "listed_universe_size": 2159,
  "stocks_with_violation": 2,
  "code_free_violations": 0,
  "completeness_gap_stocks": 0,
  "completeness_gap_rate": 0.0,
- "violation_rate": 0.00095,
+ "violation_rate": 0.00094,
  "violation_rate_gate": 0.01,
  "gate_pass": true,
  "informational_only_checks": [
   "e_pe"
  ],
  "a4_mixed_date": {
-  "max_date": "2026-12-09",
-  "checked": 2110,
+  "max_date": "2026-12-10",
+  "checked": 2125,
   "mixed_date_count": 0,
   "mixed_date_rate": 0.0,
   "mixed_date_codes_sample": [],
   "note": "全市場（universe=官方今日有收盤價的普通股/ETF）比對price_history.json每檔最後一筆日期與當日最大日期，落後>=1個交易日即計入，不設價差門檻。刻意獨立於violation_rate/informational_only_checks之外，見check_a4_mixed_date()docstring。"
  },
  "a_price_source_unverifiable_breakdown": {
-  "TWSE｜quotes_tw.json｜quotes_tw 沒有這檔（只含自選／觀察清單）": 1061,
-  "TPEx｜quotes_tw.json｜quotes_tw 沒有這檔（只含自選／觀察清單）": 810
+  "TWSE｜quotes_tw.json｜quotes_tw 沒有這檔（只含自選／觀察清單）": 1074,
+  "TPEx｜quotes_tw.json｜quotes_tw 沒有這檔（只含自選／觀察清單）": 809,
+  "TWSE｜quotes_tw.json｜快照日期≠官方參考日": 161,
+  "TPEx｜quotes_tw.json｜快照日期≠官方參考日": 81,
+  "TWSE｜sparklines.json｜沒有這檔或值為空": 1
  },
- "total_violations": 75,
+ "total_violations": 74,
  "by_check": {
   "a_price_source": {
-   "checked": 6569,
+   "checked": 6374,
    "violations": 0,
-   "unverifiable": 1871,
+   "unverifiable": 2126,
    "note": ""
   },
   "a2_not_in_official": {
    "checked": 0,
    "violations": 0,
    "unverifiable": 0,
-   "note": "歷史檔案（price_history）另有 526 個已下市代號，屬正常歷史保留，不列違規"
+   "note": "歷史檔案（price_history）另有 512 個已下市代號，屬正常歷史保留，不列違規"
   },
   "a3_stale_price": {
    "checked": 1987,
@@ -59,15 +62,15 @@
    "note": ""
   },
   "c_range": {
-   "checked": 2110,
+   "checked": 2124,
    "violations": 0,
-   "unverifiable": 0,
+   "unverifiable": 1,
    "note": ""
   },
   "e_pe": {
-   "checked": 1249,
-   "violations": 73,
-   "unverifiable": 861,
+   "checked": 1261,
+   "violations": 72,
+   "unverifiable": 864,
    "note": ""
   },
   "f_null_as_number": {
@@ -89,9 +92,9 @@
    "code": "5314",
    "name": "世紀*",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 6.35,
-   "official": 22.16,
-   "diff_pct": 248.88,
+   "ours": 6.58,
+   "official": 22.95,
+   "diff_pct": 248.79,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -99,9 +102,9 @@
    "code": "8932",
    "name": "智通*",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 84.09,
-   "official": 23.96,
-   "diff_pct": 71.51,
+   "ours": 87.27,
+   "official": 24.87,
+   "diff_pct": 71.5,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -109,8 +112,8 @@
    "code": "4906",
    "name": "正文",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 629.0,
-   "official": 1048.33,
+   "ours": 659.0,
+   "official": 1098.33,
    "diff_pct": 66.67,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -119,8 +122,8 @@
    "code": "6216",
    "name": "居易",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 586.67,
-   "official": 880.0,
+   "ours": 598.33,
+   "official": 897.5,
    "diff_pct": 50.0,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -129,9 +132,9 @@
    "code": "6669",
    "name": "緯穎",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 8.83,
-   "official": 13.1,
-   "diff_pct": 48.42,
+   "ours": 8.8,
+   "official": 13.06,
+   "diff_pct": 48.47,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -139,9 +142,9 @@
    "code": "9943",
    "name": "好樂迪",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 7.84,
-   "official": 11.61,
-   "diff_pct": 48.01,
+   "ours": 7.85,
+   "official": 11.62,
+   "diff_pct": 47.98,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -149,8 +152,8 @@
    "code": "2033",
    "name": "佳大",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 233.1,
-   "official": 338.0,
+   "ours": 239.66,
+   "official": 347.5,
    "diff_pct": 45.0,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -159,9 +162,9 @@
    "code": "3714",
    "name": "富采",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 32.75,
-   "official": 18.89,
-   "diff_pct": 42.32,
+   "ours": 33.36,
+   "official": 19.24,
+   "diff_pct": 42.33,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -179,9 +182,9 @@
    "code": "8050",
    "name": "廣積",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 13.53,
-   "official": 18.78,
-   "diff_pct": 38.81,
+   "ours": 13.36,
+   "official": 18.54,
+   "diff_pct": 38.79,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -189,9 +192,9 @@
    "code": "6579",
    "name": "研揚",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 12.77,
-   "official": 17.22,
-   "diff_pct": 34.81,
+   "ours": 12.86,
+   "official": 17.33,
+   "diff_pct": 34.75,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -199,8 +202,8 @@
    "code": "6908",
    "name": "宏碁遊戲-創",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 695.0,
-   "official": 926.67,
+   "ours": 727.5,
+   "official": 970.0,
    "diff_pct": 33.33,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -209,9 +212,9 @@
    "code": "5386",
    "name": "青雲",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 1.83,
-   "official": 2.39,
-   "diff_pct": 30.57,
+   "ours": 1.88,
+   "official": 2.46,
+   "diff_pct": 30.78,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -219,9 +222,9 @@
    "code": "3152",
    "name": "璟德",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 25.0,
-   "official": 17.74,
-   "diff_pct": 29.04,
+   "ours": 25.91,
+   "official": 18.39,
+   "diff_pct": 29.02,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -229,19 +232,9 @@
    "code": "2938",
    "name": "床的世界",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 8.92,
-   "official": 11.38,
-   "diff_pct": 27.61,
-   "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
-  },
-  {
-   "check": "e_pe",
-   "code": "6108",
-   "name": "競國",
-   "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 15.0,
-   "official": 11.09,
-   "diff_pct": 26.07,
+   "ours": 8.95,
+   "official": 11.42,
+   "diff_pct": 27.64,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -249,8 +242,8 @@
    "code": "2002",
    "name": "中鋼",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 585.0,
-   "official": 438.75,
+   "ours": 590.0,
+   "official": 442.5,
    "diff_pct": 25.0,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -259,8 +252,8 @@
    "code": "3504",
    "name": "揚明光",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 885.0,
-   "official": 1106.25,
+   "ours": 900.0,
+   "official": 1125.0,
    "diff_pct": 25.0,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -269,8 +262,8 @@
    "code": "6451",
    "name": "訊芯-KY",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 882.0,
-   "official": 1102.5,
+   "ours": 908.0,
+   "official": 1135.0,
    "diff_pct": 25.0,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -279,9 +272,19 @@
    "code": "1529",
    "name": "樂事綠能",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 26.22,
-   "official": 32.58,
+   "ours": 27.07,
+   "official": 33.64,
    "diff_pct": 24.26,
+   "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
+  },
+  {
+   "check": "e_pe",
+   "code": "3290",
+   "name": "東浦",
+   "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
+   "ours": 9.48,
+   "official": 7.3,
+   "diff_pct": 22.98,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   }
  ],
@@ -290,9 +293,9 @@
    "check": "a3_stale_price",
    "code": "3064",
    "name": "泰偉",
-   "detail": "這一檔在選股榜單上，但本地價格已落後官方最新交易日 15 天",
+   "detail": "這一檔在選股榜單上，但本地價格已落後官方最新交易日 16 天",
    "ours": "2026-11-24",
-   "official": "2026-12-09",
+   "official": "2026-12-10",
    "diff_pct": null,
    "source": "quotes_all_tw.json / price_history.json"
   },
@@ -300,9 +303,9 @@
    "check": "a3_stale_price",
    "code": "8084",
    "name": "巨虹",
-   "detail": "這一檔在選股榜單上，但本地價格已落後官方最新交易日 22 天",
+   "detail": "這一檔在選股榜單上，但本地價格已落後官方最新交易日 23 天",
    "ours": "2026-11-17",
-   "official": "2026-12-09",
+   "official": "2026-12-10",
    "diff_pct": null,
    "source": "quotes_all_tw.json / price_history.json"
   },
@@ -311,8 +314,8 @@
    "code": "1101",
    "name": "台泥",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 78.06,
-   "official": 69.14,
+   "ours": 78.71,
+   "official": 69.71,
    "diff_pct": 11.43,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -321,8 +324,8 @@
    "code": "1452",
    "name": "宏益",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 99.9,
-   "official": 111.0,
+   "ours": 100.0,
+   "official": 111.11,
    "diff_pct": 11.11,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -331,8 +334,8 @@
    "code": "1529",
    "name": "樂事綠能",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 26.22,
-   "official": 32.58,
+   "ours": 27.07,
+   "official": 33.64,
    "diff_pct": 24.26,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -341,9 +344,9 @@
    "code": "1563",
    "name": "巧新",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 23.52,
-   "official": 19.22,
-   "diff_pct": 18.27,
+   "ours": 23.79,
+   "official": 19.44,
+   "diff_pct": 18.28,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -351,9 +354,9 @@
    "code": "1586",
    "name": "和勤",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 34.18,
-   "official": 41.88,
-   "diff_pct": 22.51,
+   "ours": 34.29,
+   "official": 42.0,
+   "diff_pct": 22.5,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -361,9 +364,9 @@
    "code": "1808",
    "name": "潤隆",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 9.31,
-   "official": 7.39,
-   "diff_pct": 20.59,
+   "ours": 9.16,
+   "official": 7.28,
+   "diff_pct": 20.55,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -371,8 +374,8 @@
    "code": "2002",
    "name": "中鋼",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 585.0,
-   "official": 438.75,
+   "ours": 590.0,
+   "official": 442.5,
    "diff_pct": 25.0,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -381,8 +384,8 @@
    "code": "2033",
    "name": "佳大",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 233.1,
-   "official": 338.0,
+   "ours": 239.66,
+   "official": 347.5,
    "diff_pct": 45.0,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -391,9 +394,9 @@
    "code": "2243",
    "name": "宏旭-KY",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 20.51,
-   "official": 22.82,
-   "diff_pct": 11.28,
+   "ours": 20.91,
+   "official": 23.27,
+   "diff_pct": 11.27,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -401,9 +404,9 @@
    "code": "2249",
    "name": "湧盛",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 5.12,
-   "official": 5.84,
-   "diff_pct": 14.01,
+   "ours": 5.24,
+   "official": 5.97,
+   "diff_pct": 14.02,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -411,9 +414,9 @@
    "code": "2348",
    "name": "海悅",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 8.37,
-   "official": 9.75,
-   "diff_pct": 16.42,
+   "ours": 8.56,
+   "official": 9.96,
+   "diff_pct": 16.35,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -421,9 +424,9 @@
    "code": "2436",
    "name": "偉詮電",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 7.63,
-   "official": 8.42,
-   "diff_pct": 10.32,
+   "ours": 7.76,
+   "official": 8.56,
+   "diff_pct": 10.37,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -431,8 +434,8 @@
    "code": "2440",
    "name": "太空梭",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 120.0,
-   "official": 133.33,
+   "ours": 123.5,
+   "official": 137.22,
    "diff_pct": 11.11,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -441,9 +444,9 @@
    "code": "2442",
    "name": "新美齊",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 1.97,
-   "official": 2.39,
-   "diff_pct": 21.42,
+   "ours": 2.09,
+   "official": 2.54,
+   "diff_pct": 21.45,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -451,8 +454,8 @@
    "code": "2462",
    "name": "良得電",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 398.75,
-   "official": 319.0,
+   "ours": 412.5,
+   "official": 330.0,
    "diff_pct": 20.0,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -461,8 +464,8 @@
    "code": "2474",
    "name": "可成",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 17.31,
-   "official": 15.5,
+   "ours": 17.7,
+   "official": 15.85,
    "diff_pct": 10.44,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -471,9 +474,9 @@
    "code": "2528",
    "name": "皇普",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 10.21,
-   "official": 8.93,
-   "diff_pct": 12.53,
+   "ours": 10.63,
+   "official": 9.29,
+   "diff_pct": 12.6,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -481,8 +484,8 @@
    "code": "2534",
    "name": "宏盛",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 160.56,
-   "official": 180.63,
+   "ours": 163.89,
+   "official": 184.38,
    "diff_pct": 12.5,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -491,9 +494,9 @@
    "code": "2724",
    "name": "藝舍-KY",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 171.67,
-   "official": 147.14,
-   "diff_pct": 14.29,
+   "ours": 170.83,
+   "official": 146.43,
+   "diff_pct": 14.28,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -501,9 +504,9 @@
    "code": "2755",
    "name": "揚秦",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 12.15,
-   "official": 13.68,
-   "diff_pct": 12.63,
+   "ours": 12.18,
+   "official": 13.71,
+   "diff_pct": 12.59,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -511,9 +514,9 @@
    "code": "2938",
    "name": "床的世界",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 8.92,
-   "official": 11.38,
-   "diff_pct": 27.61,
+   "ours": 8.95,
+   "official": 11.42,
+   "diff_pct": 27.64,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -531,9 +534,9 @@
    "code": "3135",
    "name": "凌航",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 2.93,
-   "official": 3.26,
-   "diff_pct": 11.35,
+   "ours": 3.01,
+   "official": 3.36,
+   "diff_pct": 11.49,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -541,9 +544,9 @@
    "code": "3138",
    "name": "耀登",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 65.61,
-   "official": 72.62,
-   "diff_pct": 10.68,
+   "ours": 68.25,
+   "official": 75.53,
+   "diff_pct": 10.67,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -551,9 +554,9 @@
    "code": "3152",
    "name": "璟德",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 25.0,
-   "official": 17.74,
-   "diff_pct": 29.04,
+   "ours": 25.91,
+   "official": 18.39,
+   "diff_pct": 29.02,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -561,9 +564,9 @@
    "code": "3163",
    "name": "波若威",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 50.54,
-   "official": 56.55,
-   "diff_pct": 11.88,
+   "ours": 50.91,
+   "official": 56.96,
+   "diff_pct": 11.89,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -571,9 +574,9 @@
    "code": "3290",
    "name": "東浦",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 9.24,
-   "official": 7.12,
-   "diff_pct": 22.94,
+   "ours": 9.48,
+   "official": 7.3,
+   "diff_pct": 22.98,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -581,9 +584,9 @@
    "code": "3356",
    "name": "奇偶",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 4.71,
-   "official": 4.17,
-   "diff_pct": 11.52,
+   "ours": 4.75,
+   "official": 4.2,
+   "diff_pct": 11.61,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -591,9 +594,9 @@
    "code": "3388",
    "name": "崇越電",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 11.27,
-   "official": 12.59,
-   "diff_pct": 11.7,
+   "ours": 11.47,
+   "official": 12.82,
+   "diff_pct": 11.73,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -601,8 +604,8 @@
    "code": "3489",
    "name": "森寶",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 318.57,
-   "official": 278.75,
+   "ours": 320.0,
+   "official": 280.0,
    "diff_pct": 12.5,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -611,8 +614,8 @@
    "code": "3504",
    "name": "揚明光",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 885.0,
-   "official": 1106.25,
+   "ours": 900.0,
+   "official": 1125.0,
    "diff_pct": 25.0,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -621,9 +624,9 @@
    "code": "3520",
    "name": "華盈",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 184.38,
-   "official": 210.71,
-   "diff_pct": 14.28,
+   "ours": 187.5,
+   "official": 214.29,
+   "diff_pct": 14.29,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -641,9 +644,9 @@
    "code": "3550",
    "name": "聯穎",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 30.0,
-   "official": 26.07,
-   "diff_pct": 13.1,
+   "ours": 31.13,
+   "official": 27.05,
+   "diff_pct": 13.11,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -651,9 +654,9 @@
    "code": "3709",
    "name": "鑫聯大投控",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 3.4,
-   "official": 3.84,
-   "diff_pct": 12.95,
+   "ours": 3.53,
+   "official": 4.0,
+   "diff_pct": 13.16,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -661,9 +664,9 @@
    "code": "3714",
    "name": "富采",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 32.75,
-   "official": 18.89,
-   "diff_pct": 42.32,
+   "ours": 33.36,
+   "official": 19.24,
+   "diff_pct": 42.33,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -671,9 +674,9 @@
    "code": "4303",
    "name": "信立",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 14.53,
-   "official": 17.87,
-   "diff_pct": 22.96,
+   "ours": 15.07,
+   "official": 18.52,
+   "diff_pct": 22.92,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -681,9 +684,9 @@
    "code": "4534",
    "name": "慶騰",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 49.41,
-   "official": 38.18,
-   "diff_pct": 22.73,
+   "ours": 51.18,
+   "official": 39.55,
+   "diff_pct": 22.72,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -691,8 +694,8 @@
    "code": "4747",
    "name": "強生",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 69.21,
-   "official": 57.17,
+   "ours": 71.32,
+   "official": 58.91,
    "diff_pct": 17.4,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -701,8 +704,8 @@
    "code": "4906",
    "name": "正文",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 629.0,
-   "official": 1048.33,
+   "ours": 659.0,
+   "official": 1098.33,
    "diff_pct": 66.67,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -711,8 +714,8 @@
    "code": "4971",
    "name": "IET-KY",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 58.89,
-   "official": 66.52,
+   "ours": 59.37,
+   "official": 67.06,
    "diff_pct": 12.95,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -721,9 +724,9 @@
    "code": "4977",
    "name": "眾達-KY",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 23.69,
-   "official": 26.69,
-   "diff_pct": 12.67,
+   "ours": 24.91,
+   "official": 28.06,
+   "diff_pct": 12.66,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -731,9 +734,9 @@
    "code": "5206",
    "name": "坤悅",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 3.43,
-   "official": 3.86,
-   "diff_pct": 12.43,
+   "ours": 3.54,
+   "official": 3.98,
+   "diff_pct": 12.41,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -741,8 +744,8 @@
    "code": "5309",
    "name": "系統電",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 118.46,
-   "official": 135.88,
+   "ours": 123.59,
+   "official": 141.76,
    "diff_pct": 14.7,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -751,9 +754,9 @@
    "code": "5314",
    "name": "世紀*",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 6.35,
-   "official": 22.16,
-   "diff_pct": 248.88,
+   "ours": 6.58,
+   "official": 22.95,
+   "diff_pct": 248.79,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -761,9 +764,9 @@
    "code": "5386",
    "name": "青雲",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 1.83,
-   "official": 2.39,
-   "diff_pct": 30.57,
+   "ours": 1.88,
+   "official": 2.46,
+   "diff_pct": 30.78,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -771,19 +774,9 @@
    "code": "5512",
    "name": "力麒",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 60.6,
-   "official": 67.33,
+   "ours": 61.2,
+   "official": 68.0,
    "diff_pct": 11.11,
-   "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
-  },
-  {
-   "check": "e_pe",
-   "code": "6108",
-   "name": "競國",
-   "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 15.0,
-   "official": 11.09,
-   "diff_pct": 26.07,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -791,9 +784,9 @@
    "code": "6176",
    "name": "瑞儀",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 10.69,
-   "official": 8.35,
-   "diff_pct": 21.9,
+   "ours": 10.84,
+   "official": 8.46,
+   "diff_pct": 21.92,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -801,9 +794,9 @@
    "code": "6186",
    "name": "新潤",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 12.93,
-   "official": 14.9,
-   "diff_pct": 15.24,
+   "ours": 13.39,
+   "official": 15.43,
+   "diff_pct": 15.22,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -811,8 +804,8 @@
    "code": "6207",
    "name": "雷科",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 49.81,
-   "official": 55.03,
+   "ours": 50.19,
+   "official": 55.45,
    "diff_pct": 10.48,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -821,8 +814,8 @@
    "code": "6216",
    "name": "居易",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 586.67,
-   "official": 880.0,
+   "ours": 598.33,
+   "official": 897.5,
    "diff_pct": 50.0,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -831,9 +824,9 @@
    "code": "6241",
    "name": "鑫永洋",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 15.47,
-   "official": 17.47,
-   "diff_pct": 12.94,
+   "ours": 16.51,
+   "official": 18.65,
+   "diff_pct": 12.96,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -841,9 +834,9 @@
    "code": "6432",
    "name": "今展科",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 20.3,
-   "official": 22.39,
-   "diff_pct": 10.32,
+   "ours": 21.06,
+   "official": 23.23,
+   "diff_pct": 10.31,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -851,8 +844,8 @@
    "code": "6451",
    "name": "訊芯-KY",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 882.0,
-   "official": 1102.5,
+   "ours": 908.0,
+   "official": 1135.0,
    "diff_pct": 25.0,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -861,9 +854,9 @@
    "code": "6465",
    "name": "威潤",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 8.9,
-   "official": 10.7,
-   "diff_pct": 20.24,
+   "ours": 9.15,
+   "official": 11.0,
+   "diff_pct": 20.27,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -871,8 +864,8 @@
    "code": "6488",
    "name": "環球晶",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 27.03,
-   "official": 29.84,
+   "ours": 28.0,
+   "official": 30.91,
    "diff_pct": 10.41,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -881,9 +874,9 @@
    "code": "6579",
    "name": "研揚",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 12.77,
-   "official": 17.22,
-   "diff_pct": 34.81,
+   "ours": 12.86,
+   "official": 17.33,
+   "diff_pct": 34.75,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -891,8 +884,8 @@
    "code": "6597",
    "name": "立誠",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 648.89,
-   "official": 730.0,
+   "ours": 710.0,
+   "official": 798.75,
    "diff_pct": 12.5,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -901,9 +894,9 @@
    "code": "6669",
    "name": "緯穎",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 8.83,
-   "official": 13.1,
-   "diff_pct": 48.42,
+   "ours": 8.8,
+   "official": 13.06,
+   "diff_pct": 48.47,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -911,8 +904,8 @@
    "code": "6715",
    "name": "嘉基",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 148.29,
-   "official": 163.21,
+   "ours": 149.14,
+   "official": 164.15,
    "diff_pct": 10.06,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -921,9 +914,9 @@
    "code": "6821",
    "name": "聯寶",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 28.98,
-   "official": 32.0,
-   "diff_pct": 10.43,
+   "ours": 30.98,
+   "official": 34.22,
+   "diff_pct": 10.44,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -931,9 +924,9 @@
    "code": "6898",
    "name": "程曦資訊",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 8.95,
-   "official": 10.17,
-   "diff_pct": 13.68,
+   "ours": 9.8,
+   "official": 11.13,
+   "diff_pct": 13.63,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -941,8 +934,8 @@
    "code": "6908",
    "name": "宏碁遊戲-創",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 695.0,
-   "official": 926.67,
+   "ours": 727.5,
+   "official": 970.0,
    "diff_pct": 33.33,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
@@ -951,9 +944,9 @@
    "code": "6947",
    "name": "台鎔科技",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 24.66,
-   "official": 28.7,
-   "diff_pct": 16.38,
+   "ours": 24.47,
+   "official": 28.47,
+   "diff_pct": 16.37,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -961,9 +954,9 @@
    "code": "6967",
    "name": "汎瑋材料",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 11.43,
-   "official": 14.02,
-   "diff_pct": 22.62,
+   "ours": 11.53,
+   "official": 14.13,
+   "diff_pct": 22.58,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -971,9 +964,9 @@
    "code": "8050",
    "name": "廣積",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 13.53,
-   "official": 18.78,
-   "diff_pct": 38.81,
+   "ours": 13.36,
+   "official": 18.54,
+   "diff_pct": 38.79,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -981,9 +974,9 @@
    "code": "8112",
    "name": "至上",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 3.66,
-   "official": 4.09,
-   "diff_pct": 11.76,
+   "ours": 3.68,
+   "official": 4.12,
+   "diff_pct": 11.85,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -991,9 +984,9 @@
    "code": "8421",
    "name": "旭源",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 21.94,
-   "official": 25.19,
-   "diff_pct": 14.84,
+   "ours": 22.5,
+   "official": 25.83,
+   "diff_pct": 14.8,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -1001,9 +994,9 @@
    "code": "8429",
    "name": "金麗-KY",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 47.1,
-   "official": 52.33,
-   "diff_pct": 11.1,
+   "ours": 47.3,
+   "official": 52.56,
+   "diff_pct": 11.12,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -1011,9 +1004,9 @@
    "code": "8932",
    "name": "智通*",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 84.09,
-   "official": 23.96,
-   "diff_pct": 71.51,
+   "ours": 87.27,
+   "official": 24.87,
+   "diff_pct": 71.5,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -1021,9 +1014,9 @@
    "code": "9941",
    "name": "裕融",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 8.9,
-   "official": 9.96,
-   "diff_pct": 11.85,
+   "ours": 9.02,
+   "official": 10.09,
+   "diff_pct": 11.84,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   },
   {
@@ -1031,9 +1024,9 @@
    "code": "9943",
    "name": "好樂迪",
    "detail": "本方用近四季EPS推算的本益比與官方本益比對不起來（基礎可能不同，見下方e_pe informational說明，本檢查不計入violation_rate）",
-   "ours": 7.84,
-   "official": 11.61,
-   "diff_pct": 48.01,
+   "ours": 7.85,
+   "official": 11.62,
+   "diff_pct": 47.98,
    "source": "stock_detail.json（推算） vs fundamentals.json（官方）"
   }
  ],
@@ -1745,7 +1738,7 @@
   "note": "由 scripts/check_external_connectivity.py 每 5 分鐘更新。產出檔停擺依據修改時間判定；connectivity_alerts 額外納入internet/tailscale/ibkr_gateway 這類「行程活著但連不上」的連續失敗告警（2026-09-15新增，此前只印在log沒亮燈，IBKR斷線6天才被發現就是這個缺口）。"
  },
  "self_check": {
-  "checked_at": "2026-12-10T13:49:18.410241+08:00",
+  "checked_at": "2026-12-11T15:40:59.965399+08:00",
   "ok": true,
   "checks": [
    {
@@ -1767,7 +1760,7 @@
   "note": "audit.yml 每次執行最前面跑，確認後面幾支腳本要用到的 import/常數撈得到——2026-09-10~17 因 data_audit.py 誤刪 TWSE_COMPANY 導致build_listed_universe.py 連續一週 ImportError 全滅，但audit_report.json 本身完全沒有任何紀錄，只能靠 gh run list 才查得到，這個欄位就是補這個盲點。"
  },
  "domain_blocklist_scan": {
-  "checked_at": "2026-12-10T13:49:18.410241+08:00",
+  "checked_at": "2026-12-11T15:40:59.965399+08:00",
   "domains": [
    "mopsov.twse.com.tw",
    "doc.twse.com.tw",
@@ -2112,7 +2105,7 @@
   "note": "2026-09-20合規.三：掃repo全部.py找黑名單網域硬寫字串（黑名單來源research/net_guard.py::DOMAIN_BLOCKLIST）。unguarded=True代表該檔案提到黑名單網域卻沒有`import net_guard`，是最可能重演2026-09-19 mopsov違規事件的檔案，由check_external_connectivity.py轉成local_task_health告警。"
  },
  "queue_depth_sync": {
-  "checked_at": "2026-12-10T13:49:18.410241+08:00",
+  "checked_at": "2026-12-11T15:40:59.965399+08:00",
   "ok": true,
   "detail": {
    "ok": true,
@@ -2122,7 +2115,7 @@
   "note": "2026-09-20【Q4前視與#23無法重現】四：確認兩份*_CONTINUATION_PROMPT.txt跟research/queue_depth_config.py（單一事實來源）仍然一致，避免重演2026-09-19門檻更正只同步部分位置、連續5輪沒觸發補件規則的問題。"
  },
  "reproducibility_check": {
-  "checked_at": "2026-12-10T13:49:18.410241+08:00",
+  "checked_at": "2026-12-11T15:40:59.965399+08:00",
   "ok": true,
   "detail": {
    "ok": true,
