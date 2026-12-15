@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-15T16:11:48.512280+08:00",
-  "latest_commit": "5683df1",
+  "updated_at": "2026-12-16T00:02:41.539342+08:00",
+  "latest_commit": "381f0a8",
   "data_files_defaults": "data_files 沒寫 source＝通用解析（讀 generated_at）；沒寫 detail＝無補充說明",
   "data_files": [
     {
       "path": "data/adjustment_anomalies.json",
-      "generated_at": "2026-12-15T14:43:42.661164+08:00",
+      "generated_at": "2026-12-15T16:11:54.036887+08:00",
       "records": 7032,
       "status": "ok"
     },
@@ -18,9 +18,9 @@
     },
     {
       "path": "data/audit_report.json",
-      "generated_at": "2026-12-12T15:46:44.544624+08:00",
-      "records": 74,
-      "status": "stale"
+      "generated_at": "2026-12-15T20:07:00.563234+08:00",
+      "records": 95,
+      "status": "ok"
     },
     {
       "path": "data/auto_heartbeat.json",
@@ -38,7 +38,7 @@
     },
     {
       "path": "data/bls_macro.json",
-      "generated_at": "2026-12-15T08:02:30+00:00",
+      "generated_at": "2026-12-15T15:50:44+00:00",
       "records": 3,
       "source": "BLS官方Public Data API v2（未註冊金鑰，https://api.bls.gov/publicAPI/v2/timeseries/data/）",
       "detail": "序列={'unemployment_rate': 4.0, 'cpi_u': 336.04, 'nonfarm_payrolls': 159209.0} errors=[]",
@@ -66,7 +66,7 @@
     },
     {
       "path": "data/cftc_cot.json",
-      "generated_at": "2026-12-15T08:02:22+00:00",
+      "generated_at": "2026-12-15T15:50:09+00:00",
       "records": 36,
       "source": "CFTC官方 Public Reporting Environment（Socrata，Legacy Futures Only報告），免金鑰",
       "detail": "合約=['sp500', 'nasdaq100', 'vix'] 最新資料日=2026-12-08 errors=[]",
@@ -75,7 +75,7 @@
     {
       "path": "data/company_info.json",
       "generated_at": "2026-09-15T06:05:54.301858+08:00",
-      "records": 3177,
+      "records": 3179,
       "source": "FinMind TaiwanStockInfo（research端本機parquet快取整理，一次性/不常變動）",
       "detail": "2026-09-03回填：取自這個檔案最後一次git commit時間（build_company_info.py當時沒寫時間戳），不是重新產生；下次重跑腳本會寫入真正的產生時間 2026-09-05 已補齊：原 603 檔缺 industry，補後剩 90 檔。剩下的多半是興櫃/已下市/非上市櫃證券，沒有官方產業別可對。",
       "status": "ok"
@@ -96,22 +96,22 @@
     },
     {
       "path": "data/coverage.json",
-      "generated_at": "2026-12-15T08:11:38.527628+00:00",
+      "generated_at": "2026-12-15T16:02:32.209656+00:00",
       "records": 8,
       "source": "通用解析（讀 meta.generated_at）",
       "status": "ok"
     },
     {
       "path": "data/customs_trade.json",
-      "generated_at": "2026-12-15T08:02:30+00:00",
+      "generated_at": "2026-12-15T15:50:44+00:00",
       "records": 1,
       "source": "財政部關務署官方開放資料（data.gov.tw #6053，海關進出口貿易統計），免金鑰",
-      "detail": "latest_date=2026-09 export_total=2771747986.0 import_total=2019777423.0 trade_balance=751970563.0 errors=[\"customs_trade: HTTPSConnectionPool(host='opendata.customs.gov.tw', port=443): Max retries exceeded with url: /data/6053/csv.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='opendata.customs.gov.tw', port=443) at 0x787d2e4625a0>, 'Connection to opendata.customs.gov.tw timed out. (connect timeout=20)'))\"]",
+      "detail": "latest_date=2026-09 export_total=2771747986.0 import_total=2019777423.0 trade_balance=751970563.0 errors=[\"customs_trade: HTTPSConnectionPool(host='opendata.customs.gov.tw', port=443): Max retries exceeded with url: /data/6053/csv.csv (Caused by ConnectTimeoutError(<HTTPSConnection(host='opendata.customs.gov.tw', port=443) at 0x75de80f33e60>, 'Connection to opendata.customs.gov.tw timed out. (connect timeout=20)'))\"]",
       "status": "ok"
     },
     {
       "path": "data/daily_brief.json",
-      "generated_at": "2026-12-15T16:11:36+08:00",
+      "generated_at": "2026-12-16T00:02:29+08:00",
       "records": 7,
       "status": "ok"
     },
@@ -130,7 +130,7 @@
     },
     {
       "path": "data/earnings_calendar.json",
-      "generated_at": "2026-12-15T16:06:27.772523+08:00",
+      "generated_at": "2026-12-15T23:52:39.653609+08:00",
       "records": 6,
       "source": "yfinance Ticker.get_calendar() + get_earnings_dates()（免金鑰）",
       "detail": "coverage=6/6 檔 session已知=6/6 errors=[]",
@@ -138,24 +138,24 @@
     },
     {
       "path": "data/events.json",
-      "generated_at": "2026-12-14T22:27:23.345881+08:00",
-      "records": 16932,
+      "generated_at": "2026-12-15T19:43:47.032919+08:00",
+      "records": 16981,
       "source": "通用解析（讀 fetched_at）",
       "status": "ok"
     },
     {
       "path": "data/events_search.json",
-      "generated_at": "2026-12-14T22:27:23.345881+08:00",
-      "records": 16932,
+      "generated_at": "2026-12-15T19:43:47.032919+08:00",
+      "records": 16981,
       "source": "通用解析（讀 top.fetched_at）",
       "status": "ok"
     },
     {
       "path": "data/ex_dividend_events.json",
-      "generated_at": "2026-12-15T16:03:53.191434+08:00",
-      "records": 509,
+      "generated_at": "2026-12-15T23:51:27.683790+08:00",
+      "records": 514,
       "source": "TWSE官方rwd/zh/exRight/TWT48U（除權除息預告表，免金鑰，只回傳未來約5週內事件）",
-      "detail": "364檔股票累積共509筆事件：已套用457筆、因快取資料缺口過大而安全跳過9筆、尚待處理43筆",
+      "detail": "364檔股票累積共514筆事件：已套用457筆、因快取資料缺口過大而安全跳過9筆、尚待處理48筆",
       "status": "ok"
     },
     {
@@ -173,28 +173,28 @@
     },
     {
       "path": "data/foreign_holding.json",
-      "generated_at": "2026-12-15T08:03:22+00:00",
+      "generated_at": "2026-12-15T15:51:20+00:00",
       "records": 1382,
       "source": "TWSE官方 rwd/zh/fund/MI_QFIIS（外資及陸資投資持股統計，免金鑰）",
-      "detail": "資料日=['20261214'] errors=[]",
+      "detail": "資料日=['20261215'] errors=[]",
       "status": "ok"
     },
     {
       "path": "data/foreign_holding_history.json",
-      "generated_at": "2026-12-15T16:03:22.151729+08:00",
+      "generated_at": "2026-12-15T23:51:20.327589+08:00",
       "records": 1384,
       "source": "通用解析（讀 meta.generated_at）",
       "status": "ok"
     },
     {
       "path": "data/forward_sim_watch.json",
-      "generated_at": "2026-12-15T16:11:36+08:00",
+      "generated_at": "2026-12-16T00:02:29+08:00",
       "records": 14,
       "status": "ok"
     },
     {
       "path": "data/fundamentals.json",
-      "generated_at": "2026-12-15T16:03:14.511361+08:00",
+      "generated_at": "2026-12-15T23:51:15.104369+08:00",
       "records": 2610,
       "source": "起始種子=research端FinMind快取整理；此後累積更新=TWSE openapi(BWIBBU_ALL/t187ap05_L)",
       "detail": "ratios_updated=1086 revenue_updated=1077 errors=[]",
@@ -202,17 +202,17 @@
     },
     {
       "path": "data/futures_institutional.json",
-      "generated_at": "2026-12-15T16:11:48+08:00",
+      "generated_at": "2026-12-16T00:02:41+08:00",
       "records": 44,
       "source": "通用解析（讀 fetched_at）",
       "status": "ok"
     },
     {
       "path": "data/fx.json",
-      "generated_at": "2026-12-15T08:03:15.472207+00:00",
+      "generated_at": "2026-12-15T15:51:16.105993+00:00",
       "records": 1,
       "source": "央行外匯局官方牌告匯率（FTDOpenData015，銀行間每日收盤即期匯率）",
-      "detail": "rate=33.04 date=2026-12-14 errors=[]",
+      "detail": "rate=33.118 date=2026-12-15 errors=[]",
       "status": "ok"
     },
     {
@@ -224,7 +224,7 @@
     },
     {
       "path": "data/industrial_production.json",
-      "generated_at": "2026-12-15T08:02:52+00:00",
+      "generated_at": "2026-12-15T15:51:05+00:00",
       "records": 1,
       "source": "經濟部官方開放資料（data.gov.tw #6607，工業生產統計），免金鑰",
       "detail": "latest_date=2026-10 value=151.3 yoy_pct=29.8 export_orders_date=2026-10 export_orders_musd=123820.0 errors=[]",
@@ -232,38 +232,38 @@
     },
     {
       "path": "data/industry_flow.json",
-      "generated_at": "2026-12-15T16:11:46+08:00",
+      "generated_at": "2026-12-16T00:02:39+08:00",
       "records": 45,
       "source": "通用解析（讀 meta.generated_at）",
       "status": "ok"
     },
     {
       "path": "data/insider_transfer_tw_history.json",
-      "generated_at": "2026-12-12T11:33:48+00:00",
-      "records": 397,
+      "generated_at": "2026-12-15T15:50:41+00:00",
+      "records": 406,
       "source": "通用解析（讀 meta.last_run.fetched_at）",
-      "status": "stale"
+      "status": "ok"
     },
     {
       "path": "data/institutional_history.json",
-      "generated_at": "2026-12-15T16:03:15.038638+08:00",
+      "generated_at": "2026-12-15T23:51:15.591782+08:00",
       "records": 2144,
       "source": "通用解析（讀 meta.generated_at）",
       "status": "ok"
     },
     {
       "path": "data/ir_events.json",
-      "generated_at": "2026-12-14T22:27:23.345881+08:00",
-      "records": 1071,
+      "generated_at": "2026-12-15T19:43:47.032919+08:00",
+      "records": 1119,
       "source": "通用解析（讀 fetched_at）",
       "status": "ok"
     },
     {
       "path": "data/listed_universe.json",
-      "generated_at": "2026-12-12T15:46:43.419074+08:00",
+      "generated_at": "2026-12-15T20:06:30.318492+08:00",
       "records": 2974,
       "source": "通用解析（讀 meta.generated_at）",
-      "status": "stale"
+      "status": "ok"
     },
     {
       "path": "data/live_endpoints.json",
@@ -274,17 +274,17 @@
     },
     {
       "path": "data/margin_by_stock_history.json",
-      "generated_at": "2026-12-15T16:00:08.936330+08:00",
+      "generated_at": "2026-12-15T23:48:14.907486+08:00",
       "records": 2194,
       "source": "通用解析（讀 meta.generated_at）",
       "status": "ok"
     },
     {
       "path": "data/margin_maintenance.json",
-      "generated_at": "2026-12-15T16:06:23.028863+08:00",
+      "generated_at": "2026-12-15T23:52:33.473795+08:00",
       "records": 60,
       "source": "分子=TWSE官方www.twse.com.tw/rwd MI_MARGN 融資融券彙總(逐股融資今日餘額，與分母同一天同一回應)×同日收盤價（STOCK_DAY_ALL；日期不同改用price_history.json同日收盤）加總；分母=同一回應信用交易統計「融資金額(仟元)」今日餘額×1000（2026-10-07 先.四十三-三 起分子分母強制同一天）",
-      "detail": "ratio_pct=149.52 matched_stocks=1249（原本是alpha-data獨立目錄手動產生，已改掛進market.yml排程，見update_margin_maintenance.py）",
+      "detail": "ratio_pct=146.62 matched_stocks=1244（原本是alpha-data獨立目錄手動產生，已改掛進market.yml排程，見update_margin_maintenance.py）",
       "status": "ok"
     },
     {
@@ -295,15 +295,15 @@
     },
     {
       "path": "data/market_tw.json",
-      "generated_at": "2026-12-15T08:00:10+00:00",
+      "generated_at": "2026-12-15T15:48:16+00:00",
       "records": 37,
       "source": "TWSE openapi(MI_INDEX)/TPEx openapi/TAIFEX openapi/TWSE T86",
-      "detail": "sectors=37 institutional_history_days=0 errors=['institutional: HTTPSConnectionPool(host=\\'www.twse.com.tw\\', port=443): Max retries exceeded with url: /rwd/zh/fund/T86?response=json&date=20261215&selectType=ALLBUT0999 (Caused by NameResolutionError(\"HTTPSConnection(host=\\'www.twse.com.tw\\', port=443): Failed to resolve \\'www.twse.com.tw\\' ([Errno -2] Name or service not known)\"))']",
+      "detail": "sectors=37 institutional_history_days=1 errors=[]",
       "status": "ok"
     },
     {
       "path": "data/market_us.json",
-      "generated_at": "2026-12-15T08:01:49+00:00",
+      "generated_at": "2026-12-15T15:49:11+00:00",
       "records": 4,
       "source": "yfinance",
       "detail": "indices=['^DJI', '^GSPC', '^IXIC', '^SOX']",
@@ -318,22 +318,22 @@
     },
     {
       "path": "data/news.json",
-      "generated_at": "2026-12-14T22:27:23.345881+08:00",
+      "generated_at": "2026-12-15T19:43:47.032919+08:00",
       "records": 300,
       "source": "通用解析（讀 fetched_at）",
       "status": "ok"
     },
     {
       "path": "data/news_evidence.json",
-      "generated_at": "2026-12-14T22:34:17.757864+08:00",
-      "records": 97365,
+      "generated_at": "2026-12-15T19:50:43.133484+08:00",
+      "records": 97565,
       "source": "通用解析（讀 meta.generated_at）",
       "status": "ok"
     },
     {
       "path": "data/news_urls.json",
-      "generated_at": "2026-12-14T22:27:37.735761+08:00",
-      "records": 128254,
+      "generated_at": "2026-12-15T19:44:02.712750+08:00",
+      "records": 129671,
       "source": "通用解析（讀 meta.generated_at）",
       "status": "ok"
     },
@@ -360,13 +360,13 @@
     },
     {
       "path": "data/paper_10.json",
-      "generated_at": "2026-12-15T16:11:29+08:00",
+      "generated_at": "2026-12-16T00:02:23+08:00",
       "records": 12,
       "status": "ok"
     },
     {
       "path": "data/paper_11.json",
-      "generated_at": "2026-12-15T16:11:29+08:00",
+      "generated_at": "2026-12-16T00:02:24+08:00",
       "records": 20,
       "status": "ok"
     },
@@ -378,61 +378,61 @@
     },
     {
       "path": "data/paper_13.json",
-      "generated_at": "2026-12-15T16:11:30+08:00",
+      "generated_at": "2026-12-16T00:02:24+08:00",
       "records": null,
       "status": "ok"
     },
     {
       "path": "data/paper_14.json",
-      "generated_at": "2026-12-15T16:11:31+08:00",
+      "generated_at": "2026-12-16T00:02:25+08:00",
       "records": null,
       "status": "ok"
     },
     {
       "path": "data/paper_15.json",
-      "generated_at": "2026-12-15T16:11:32+08:00",
+      "generated_at": "2026-12-16T00:02:26+08:00",
       "records": null,
       "status": "ok"
     },
     {
       "path": "data/paper_16.json",
-      "generated_at": "2026-12-15T16:11:32+08:00",
+      "generated_at": "2026-12-16T00:02:26+08:00",
       "records": 4,
       "status": "ok"
     },
     {
       "path": "data/paper_17.json",
-      "generated_at": "2026-12-15T16:11:33+08:00",
+      "generated_at": "2026-12-16T00:02:27+08:00",
       "records": null,
       "status": "ok"
     },
     {
       "path": "data/paper_18.json",
-      "generated_at": "2026-12-15T16:11:34+08:00",
+      "generated_at": "2026-12-16T00:02:28+08:00",
       "records": null,
       "status": "ok"
     },
     {
       "path": "data/paper_1b.json",
-      "generated_at": "2026-12-15T16:06:43.347651+08:00",
+      "generated_at": "2026-12-15T23:52:54.773197+08:00",
       "records": 3,
       "status": "ok"
     },
     {
       "path": "data/paper_3.json",
-      "generated_at": "2026-12-15T16:06:52.374716+08:00",
+      "generated_at": "2026-12-15T23:53:07.592604+08:00",
       "records": 5,
       "status": "ok"
     },
     {
       "path": "data/paper_4.json",
-      "generated_at": "2026-12-15T16:07:02.176266+08:00",
+      "generated_at": "2026-12-15T23:53:17.453134+08:00",
       "records": 5,
       "status": "ok"
     },
     {
       "path": "data/paper_5.json",
-      "generated_at": "2026-12-15T14:42:55+08:00",
+      "generated_at": "2026-12-15T23:53:25+08:00",
       "records": 15,
       "status": "ok"
     },
@@ -444,19 +444,19 @@
     },
     {
       "path": "data/paper_7.json",
-      "generated_at": "2026-12-15T16:11:21+08:00",
+      "generated_at": "2026-12-16T00:02:14+08:00",
       "records": 20,
       "status": "ok"
     },
     {
       "path": "data/paper_7030.json",
-      "generated_at": "2026-12-15T16:06:42.695267+08:00",
+      "generated_at": "2026-12-15T23:52:54.112477+08:00",
       "records": 3,
       "status": "ok"
     },
     {
       "path": "data/paper_8.json",
-      "generated_at": "2026-12-15T16:11:28+08:00",
+      "generated_at": "2026-12-16T00:02:22+08:00",
       "records": 30,
       "status": "ok"
     },
@@ -481,7 +481,7 @@
     },
     {
       "path": "data/paper_tracking_watch.json",
-      "generated_at": "2026-12-15T16:11:35.628416+08:00",
+      "generated_at": "2026-12-16T00:02:29.475117+08:00",
       "records": 3,
       "status": "ok"
     },
@@ -495,7 +495,7 @@
     },
     {
       "path": "data/picks_ledger.json",
-      "generated_at": "2026-12-15T16:06:35.977144+08:00",
+      "generated_at": "2026-12-15T23:52:47.630940+08:00",
       "records": 233,
       "source": ".github/scripts/build_picks_ledger.py（market.yml排程，三榜產生後、commit前快照，非回測）",
       "detail": "total_snapshots=233 boards=['future', 'momentum', 'value'] latest_snapshot_date_by_board={'value': '2026-12-15', 'momentum': '2026-12-15', 'future': '2026-12-15'}",
@@ -524,7 +524,7 @@
     },
     {
       "path": "data/quotes_all_tw.json",
-      "generated_at": "2026-12-15T16:04:45.848407+08:00",
+      "generated_at": "2026-12-15T23:51:39.493467+08:00",
       "records": 2984,
       "source": "從data/price_history.json衍生的輕量快照（TWSE STOCK_DAY_ALL+TPEx tpex_mainboard_quotes）",
       "detail": "從data/price_history.json每檔最後兩筆算出的輕量快照（收盤/漲跌%/成交值），供類股成分股清單等只需要「今天」資料的功能用，不用載入整份90天歷史。",
@@ -564,21 +564,21 @@
     },
     {
       "path": "data/research.json",
-      "generated_at": "2026-12-15T16:11:39+08:00",
+      "generated_at": "2026-12-16T00:02:33+08:00",
       "records": 1989,
       "source": "通用解析（讀 meta.generated_at）",
       "status": "ok"
     },
     {
       "path": "data/research_radar.json",
-      "generated_at": "2026-12-15T16:11:39+08:00",
-      "records": 814,
+      "generated_at": "2026-12-16T00:02:33+08:00",
+      "records": 834,
       "source": "通用解析（讀 meta.generated_at）",
       "status": "ok"
     },
     {
       "path": "data/research_scorecard.json",
-      "generated_at": "2026-12-15T16:11:35+08:00",
+      "generated_at": "2026-12-16T00:02:29+08:00",
       "records": 6,
       "source": "通用解析（讀 meta.generated_at）",
       "status": "ok"
@@ -599,35 +599,35 @@
     },
     {
       "path": "data/sec_access_status.json",
-      "generated_at": "2026-12-15T16:02:28+08:00",
+      "generated_at": "2026-12-15T23:50:42+08:00",
       "records": 6,
       "status": "ok"
     },
     {
       "path": "data/sector_flow.json",
-      "generated_at": "2026-12-15T16:05:50.489985+08:00",
+      "generated_at": "2026-12-15T23:52:22.632683+08:00",
       "records": 2143,
       "source": "通用解析（讀 meta.generated_at）",
       "status": "ok"
     },
     {
       "path": "data/securities_lending_sell.json",
-      "generated_at": "2026-12-15T08:02:27+00:00",
-      "records": 2339,
+      "generated_at": "2026-12-15T15:50:40+00:00",
+      "records": 1324,
       "source": "TWSE官方rwd/zh/marginTrading/TWT93U「信用額度總量管制餘額表」借券信用管制群組＋TPEx官方openapi tpex_short_sell「上櫃當日融券賣出與借券賣出成交量值」，皆免金鑰",
-      "detail": "TWSE=1323檔(資料日20261214) TPEx=1016檔(資料日1151214) errors=[]",
+      "detail": "TWSE=1324檔(資料日20261215) TPEx=0檔(資料日None) errors=[\"TPEx tpex_short_sell：HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out.\"]",
       "status": "ok"
     },
     {
       "path": "data/securities_lending_sell_history.json",
-      "generated_at": "2026-12-15T08:02:27+00:00",
-      "records": 1324,
+      "generated_at": "2026-12-15T15:50:40+00:00",
+      "records": 1325,
       "source": "通用解析（讀 meta.generated_at）",
       "status": "ok"
     },
     {
       "path": "data/short_lending_available.json",
-      "generated_at": "2026-12-15T08:02:23+00:00",
+      "generated_at": "2026-12-15T15:50:10+00:00",
       "records": 2137,
       "source": "TWSE官方openapi SBL/TWT96U「上市上櫃股票當日可借券賣出股數」，免金鑰",
       "detail": "上市=1262檔 上櫃=875檔",
@@ -635,21 +635,21 @@
     },
     {
       "path": "data/short_lending_available_history.json",
-      "generated_at": "2026-12-15T08:02:23+00:00",
+      "generated_at": "2026-12-15T15:50:10+00:00",
       "records": 1267,
       "source": "通用解析（讀 meta.generated_at）",
       "status": "ok"
     },
     {
       "path": "data/signal_ledger.json",
-      "generated_at": "2026-12-15T16:06:37.455844+08:00",
-      "records": 7277,
+      "generated_at": "2026-12-15T23:52:49.275893+08:00",
+      "records": 7378,
       "source": "通用解析（讀 meta.last_build_at）",
       "status": "ok"
     },
     {
       "path": "data/signal_status.json",
-      "generated_at": "2026-12-15T16:11:36.247296+08:00",
+      "generated_at": "2026-12-16T00:02:30.082443+08:00",
       "records": 38,
       "source": "research/build_signal_status.py（人工彙整TRIALS_LEDGER.md/STRATEGY_GRAVEYARD.md，非自動剖析；2026-10-11常備.開發-35起market.yml每日重產）",
       "detail": "研究方向=21條 外部策略=17條 資料日(最新結案)=2026-09-10",
@@ -657,26 +657,26 @@
     },
     {
       "path": "data/smoke_cloud.json",
-      "generated_at": "2026-12-14T08:15:17.678000+00:00",
-      "records": 4,
+      "generated_at": "2026-12-15T14:24:03.289000+00:00",
+      "records": 8,
       "status": "ok"
     },
     {
       "path": "data/sparklines.json",
-      "generated_at": "2026-12-15T16:06:23.865836+08:00",
+      "generated_at": "2026-12-15T23:52:34.250050+08:00",
       "records": 2974,
       "source": "通用解析（讀 meta.generated_at）",
       "status": "ok"
     },
     {
       "path": "data/status_lite.json",
-      "generated_at": "2026-12-15T06:43:42+00:00",
+      "generated_at": "2026-12-15T08:11:54+00:00",
       "records": 1,
-      "status": "ok"
+      "status": "stale"
     },
     {
       "path": "data/stock_detail.json",
-      "generated_at": "2026-12-15T16:00:08.936330+08:00",
+      "generated_at": "2026-12-15T23:48:14.907486+08:00",
       "records": 3425,
       "source": "TWSE官方t187ap06_L_ci/07_L_ci(財報，僅一般業)+T86(三大法人，跟market_tw.json共用)+MI_MARGN(融資融券，跟大盤維持率共用)",
       "detail": "財報2235檔/三大法人3159檔/融資融券2246檔（合計3425檔有任一種資料）",
@@ -684,21 +684,21 @@
     },
     {
       "path": "data/stock_detail_eps.json",
-      "generated_at": "2026-12-15T16:00:08.936330+08:00",
+      "generated_at": "2026-12-15T23:48:14.907486+08:00",
       "records": 2231,
       "source": "通用解析（讀 meta.generated_at）",
       "status": "ok"
     },
     {
       "path": "data/stock_names.json",
-      "generated_at": "2026-12-15T16:11:48+08:00",
-      "records": 3014,
+      "generated_at": "2026-12-16T00:02:41+08:00",
+      "records": 3016,
       "source": "通用解析（讀 meta.generated_at）",
       "status": "ok"
     },
     {
       "path": "data/strategies.json",
-      "generated_at": "2026-12-15T08:06:41.484192+00:00",
+      "generated_at": "2026-12-15T15:52:53.035503+00:00",
       "records": 6,
       "source": "research/generate_strategies_json.py（從scores*.json/picks_ledger.json/TRIALS_LEDGER.md/B24_RESULTS.md推導，非手寫）",
       "detail": "status分布={'回測未通過': 4, '回測通過': 1, '草稿': 1}",
@@ -732,7 +732,7 @@
     },
     {
       "path": "data/strategy_performance.json",
-      "generated_at": "2026-12-15T08:06:39.869411+00:00",
+      "generated_at": "2026-12-15T15:52:51.682079+00:00",
       "records": 3,
       "source": "research/update_strategy_performance.py（每日mark-to-market，逐日累積不可回填）",
       "detail": "as_of_trading_date=2026-12-15 各策略(交易日數/累積報酬)={'value_board_v2': '71天/-46.6614%', 'momentum_board': '71天/-38.0019%', 'future_board': '71天/-33.3599%'}",
@@ -753,26 +753,26 @@
     },
     {
       "path": "data/themes.json",
-      "generated_at": "2026-12-14T22:34:24.069378+08:00",
-      "records": 213,
+      "generated_at": "2026-12-15T19:50:49.509109+08:00",
+      "records": 214,
       "source": "通用解析（讀 meta.generated_at）",
       "status": "ok"
     },
     {
       "path": "data/tpex_limit_next.json",
-      "generated_at": "2026-12-15T08:04:44+00:00",
+      "generated_at": "2026-12-15T15:51:38+00:00",
       "records": 988,
       "status": "ok"
     },
     {
       "path": "data/trading_calendar.json",
-      "generated_at": "2026-12-15T16:11:48+08:00",
+      "generated_at": "2026-12-16T00:02:41+08:00",
       "records": 3,
       "status": "ok"
     },
     {
       "path": "data/trials_index.json",
-      "generated_at": "2026-12-15T08:11:36+00:00",
+      "generated_at": "2026-12-15T16:02:30+00:00",
       "records": 491,
       "status": "ok"
     },
@@ -816,11 +816,11 @@
       "path": "data/us_analyst_reco.json",
       "generated_at": "2026-12-14T15:31:36+00:00",
       "records": 9,
-      "status": "ok"
+      "status": "stale"
     },
     {
       "path": "data/us_events.json",
-      "generated_at": "2026-12-15T08:02:19+00:00",
+      "generated_at": "2026-12-15T15:50:06+00:00",
       "records": 9,
       "source": "通用解析（讀 fetched_at）",
       "status": "ok"
@@ -855,14 +855,14 @@
     },
     {
       "path": "data/us_screener.json",
-      "generated_at": "2026-12-15T16:02:00+08:00",
+      "generated_at": "2026-12-15T23:49:31+08:00",
       "records": 250,
       "source": "通用解析（讀 meta.generated_at）",
       "status": "ok"
     },
     {
       "path": "data/us_sic.json",
-      "generated_at": "2026-12-15T08:02:03+00:00",
+      "generated_at": "2026-12-15T15:49:34+00:00",
       "records": 9,
       "source": "通用解析（讀 fetched_at）",
       "status": "ok"
@@ -881,21 +881,21 @@
     },
     {
       "path": "data/whitelist_price_status.json",
-      "generated_at": "2026-12-15T16:04:44.840174+08:00",
+      "generated_at": "2026-12-15T23:51:38.578990+08:00",
       "records": 3,
       "status": "ok"
     },
     {
       "path": "data/price_history/",
-      "generated_at": "2026-12-15T16:04:44.868812+08:00",
+      "generated_at": "2026-12-15T23:51:38.607966+08:00",
       "records": 2984,
       "source": "TWSE STOCK_DAY_ALL + TPEx tpex_mainboard_quotes（官方開放資料，累積式寫回，免金鑰）",
-      "detail": "平均每檔保留88.7個交易日（上限90天）。close為原始收盤（未還原權息，generate_scores_live.py的technical因子仍用這欄）；adj_close為還原權息收盤價（2026-08-27新增，題材動能榜relative_strength因子改用這欄）——本輪除權息事件新增0筆、套用回溯調整0筆，見ex_dividend_events.json",
+      "detail": "平均每檔保留88.7個交易日（上限90天）。close為原始收盤（未還原權息，generate_scores_live.py的technical因子仍用這欄）；adj_close為還原權息收盤價（2026-08-27新增，題材動能榜relative_strength因子改用這欄）——本輪除權息事件新增5筆、套用回溯調整0筆，見ex_dividend_events.json",
       "status": "ok"
     },
     {
       "path": "scores.json",
-      "generated_at": "2026-12-15T16:06:30.878576+08:00",
+      "generated_at": "2026-12-15T23:52:42.703718+08:00",
       "records": 1975,
       "source": "research/generate_scores_live.py（GitHub Actions market.yml每日排程自動執行，JSON-only，不依賴parquet/FinMind）",
       "detail": "engine_version=scoring-live-json universe_size=1975 avg_coverage=0.834 weights_hash=4d1a7df9f8f5 coverage_collapse_warning=False backtest_status=尚未回測驗證",
@@ -903,7 +903,7 @@
     },
     {
       "path": "scores_momentum.json",
-      "generated_at": "2026-12-15T16:06:33.579627+08:00",
+      "generated_at": "2026-12-15T23:52:45.361675+08:00",
       "records": 1988,
       "source": "research/generate_scores_momentum.py（GitHub Actions market.yml每日排程自動執行，題材動能榜，跟價值成長榜物理分離的獨立引擎，見weights_frozen_momentum.json）",
       "detail": "engine_version=scoring-momentum-v1 universe_size=1988 avg_coverage=0.994 weights_hash=0ea99f55d5a4 coverage_collapse_warning=None backtest_status=回測未通過",
@@ -911,10 +911,10 @@
     },
     {
       "path": "scores_future.json",
-      "generated_at": "2026-12-15T16:06:35.624458+08:00",
+      "generated_at": "2026-12-15T23:52:47.260213+08:00",
       "records": 1986,
       "source": "research/generate_scores_future.py（GitHub Actions market.yml每日排程自動執行，未來性濾網(a)類因子，跟另外兩榜物理分離的獨立引擎，見weights_frozen_future.json）",
-      "detail": "engine_version=scoring-future-v1 universe_size=1986 avg_coverage=0.845 weights_hash=2909ad72626d coverage_collapse_warning=None backtest_status=回測未通過",
+      "detail": "engine_version=scoring-future-v1 universe_size=1986 avg_coverage=0.84 weights_hash=2909ad72626d coverage_collapse_warning=None backtest_status=回測未通過",
       "status": "ok"
     }
   ],
@@ -946,13 +946,11 @@
           "comment": "台北隔日 05:43 — 美股班次"
         }
       ],
-      "last_run": "2026-12-15T07:57:29Z",
+      "last_run": "2026-12-15T15:44:24Z",
       "last_status": "in_progress",
       "today_runs": {
-        "date_tw": "2026-12-15",
-        "total": 2,
-        "in_progress": 1,
-        "success": 1
+        "date_tw": "2026-12-16",
+        "total": 0
       }
     },
     {
@@ -963,18 +961,18 @@
       "last_run": "2026-12-15T04:48:48Z",
       "last_status": "success",
       "today_runs": {
-        "date_tw": "2026-12-15",
-        "total": 1,
-        "success": 1
+        "date_tw": "2026-12-16",
+        "total": 0
       }
     }
   ],
   "schedule_health": {
-    "checked_at": "2026-12-15T16:11:53+08:00",
+    "checked_at": "2026-12-16T00:02:48+08:00",
     "any_overdue": true,
     "overdue_names": [
       "台股盤中報價（GitHub Actions quotes.yml）",
       "台股逐筆tick（本機Shioaji）",
+      "美股盤中報價（GitHub Actions quotes.yml）",
       "美股即時報價（本機IBKR）"
     ],
     "known_simplification": "台股項目扣 data/trading_calendar.json 休市日（含今天疑似臨時休市，先.一三二-10b）；美股項目扣同檔 us 休市日（先.一三二-13）；美股提早收盤（半日市）扣同檔 us[年].early_close，當天收盤時刻改用它（先.一三二-13a）",
@@ -1004,10 +1002,10 @@
         "name": "美股盤中報價（GitHub Actions quotes.yml）",
         "file": "data/quotes_us.json",
         "owner": "GitHub Actions",
-        "status": "ok",
+        "status": "overdue",
         "last_data_at": "2026-12-15T12:49+08:00",
-        "expected_at_or_after": "2026-12-15T04:30+08:00",
-        "rule": "盤後/假日：需有最近一個交易日的收盤資料",
+        "expected_at_or_after": "2026-12-15T23:32+08:00",
+        "rule": "盤中：資料不得超過30分鐘未更新",
         "note": "每10分鐘（美東正常盤）；盤前盤後另有extended_hours欄位"
       },
       {
@@ -1016,8 +1014,8 @@
         "owner": "本機排程",
         "status": "overdue",
         "last_data_at": "2026-10-18T11:01+08:00",
-        "expected_at_or_after": "2026-12-15T04:30+08:00",
-        "rule": "盤後/假日：需有最近一個交易日的收盤資料",
+        "expected_at_or_after": "2026-12-15T23:32+08:00",
+        "rule": "盤中：資料不得超過30分鐘未更新",
         "note": "只有使用者這台機器開著IB Gateway才會更新"
       },
       {
@@ -1025,8 +1023,8 @@
         "file": "data/market_tw.json",
         "owner": "GitHub Actions",
         "status": "ok",
-        "last_data_at": "2026-12-15T16:00+08:00",
-        "expected_at_or_after": "2026-12-14T17:13+08:00",
+        "last_data_at": "2026-12-15T23:48+08:00",
+        "expected_at_or_after": "2026-12-15T17:13+08:00",
         "rule": "每個平日09:13（UTC）排程，寬限3.0小時",
         "note": "台北17:13排程，寬限3小時→20:13後仍沒有當天資料=異常（時刻來源：market.yml cron）"
       },
@@ -1035,7 +1033,7 @@
         "file": "data/market_us.json",
         "owner": "GitHub Actions",
         "status": "ok",
-        "last_data_at": "2026-12-15T16:01+08:00",
+        "last_data_at": "2026-12-15T23:49+08:00",
         "expected_at_or_after": "2026-12-15T05:43+08:00",
         "rule": "每個平日21:43（UTC）排程，寬限3.0小時",
         "note": "台北隔天05:43排程，寬限3小時（時刻來源：market.yml cron）"
@@ -1045,8 +1043,8 @@
         "file": "data/fundamentals.json",
         "owner": "GitHub Actions",
         "status": "ok",
-        "last_data_at": "2026-12-15T16:03+08:00",
-        "expected_at_or_after": "2026-12-14T17:13+08:00",
+        "last_data_at": "2026-12-15T23:51+08:00",
+        "expected_at_or_after": "2026-12-15T17:13+08:00",
         "rule": "每個平日09:13（UTC）排程，寬限3.0小時",
         "note": ""
       },
@@ -1055,8 +1053,8 @@
         "file": "data/price_history.json",
         "owner": "GitHub Actions",
         "status": "ok",
-        "last_data_at": "2026-12-15T16:04+08:00",
-        "expected_at_or_after": "2026-12-14T17:13+08:00",
+        "last_data_at": "2026-12-15T23:51+08:00",
+        "expected_at_or_after": "2026-12-15T17:13+08:00",
         "rule": "每個平日09:13（UTC）排程，寬限3.0小時",
         "note": ""
       },
@@ -1065,8 +1063,8 @@
         "file": "data/stock_detail.json",
         "owner": "GitHub Actions",
         "status": "ok",
-        "last_data_at": "2026-12-15T16:00+08:00",
-        "expected_at_or_after": "2026-12-14T17:13+08:00",
+        "last_data_at": "2026-12-15T23:48+08:00",
+        "expected_at_or_after": "2026-12-15T17:13+08:00",
         "rule": "每個平日09:13（UTC）排程，寬限3.0小時",
         "note": ""
       },
@@ -1075,8 +1073,8 @@
         "file": "data/margin_maintenance.json",
         "owner": "GitHub Actions",
         "status": "ok",
-        "last_data_at": "2026-12-15T16:06+08:00",
-        "expected_at_or_after": "2026-12-14T17:13+08:00",
+        "last_data_at": "2026-12-15T23:52+08:00",
+        "expected_at_or_after": "2026-12-15T17:13+08:00",
         "rule": "每個平日09:13（UTC）排程，寬限3.0小時",
         "note": ""
       },
@@ -1085,15 +1083,15 @@
         "file": "data/picks_ledger.json",
         "owner": "GitHub Actions",
         "status": "ok",
-        "last_data_at": "2026-12-15T16:06+08:00",
-        "expected_at_or_after": "2026-12-14T17:13+08:00",
+        "last_data_at": "2026-12-15T23:52+08:00",
+        "expected_at_or_after": "2026-12-15T17:13+08:00",
         "rule": "每個平日09:13（UTC）排程，寬限3.0小時",
         "note": ""
       }
     ]
   },
   "local_pipeline_health": {
-    "checked_at": "2026-12-15T16:11:54.027212+08:00",
+    "checked_at": "2026-12-16T00:02:48.382016+08:00",
     "status": "unavailable",
     "reason": "在 GitHub Actions runner 上執行，沒有本機產出檔",
     "note": "在沒有本機產出檔的環境（例如 GitHub Actions runner）跑這支時，這一段必然取不到值，屬預期行為，不是故障。本機管線新鮮度請看本機產生的版本或 data/audit_report.json 的 local_task_health。"
@@ -1101,7 +1099,7 @@
   "adjustment_anomaly_warnings": {
     "n_warnings": 7032,
     "file": "data/adjustment_anomalies.json",
-    "generated_at": "2026-12-15T16:11:54.036887+08:00",
+    "generated_at": "2026-12-16T00:02:48.393924+08:00",
     "note": "research/adjust.py::adjusted_price_series()偵測到的單日|報酬|>11%還原價異常（新上市5日內除外），修.六第三點新增。只降級為警告，不影響任何回測/排程執行；由 market.yml 每次排程執行generate_status_json.py 時更新（先.六十-C9 起），非即時。"
   },
   "app_data_sources": [
@@ -1422,7 +1420,7 @@
     "status": "ok",
     "message": "最近一輪 SEC 請求沒有 403",
     "blocked_scripts": [],
-    "generated_at": "2026-12-15T16:02:28+08:00"
+    "generated_at": "2026-12-15T23:50:42+08:00"
   },
   "todo": [
     {
