@@ -1,16 +1,17 @@
 {
-  "fetched_at": "2026-12-15T06:36:27+00:00",
-  "errors": [],
-  "expected_trading_day": "2026-12-14",
+  "fetched_at": "2026-12-15T08:00:10+00:00",
+  "errors": [
+    "institutional: HTTPSConnectionPool(host='www.twse.com.tw', port=443): Max retries exceeded with url: /rwd/zh/fund/T86?response=json&date=20261215&selectType=ALLBUT0999 (Caused by NameResolutionError(\"HTTPSConnection(host='www.twse.com.tw', port=443): Failed to resolve 'www.twse.com.tw' ([Errno -2] Name or service not known)\"))"
+  ],
+  "expected_trading_day": "2026-12-15",
   "taiex": {
     "name": "發行量加權股價指數",
-    "close": 37028.17,
-    "change_pct": 0.58,
-    "data_date": "2026-12-14",
-    "source": "TWSE openapi MI_INDEX",
+    "close": 36102.06,
+    "change_pct": -2.5,
+    "data_date": "2026-12-15",
+    "source": "TWSE rwd MI_INDEX（openapi 落後，改用帶日期官方端點）",
     "sparkline_source": "TWSE FMTQIK（官方逐月）",
     "sparkline": [
-      40092.11,
       40194.91,
       38426.89,
       36033.29,
@@ -29,10 +30,10 @@
       38633.29,
       38880.12,
       36814.39,
-      37028.17
+      37028.17,
+      36102.06
     ],
     "sparkline_dates": [
-      "2026-11-17",
       "2026-11-18",
       "2026-11-19",
       "2026-11-20",
@@ -51,10 +52,10 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
     ],
     "sparkline_60d": [
-      45511.49,
       45848.9,
       46288.0,
       47180.75,
@@ -113,10 +114,10 @@
       38633.29,
       38880.12,
       36814.39,
-      37028.17
+      37028.17,
+      36102.06
     ],
     "sparkline_60d_dates": [
-      "2026-09-15",
       "2026-09-16",
       "2026-09-17",
       "2026-09-18",
@@ -175,238 +176,239 @@
       "2026-12-09",
       "2026-12-10",
       "2026-12-11",
-      "2026-12-14"
+      "2026-12-14",
+      "2026-12-15"
     ]
   },
   "sectors": [
     {
       "name": "水泥窯製類指數",
-      "close": 590.17,
-      "change_pct": -1.03,
-      "data_date": "2026-12-14"
+      "close": 573.53,
+      "change_pct": -2.82,
+      "data_date": "2026-12-15"
     },
     {
       "name": "塑膠化工類指數",
-      "close": 989.24,
-      "change_pct": -4.85,
-      "data_date": "2026-12-14"
+      "close": 948.79,
+      "change_pct": -4.09,
+      "data_date": "2026-12-15"
     },
     {
       "name": "機電類指數",
-      "close": 12599.31,
-      "change_pct": 0.98,
-      "data_date": "2026-12-14"
+      "close": 12284.57,
+      "change_pct": -2.5,
+      "data_date": "2026-12-15"
     },
     {
       "name": "水泥類指數",
-      "close": 114.31,
-      "change_pct": 0.32,
-      "data_date": "2026-12-14"
+      "close": 113.02,
+      "change_pct": -1.13,
+      "data_date": "2026-12-15"
     },
     {
       "name": "食品類指數",
-      "close": 1902.31,
-      "change_pct": -0.12,
-      "data_date": "2026-12-14"
+      "close": 1901.17,
+      "change_pct": -0.06,
+      "data_date": "2026-12-15"
     },
     {
       "name": "塑膠類指數",
-      "close": 330.62,
-      "change_pct": -6.75,
-      "data_date": "2026-12-14"
+      "close": 310.99,
+      "change_pct": -5.94,
+      "data_date": "2026-12-15"
     },
     {
       "name": "紡織纖維類指數",
-      "close": 471.06,
-      "change_pct": -0.11,
-      "data_date": "2026-12-14"
+      "close": 463.14,
+      "change_pct": -1.68,
+      "data_date": "2026-12-15"
     },
     {
       "name": "電機機械類指數",
-      "close": 413.86,
-      "change_pct": -0.3,
-      "data_date": "2026-12-14"
+      "close": 404.01,
+      "change_pct": -2.38,
+      "data_date": "2026-12-15"
     },
     {
       "name": "電器電纜類指數",
-      "close": 82.11,
-      "change_pct": -0.87,
-      "data_date": "2026-12-14"
+      "close": 80.74,
+      "change_pct": -1.67,
+      "data_date": "2026-12-15"
     },
     {
       "name": "化學生技醫療類指數",
-      "close": 143.85,
-      "change_pct": -2.4,
-      "data_date": "2026-12-14"
+      "close": 141.63,
+      "change_pct": -1.54,
+      "data_date": "2026-12-15"
     },
     {
       "name": "化學類指數",
-      "close": 144.92,
-      "change_pct": -1.56,
-      "data_date": "2026-12-14"
+      "close": 141.05,
+      "change_pct": -2.67,
+      "data_date": "2026-12-15"
     },
     {
       "name": "生技醫療類指數",
-      "close": 86.1,
-      "change_pct": -2.7,
-      "data_date": "2026-12-14"
+      "close": 85.11,
+      "change_pct": -1.15,
+      "data_date": "2026-12-15"
     },
     {
       "name": "玻璃陶瓷類指數",
-      "close": 133.73,
-      "change_pct": -3.4,
-      "data_date": "2026-12-14"
+      "close": 125.85,
+      "change_pct": -5.89,
+      "data_date": "2026-12-15"
     },
     {
       "name": "造紙類指數",
-      "close": 224.21,
-      "change_pct": -0.19,
-      "data_date": "2026-12-14"
+      "close": 222.96,
+      "change_pct": -0.56,
+      "data_date": "2026-12-15"
     },
     {
       "name": "鋼鐵類指數",
-      "close": 110.44,
-      "change_pct": -0.33,
-      "data_date": "2026-12-14"
+      "close": 109.17,
+      "change_pct": -1.15,
+      "data_date": "2026-12-15"
     },
     {
       "name": "橡膠類指數",
-      "close": 168.79,
-      "change_pct": 0.37,
-      "data_date": "2026-12-14"
+      "close": 166.13,
+      "change_pct": -1.58,
+      "data_date": "2026-12-15"
     },
     {
       "name": "汽車類指數",
-      "close": 267.78,
-      "change_pct": -0.47,
-      "data_date": "2026-12-14"
+      "close": 266.41,
+      "change_pct": -0.51,
+      "data_date": "2026-12-15"
     },
     {
       "name": "電子工業類指數",
-      "close": 2290.84,
-      "change_pct": 1.0,
-      "data_date": "2026-12-14"
+      "close": 2233.53,
+      "change_pct": -2.5,
+      "data_date": "2026-12-15"
     },
     {
       "name": "半導體類指數",
-      "close": 1267.08,
-      "change_pct": 1.4,
-      "data_date": "2026-12-14"
+      "close": 1234.71,
+      "change_pct": -2.55,
+      "data_date": "2026-12-15"
     },
     {
       "name": "電腦及週邊設備類指數",
-      "close": 343.61,
-      "change_pct": 0.21,
-      "data_date": "2026-12-14"
+      "close": 333.45,
+      "change_pct": -2.96,
+      "data_date": "2026-12-15"
     },
     {
       "name": "光電類指數",
-      "close": 50.84,
-      "change_pct": -1.32,
-      "data_date": "2026-12-14"
+      "close": 50.16,
+      "change_pct": -1.34,
+      "data_date": "2026-12-15"
     },
     {
       "name": "通信網路類指數",
-      "close": 229.38,
-      "change_pct": 2.54,
-      "data_date": "2026-12-14"
+      "close": 228.57,
+      "change_pct": -0.35,
+      "data_date": "2026-12-15"
     },
     {
       "name": "電子零組件類指數",
-      "close": 556.39,
-      "change_pct": -1.15,
-      "data_date": "2026-12-14"
+      "close": 539.04,
+      "change_pct": -3.12,
+      "data_date": "2026-12-15"
     },
     {
       "name": "電子通路類指數",
-      "close": 285.59,
-      "change_pct": 0.47,
-      "data_date": "2026-12-14"
+      "close": 280.76,
+      "change_pct": -1.69,
+      "data_date": "2026-12-15"
     },
     {
       "name": "資訊服務類指數",
-      "close": 262.32,
-      "change_pct": 5.64,
-      "data_date": "2026-12-14"
+      "close": 259.4,
+      "change_pct": -1.11,
+      "data_date": "2026-12-15"
     },
     {
       "name": "其他電子類指數",
-      "close": 205.71,
-      "change_pct": 0.45,
-      "data_date": "2026-12-14"
+      "close": 201.5,
+      "change_pct": -2.05,
+      "data_date": "2026-12-15"
     },
     {
       "name": "建材營造類指數",
-      "close": 418.71,
-      "change_pct": -0.43,
-      "data_date": "2026-12-14"
+      "close": 412.89,
+      "change_pct": -1.39,
+      "data_date": "2026-12-15"
     },
     {
       "name": "航運類指數",
-      "close": 204.59,
-      "change_pct": 1.92,
-      "data_date": "2026-12-14"
+      "close": 200.88,
+      "change_pct": -1.81,
+      "data_date": "2026-12-15"
     },
     {
       "name": "觀光餐旅類指數",
-      "close": 91.77,
-      "change_pct": -0.02,
-      "data_date": "2026-12-14"
+      "close": 91.0,
+      "change_pct": -0.84,
+      "data_date": "2026-12-15"
     },
     {
       "name": "金融保險類指數",
-      "close": 2986.96,
-      "change_pct": -0.01,
-      "data_date": "2026-12-14"
+      "close": 2903.3,
+      "change_pct": -2.8,
+      "data_date": "2026-12-15"
     },
     {
       "name": "貿易百貨類指數",
-      "close": 214.05,
-      "change_pct": 0.3,
-      "data_date": "2026-12-14"
+      "close": 213.32,
+      "change_pct": -0.34,
+      "data_date": "2026-12-15"
     },
     {
       "name": "油電燃氣類指數",
-      "close": 98.65,
-      "change_pct": -4.94,
-      "data_date": "2026-12-14"
+      "close": 95.97,
+      "change_pct": -2.72,
+      "data_date": "2026-12-15"
     },
     {
       "name": "綠能環保類指數",
-      "close": 87.27,
-      "change_pct": -0.99,
-      "data_date": "2026-12-14"
+      "close": 86.56,
+      "change_pct": -0.81,
+      "data_date": "2026-12-15"
     },
     {
       "name": "數位雲端類指數",
-      "close": 36.89,
-      "change_pct": 2.7,
-      "data_date": "2026-12-14"
+      "close": 36.58,
+      "change_pct": -0.84,
+      "data_date": "2026-12-15"
     },
     {
       "name": "運動休閒類指數",
-      "close": 49.59,
-      "change_pct": 0.45,
-      "data_date": "2026-12-14"
+      "close": 48.53,
+      "change_pct": -2.14,
+      "data_date": "2026-12-15"
     },
     {
       "name": "居家生活類指數",
-      "close": 92.79,
-      "change_pct": -3.76,
-      "data_date": "2026-12-14"
+      "close": 88.7,
+      "change_pct": -4.41,
+      "data_date": "2026-12-15"
     },
     {
       "name": "其他類指數",
-      "close": 247.94,
-      "change_pct": -0.16,
-      "data_date": "2026-12-14"
+      "close": 246.99,
+      "change_pct": -0.38,
+      "data_date": "2026-12-15"
     }
   ],
   "tpex": {
-    "date": "20261214",
-    "close": 286.98,
-    "change": -3.72,
-    "change_pct": -1.2796697626418987,
+    "date": "20261215",
+    "close": 280.77,
+    "change": -6.21,
+    "change_pct": -2.1639138615931426,
     "sparkline": [
       317.46,
       310.92,
@@ -417,7 +419,8 @@
       302.13,
       310.27,
       290.7,
-      286.98
+      286.98,
+      280.77
     ]
   },
   "tx_futures": {
@@ -559,134 +562,6 @@
       "date": "20261214"
     }
   },
-  "data_date": "2026-12-14",
-  "stale_note": null,
-  "institutional": {
-    "date": "20261214",
-    "foreign_net_lots": 85241.0,
-    "trust_net_lots": 52087.0,
-    "dealer_net_lots": -35819.4,
-    "total_net_lots": 101508.5,
-    "scope": "上市，不含權證／牛熊證（T86 ALLBUT0999）；外資含外資自營商",
-    "market_volume_lots": 8860997.3,
-    "foreign_net_amt": 249.07,
-    "trust_net_amt": -20.83,
-    "dealer_net_amt": 1.55,
-    "dealer_self_net_amt": -3.56,
-    "dealer_hedge_net_amt": 5.1,
-    "foreign_dealer_net_amt": 0.0,
-    "total_net_amt": 229.79,
-    "amt_unit": "億元",
-    "amt_scope": "上市全部證券金額（BFI82U，含一般／零股／盤後定價／鉅額，含權證）；外資＝外資及陸資（不含外資自營商），外資自營商已計入自營商（官方註記）"
-  },
-  "institutional_history": [
-    {
-      "date": "20261207",
-      "foreign_net_lots": -936679.7,
-      "trust_net_lots": 40365.9,
-      "dealer_net_lots": -654436.6,
-      "total_net_lots": -1550750.5,
-      "scope": "上市，不含權證／牛熊證（T86 ALLBUT0999）；外資含外資自營商",
-      "market_volume_lots": 11237020.3,
-      "foreign_net_amt": -107.07,
-      "trust_net_amt": -67.25,
-      "dealer_net_amt": -32.46,
-      "dealer_self_net_amt": -11.26,
-      "dealer_hedge_net_amt": -21.2,
-      "foreign_dealer_net_amt": 0.0,
-      "total_net_amt": -206.77,
-      "amt_unit": "億元",
-      "amt_scope": "上市全部證券金額（BFI82U，含一般／零股／盤後定價／鉅額，含權證）；外資＝外資及陸資（不含外資自營商），外資自營商已計入自營商（官方註記）"
-    },
-    {
-      "date": "20261208",
-      "foreign_net_lots": 61048.6,
-      "trust_net_lots": 3608.4,
-      "dealer_net_lots": -508539.9,
-      "total_net_lots": -443882.9,
-      "scope": "上市，不含權證／牛熊證（T86 ALLBUT0999）；外資含外資自營商",
-      "market_volume_lots": 8514501.0,
-      "foreign_net_amt": -249.46,
-      "trust_net_amt": -50.83,
-      "dealer_net_amt": 18.16,
-      "dealer_self_net_amt": 10.0,
-      "dealer_hedge_net_amt": 8.16,
-      "foreign_dealer_net_amt": 0.0,
-      "total_net_amt": -282.13,
-      "amt_unit": "億元",
-      "amt_scope": "上市全部證券金額（BFI82U，含一般／零股／盤後定價／鉅額，含權證）；外資＝外資及陸資（不含外資自營商），外資自營商已計入自營商（官方註記）"
-    },
-    {
-      "date": "20261209",
-      "foreign_net_lots": -397958.0,
-      "trust_net_lots": 14355.5,
-      "dealer_net_lots": -449493.8,
-      "total_net_lots": -833096.3,
-      "scope": "上市，不含權證／牛熊證（T86 ALLBUT0999）；外資含外資自營商",
-      "market_volume_lots": 7971122.2,
-      "foreign_net_amt": -357.31,
-      "trust_net_amt": 21.49,
-      "dealer_net_amt": -17.56,
-      "dealer_self_net_amt": -9.01,
-      "dealer_hedge_net_amt": -8.54,
-      "foreign_dealer_net_amt": 0.0,
-      "total_net_amt": -353.37,
-      "amt_unit": "億元",
-      "amt_scope": "上市全部證券金額（BFI82U，含一般／零股／盤後定價／鉅額，含權證）；外資＝外資及陸資（不含外資自營商），外資自營商已計入自營商（官方註記）"
-    },
-    {
-      "date": "20261210",
-      "foreign_net_lots": 53010.9,
-      "trust_net_lots": -1284.4,
-      "dealer_net_lots": -209832.6,
-      "total_net_lots": -158106.0,
-      "scope": "上市，不含權證／牛熊證（T86 ALLBUT0999）；外資含外資自營商",
-      "market_volume_lots": 8016369.9,
-      "foreign_net_amt": -82.98,
-      "trust_net_amt": 18.43,
-      "dealer_net_amt": -4.59,
-      "dealer_self_net_amt": -8.79,
-      "dealer_hedge_net_amt": 4.21,
-      "foreign_dealer_net_amt": 0.0,
-      "total_net_amt": -69.14,
-      "amt_unit": "億元",
-      "amt_scope": "上市全部證券金額（BFI82U，含一般／零股／盤後定價／鉅額，含權證）；外資＝外資及陸資（不含外資自營商），外資自營商已計入自營商（官方註記）"
-    },
-    {
-      "date": "20261211",
-      "foreign_net_lots": -1118750.9,
-      "trust_net_lots": -34399.3,
-      "dealer_net_lots": -1848065.2,
-      "total_net_lots": -3001215.4,
-      "scope": "上市，不含權證／牛熊證（T86 ALLBUT0999）；外資含外資自營商",
-      "market_volume_lots": 11750564.8,
-      "foreign_net_amt": -501.88,
-      "trust_net_amt": -97.16,
-      "dealer_net_amt": -108.5,
-      "dealer_self_net_amt": -75.78,
-      "dealer_hedge_net_amt": -32.72,
-      "foreign_dealer_net_amt": 0.0,
-      "total_net_amt": -707.54,
-      "amt_unit": "億元",
-      "amt_scope": "上市全部證券金額（BFI82U，含一般／零股／盤後定價／鉅額，含權證）；外資＝外資及陸資（不含外資自營商），外資自營商已計入自營商（官方註記）"
-    },
-    {
-      "date": "20261214",
-      "foreign_net_lots": 85241.0,
-      "trust_net_lots": 52087.0,
-      "dealer_net_lots": -35819.4,
-      "total_net_lots": 101508.5,
-      "scope": "上市，不含權證／牛熊證（T86 ALLBUT0999）；外資含外資自營商",
-      "market_volume_lots": 8860997.3,
-      "foreign_net_amt": 249.07,
-      "trust_net_amt": -20.83,
-      "dealer_net_amt": 1.55,
-      "dealer_self_net_amt": -3.56,
-      "dealer_hedge_net_amt": 5.1,
-      "foreign_dealer_net_amt": 0.0,
-      "total_net_amt": 229.79,
-      "amt_unit": "億元",
-      "amt_scope": "上市全部證券金額（BFI82U，含一般／零股／盤後定價／鉅額，含權證）；外資＝外資及陸資（不含外資自營商），外資自營商已計入自營商（官方註記）"
-    }
-  ]
+  "data_date": "2026-12-15",
+  "stale_note": "台指期資料停在 12/14"
 }
