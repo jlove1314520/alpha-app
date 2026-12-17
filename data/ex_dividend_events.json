@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T10:00:49.774756+08:00",
-    "last_fetch_count": 52,
-    "reductions_generated_at": "2026-12-17T10:01:18.508553+08:00"
+    "generated_at": "2026-12-17T23:35:32.247427+08:00",
+    "last_fetch_count": 53,
+    "reductions_generated_at": "2026-12-17T23:35:40.363653+08:00"
   },
   "events": {
     "01010T": [
@@ -25,7 +25,10 @@
         "rights_price": 0.0,
         "type": "息",
         "first_seen": "2026-11-27",
-        "applied": false
+        "applied": true,
+        "official_factor": 0.9900891972249752,
+        "official_source": "TWSE TWT49U",
+        "factor_applied": 0.9900891972249752
       }
     ],
     "1203": [
@@ -3188,7 +3191,10 @@
         "rights_price": 0.0,
         "type": "息",
         "first_seen": "2026-12-15",
-        "applied": false
+        "applied": true,
+        "official_factor": 0.9794303797468354,
+        "official_source": "TWSE TWT49U",
+        "factor_applied": 0.9794303797468354
       }
     ],
     "00711B": [
@@ -3211,7 +3217,10 @@
         "rights_price": 0.0,
         "type": "息",
         "first_seen": "2026-12-15",
-        "applied": false
+        "applied": true,
+        "official_factor": 0.9871134020618557,
+        "official_source": "TWSE TWT49U",
+        "factor_applied": 0.9871134020618557
       }
     ],
     "00712": [
@@ -3234,7 +3243,10 @@
         "rights_price": 0.0,
         "type": "息",
         "first_seen": "2026-12-15",
-        "applied": false
+        "applied": true,
+        "official_factor": 0.9701492537313433,
+        "official_source": "TWSE TWT49U",
+        "factor_applied": 0.9701492537313433
       }
     ],
     "00728": [
@@ -3306,7 +3318,10 @@
         "rights_price": 0.0,
         "type": "息",
         "first_seen": "2026-12-15",
-        "applied": false
+        "applied": true,
+        "official_factor": 0.983050847457627,
+        "official_source": "TWSE TWT49U",
+        "factor_applied": 0.983050847457627
       }
     ],
     "00994A": [
@@ -3333,6 +3348,16 @@
         "first_seen": "2026-09-16",
         "applied": true,
         "factor_applied": 0.9807987711213517
+      },
+      {
+        "ex_date": "2026-12-21",
+        "cash": 1.25,
+        "stock_ratio": 0.0,
+        "rights_ratio": 0.0,
+        "rights_price": 0.0,
+        "type": "息",
+        "first_seen": "2026-12-17",
+        "applied": false
       }
     ],
     "00918": [
@@ -4253,6 +4278,16 @@
         "applied": true,
         "factor_applied": 0.9945717732207479,
         "note": "adj_close 已由 scripts/fix_backfill_exdiv.py 以官方係數重算（至 2026-10-15），只補記帳、不再乘"
+      },
+      {
+        "ex_date": "2026-12-17",
+        "official_factor": 0.9921190893169877,
+        "pre_close": 57.1,
+        "ref_price": 56.65,
+        "source": "TPEx exDailyQ",
+        "first_seen": "2026-12-17",
+        "applied": true,
+        "factor_applied": 0.9921190893169877
       }
     ],
     "00408A": [
@@ -5312,6 +5347,16 @@
         "first_seen": "2026-11-18",
         "applied": true,
         "factor_applied": 0.9937062937062937
+      },
+      {
+        "ex_date": "2026-12-17",
+        "official_factor": 0.9937629937629938,
+        "pre_close": 14.43,
+        "ref_price": 14.34,
+        "source": "TPEx exDailyQ",
+        "first_seen": "2026-12-17",
+        "applied": true,
+        "factor_applied": 0.9937629937629938
       }
     ],
     "00907": [
@@ -6569,7 +6614,10 @@
         "rights_price": 0.0,
         "type": "息",
         "first_seen": "2026-11-30",
-        "applied": false
+        "applied": true,
+        "official_factor": 0.9811985898942421,
+        "official_source": "TWSE TWT49U",
+        "factor_applied": 0.9811985898942421
       }
     ],
     "4735": [
@@ -6593,7 +6641,10 @@
         "rights_price": 0.0,
         "type": "息",
         "first_seen": "2026-12-03",
-        "applied": false
+        "applied": true,
+        "official_factor": 0.8471615720524017,
+        "official_source": "TWSE TWT49U",
+        "factor_applied": 0.8471615720524017
       }
     ],
     "6160": [
@@ -6915,6 +6966,54 @@
         "first_seen": "2026-12-16",
         "applied": true,
         "factor_applied": 0.98998998998999
+      }
+    ],
+    "3026": [
+      {
+        "ex_date": "2027-01-05",
+        "cash": 0.0,
+        "stock_ratio": 0.0,
+        "rights_ratio": 0.04219655,
+        "rights_price": 0.0,
+        "type": "權",
+        "first_seen": "2026-12-17",
+        "applied": false
+      }
+    ],
+    "4919": [
+      {
+        "ex_date": "2027-01-05",
+        "cash": 0.0,
+        "stock_ratio": 0.0,
+        "rights_ratio": 0.1105222,
+        "rights_price": 0.0,
+        "type": "權",
+        "first_seen": "2026-12-17",
+        "applied": false
+      }
+    ],
+    "00998A": [
+      {
+        "ex_date": "2026-12-17",
+        "official_factor": 0.9749505603164139,
+        "pre_close": 15.17,
+        "ref_price": 14.79,
+        "source": "TPEx exDailyQ",
+        "first_seen": "2026-12-17",
+        "applied": true,
+        "factor_applied": 0.9749505603164139
+      }
+    ],
+    "6021": [
+      {
+        "ex_date": "2026-12-17",
+        "official_factor": 0.9742346938775509,
+        "pre_close": 39.2,
+        "ref_price": 38.19,
+        "source": "TPEx exDailyQ",
+        "first_seen": "2026-12-17",
+        "applied": true,
+        "factor_applied": 0.9742346938775509
       }
     ]
   },

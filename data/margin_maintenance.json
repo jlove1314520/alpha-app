@@ -1016,18 +1016,19 @@
   },
   {
     "date": "2026-12-17",
-    "margin_money_date": null,
-    "numerator_margin_date": null,
-    "numerator_close_date": "2026-12-16",
-    "numerator_close_source": "STOCK_DAY_ALL",
+    "margin_money_date": "2026-12-17",
+    "numerator_margin_date": "2026-12-17",
+    "numerator_close_date": "2026-12-17",
+    "numerator_close_source": "price_history.json",
     "definition_note": "本站算法：上市（TWSE）全部可融資證券（含 ETF）融資餘額×當日收盤÷信用交易統計融資金額；與籌碼K等外部數值約差 0.88 倍、原因未查明，見 research/MARGIN_RATIO_RECONCILE.md",
-    "collateral_value": null,
-    "margin_money": null,
-    "matched_stocks": 0,
-    "ratio_pct": null,
-    "data_incomplete": true,
-    "incomplete_reason": "TWSE全市場融資金額取得失敗：HTTPSConnectionPool(host='www.twse.com.tw', port=443): Max retries exceeded with url: /rwd/zh/marginTrading/MI_MARGN?response=json&date=20261217&selectType=ALL (Caused by NameResolutionError(\"HTTPSConnection(host='www.twse.com.tw', port=443): Failed to resolve 'www.twse.com.tw' ([Errno -5] No address associated with hostname)\"))",
-    "generated_at": "2026-12-17T10:02:40.533166+08:00",
-    "source": "分子=TWSE官方www.twse.com.tw/rwd MI_MARGN 融資融券彙總(逐股融資今日餘額，與分母同一天同一回應)×同日收盤價（STOCK_DAY_ALL；日期不同改用price_history.json同日收盤）加總；分母=同一回應信用交易統計「融資金額(仟元)」今日餘額×1000（2026-10-07 先.四十三-三 起分子分母強制同一天）"
+    "collateral_value": 681749888360,
+    "margin_money": 424526530000,
+    "matched_stocks": 1246,
+    "ratio_pct": 160.59,
+    "data_incomplete": false,
+    "incomplete_reason": null,
+    "generated_at": "2026-12-17T23:37:44.349527+08:00",
+    "source": "分子=TWSE官方www.twse.com.tw/rwd MI_MARGN 融資融券彙總(逐股融資今日餘額，與分母同一天同一回應)×同日收盤價（STOCK_DAY_ALL；日期不同改用price_history.json同日收盤）加總；分母=同一回應信用交易統計「融資金額(仟元)」今日餘額×1000（2026-10-07 先.四十三-三 起分子分母強制同一天）",
+    "ratio_pct_ck": 136.5
   }
 ]
