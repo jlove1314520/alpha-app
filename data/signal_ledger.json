@@ -2,8 +2,8 @@
  "meta": {
   "created_at": "2026-10-11T14:17:33.521387+08:00",
   "schema_note": "B19 前瞻訊號台帳（非回測）：每筆在事件發生後 4 日內事前寫入，寫入後內容不可修改；entry_close 為寫入日之後第一個交易日收盤（避免前視）；returns.t5/t20/t60 由 update_signal_ledger_returns.py 只回填 null 欄位。status=待驗證線索 者不得影響任何評分。規格 research/B19_SIGNAL_LEDGER_SPEC.md。非投資建議。",
-  "last_build_at": "2026-12-17T23:52:58.973473+08:00",
-  "total_signals": 7649,
+  "last_build_at": "2026-12-18T01:03:18.626836+08:00",
+  "total_signals": 7668,
   "source": ".github/scripts/build_signal_ledger.py（讀 events.json L1＋news.json L3＋price_history.json）",
   "last_returns_backfill_at": "2026-12-17T23:38:07.304992+08:00",
   "entry_skipped": {
@@ -319687,6 +319687,690 @@
    "anchor_trade_date": "2026-12-17",
    "weight": 1.0,
    "ref_close": 2090.0,
+   "ref_close_date": "2026-12-17",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "b7e472fb8c2e3bef",
+   "recorded_at": "2026-12-18T01:03:18.626836+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.news.yahoo.com/%E7%9B%A7%E7%89%B9%E5%B0%BC%E5%85%8B%E8%81%BD%E8%AD%89%E6%9C%83%E6%89%AF%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E6%88%91%E5%80%91%E4%BF%9D%E8%AD%B7%E6%99%B6%E7%89%87%E5%AE%89%E5%85%A8-144836146.html",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-17",
+   "title": "盧特尼克聽證會扯台積電：我們保護晶片安全",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0095,
+   "pre_vol_spike": 0.908,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-17",
+   "weight": 1.0,
+   "ref_close": 2090.0,
+   "ref_close_date": "2026-12-17",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "f0eceec29995774b",
+   "recorded_at": "2026-12-18T01:03:18.626836+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9947291",
+   "type": "媒體報導",
+   "code": "2412",
+   "event_date": "2026-12-17",
+   "title": "5G SA開打VIP戰！電信三雄資費大不同 中華電、遠傳、台灣大各有盤算",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0118,
+   "pre_vol_spike": 0.701,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-17",
+   "weight": 1.0,
+   "ref_close": 171.0,
+   "ref_close_date": "2026-12-17",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "8224156f7abc18c2",
+   "recorded_at": "2026-12-18T01:03:18.626836+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9947291",
+   "type": "媒體報導",
+   "code": "3045",
+   "event_date": "2026-12-17",
+   "title": "5G SA開打VIP戰！電信三雄資費大不同 中華電、遠傳、台灣大各有盤算",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.004,
+   "pre_vol_spike": 1.168,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-17",
+   "weight": 1.0,
+   "ref_close": 127.0,
+   "ref_close_date": "2026-12-17",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "bfbe66c994cc7d91",
+   "recorded_at": "2026-12-18T01:03:18.626836+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5710/9946969",
+   "type": "媒體報導",
+   "code": "1907",
+   "event_date": "2026-12-17",
+   "title": "永豐餘生質能源擴版圖 創造三大營運效益",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0265,
+   "pre_vol_spike": 1.059,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-17",
+   "weight": 1.0,
+   "ref_close": 23.9,
+   "ref_close_date": "2026-12-17",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "5c343fd4fc05a219",
+   "recorded_at": "2026-12-18T01:03:18.626836+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/11074/9946970",
+   "type": "媒體報導",
+   "code": "7942",
+   "event_date": "2026-12-17",
+   "title": "東佑達今年EPS拚15元 左擁機器人、右抱光通訊",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": null,
+   "pre_vol_spike": null,
+   "reflected": "unknown",
+   "pre_volume_spike": null,
+   "reason": "價格序列不足（0<23 筆）",
+   "weight": 1.0,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "6138ed3005ce1060",
+   "recorded_at": "2026-12-18T01:03:18.626836+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/11074/9946972",
+   "type": "媒體報導",
+   "code": "6961",
+   "event_date": "2026-12-17",
+   "title": "旅天下衝百家加盟店",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0115,
+   "pre_vol_spike": 1.181,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-17",
+   "weight": 1.0,
+   "ref_close": 38.75,
+   "ref_close_date": "2026-12-17",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "c0e18bc2cc8aed0b",
+   "recorded_at": "2026-12-18T01:03:18.626836+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/11074/9946975",
+   "type": "媒體報導",
+   "code": "6564",
+   "event_date": "2026-12-17",
+   "title": "安特羅腸病毒疫苗攻大馬",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0349,
+   "pre_vol_spike": 1.533,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2024-12-31",
+   "weight": 1.0,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "f362124fe251eefa",
+   "recorded_at": "2026-12-18T01:03:18.626836+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%A4%96%E5%AA%92%E7%9B%A4%E9%BB%9E2027%E9%A0%82%E7%B4%9A%E6%95%B8%E4%BD%8D%E5%A8%9B%E6%A8%82%E8%B6%A8%E5%8B%A2-ai%E5%80%8B%E4%BA%BA%E5%8C%96%E8%88%87%E9%9B%B2%E7%AB%AF%E9%81%8A%E6%88%B2%E6%88%90%E6%A0%B8%E5%BF%83-145134892.html",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2026-12-17",
+   "title": "外媒盤點2027頂級數位娛樂趨勢 AI個人化與雲端遊戲成核心",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0249,
+   "pre_vol_spike": 0.606,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-17",
+   "weight": 1.0,
+   "ref_close": 47.3,
+   "ref_close_date": "2026-12-17",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "899a4b566805940f",
+   "recorded_at": "2026-12-18T01:03:18.626836+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9947208",
+   "type": "媒體報導",
+   "code": "4721",
+   "event_date": "2026-12-17",
+   "title": "三大未來攜手美琪瑪 攻戰略金屬高值化循環市場",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0381,
+   "pre_vol_spike": 0.777,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-17",
+   "weight": 1.0,
+   "ref_close": 55.6,
+   "ref_close_date": "2026-12-17",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "755e82c54b4cbace",
+   "recorded_at": "2026-12-18T01:03:18.626836+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9947208",
+   "type": "媒體報導",
+   "code": "7761",
+   "event_date": "2026-12-17",
+   "title": "三大未來攜手美琪瑪 攻戰略金屬高值化循環市場",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0744,
+   "pre_vol_spike": 4.981,
+   "reflected": "fresh",
+   "pre_volume_spike": true,
+   "anchor_trade_date": "2024-12-31",
+   "weight": 0.5,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "48b1f98803bd3c72",
+   "recorded_at": "2026-12-18T01:03:18.626836+08:00",
+   "layer": "L3",
+   "source": "經濟日報焦點",
+   "source_id": "https://money.udn.com/money/story/5599/9945928",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2026-12-17",
+   "title": "日本據悉預計2027財年將新發行約40兆日圓公債",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0249,
+   "pre_vol_spike": 0.606,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-17",
+   "weight": 1.0,
+   "ref_close": 47.3,
+   "ref_close_date": "2026-12-17",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "70bd62d461686c2a",
+   "recorded_at": "2026-12-18T01:03:18.626836+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E4%B8%89%E5%A4%A7%E6%9C%AA%E4%BE%86%E6%94%9C%E6%89%8B%E7%BE%8E%E7%90%AA%E7%91%AA-%E6%94%BB%E6%88%B0%E7%95%A5%E9%87%91%E5%B1%AC%E6%96%B0%E8%97%8D%E6%B5%B7-142442618.html",
+   "type": "媒體報導",
+   "code": "4721",
+   "event_date": "2026-12-17",
+   "title": "三大未來攜手美琪瑪 攻戰略金屬新藍海",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0381,
+   "pre_vol_spike": 0.777,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-17",
+   "weight": 1.0,
+   "ref_close": 55.6,
+   "ref_close_date": "2026-12-17",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "895e3c1780af05cf",
+   "recorded_at": "2026-12-18T01:03:18.626836+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E4%B8%89%E5%A4%A7%E6%9C%AA%E4%BE%86%E6%94%9C%E6%89%8B%E7%BE%8E%E7%90%AA%E7%91%AA-%E6%94%BB%E6%88%B0%E7%95%A5%E9%87%91%E5%B1%AC%E6%96%B0%E8%97%8D%E6%B5%B7-142442618.html",
+   "type": "媒體報導",
+   "code": "7761",
+   "event_date": "2026-12-17",
+   "title": "三大未來攜手美琪瑪 攻戰略金屬新藍海",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0744,
+   "pre_vol_spike": 4.981,
+   "reflected": "fresh",
+   "pre_volume_spike": true,
+   "anchor_trade_date": "2024-12-31",
+   "weight": 0.5,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "d667b76ce72c17ce",
+   "recorded_at": "2026-12-18T01:03:18.626836+08:00",
+   "layer": "L3",
+   "source": "中央社財經",
+   "source_id": "https://www.cna.com.tw/news/afe/202612170374.aspx",
+   "type": "媒體報導",
+   "code": "4721",
+   "event_date": "2026-12-17",
+   "title": "三大未來攜手美琪瑪 攻戰略金屬高值化循環市場",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0381,
+   "pre_vol_spike": 0.777,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-17",
+   "weight": 1.0,
+   "ref_close": 55.6,
+   "ref_close_date": "2026-12-17",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "5accebc1c3fada1e",
+   "recorded_at": "2026-12-18T01:03:18.626836+08:00",
+   "layer": "L3",
+   "source": "中央社財經",
+   "source_id": "https://www.cna.com.tw/news/afe/202612170374.aspx",
+   "type": "媒體報導",
+   "code": "7761",
+   "event_date": "2026-12-17",
+   "title": "三大未來攜手美琪瑪 攻戰略金屬高值化循環市場",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0744,
+   "pre_vol_spike": 4.981,
+   "reflected": "fresh",
+   "pre_volume_spike": true,
+   "anchor_trade_date": "2024-12-31",
+   "weight": 0.5,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "6b02be8db3d18eb6",
+   "recorded_at": "2026-12-18T01:03:18.626836+08:00",
+   "layer": "L3",
+   "source": "中央社財經",
+   "source_id": "https://www.cna.com.tw/news/afe/202612170366.aspx",
+   "type": "媒體報導",
+   "code": "2849",
+   "event_date": "2026-12-17",
+   "title": "中信金併安泰銀 金管會：員工股東權益皆會綜合考量",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.1176,
+   "pre_vol_spike": 2.685,
+   "reflected": "fresh",
+   "pre_volume_spike": true,
+   "anchor_trade_date": "2026-12-17",
+   "weight": 0.5,
+   "ref_close": 19.0,
+   "ref_close_date": "2026-12-17",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "a173e69abc6b644d",
+   "recorded_at": "2026-12-18T01:03:18.626836+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9947060",
+   "type": "媒體報導",
+   "code": "2633",
+   "event_date": "2026-12-17",
+   "title": "台灣高鐵東京簽約增購N700ST 58組車隊估增逾7成運能",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0,
+   "pre_vol_spike": 0.921,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-17",
+   "weight": 1.0,
+   "ref_close": 25.45,
+   "ref_close_date": "2026-12-17",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "9520d890f63d991d",
+   "recorded_at": "2026-12-18T01:03:18.626836+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9947023",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-17",
+   "title": "Google 併購 Omni Design 台積電處分持股",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0095,
+   "pre_vol_spike": 0.908,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-17",
+   "weight": 1.0,
+   "ref_close": 2090.0,
+   "ref_close_date": "2026-12-17",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "93a887bc774b8e94",
+   "recorded_at": "2026-12-18T01:03:18.626836+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9946922",
+   "type": "媒體報導",
+   "code": "2250",
+   "event_date": "2026-12-17",
+   "title": "IKKA-KY：機器人非紅供應鏈不缺席 明年營運看增",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0128,
+   "pre_vol_spike": 1.872,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-17",
+   "weight": 1.0,
+   "ref_close": 42.5,
    "ref_close_date": "2026-12-17",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
    "entry_close": null,
