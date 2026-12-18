@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T09:09:53.302927+08:00",
-    "last_fetch_count": 53,
-    "reductions_generated_at": "2026-12-18T09:10:46.603375+08:00"
+    "generated_at": "2026-12-18T23:48:00.828339+08:00",
+    "last_fetch_count": 54,
+    "reductions_generated_at": "2026-12-18T23:48:09.026364+08:00"
   },
   "events": {
     "01010T": [
@@ -3269,7 +3269,10 @@
         "rights_price": 0.0,
         "type": "息",
         "first_seen": "2026-12-15",
-        "applied": false
+        "applied": true,
+        "official_factor": 0.9476833976833978,
+        "official_source": "TWSE TWT49U",
+        "factor_applied": 0.9476833976833978
       }
     ],
     "00929": [
@@ -3380,7 +3383,10 @@
         "rights_price": 0.0,
         "type": "息",
         "first_seen": "2026-12-16",
-        "applied": false
+        "applied": true,
+        "official_factor": 0.9463667820069205,
+        "official_source": "TWSE TWT49U",
+        "factor_applied": 0.9463667820069205
       }
     ],
     "6834": [
@@ -5513,6 +5519,16 @@
         "first_seen": "2026-11-20",
         "applied": true,
         "factor_applied": 0.9933554817275749
+      },
+      {
+        "ex_date": "2026-12-18",
+        "official_factor": 0.993296089385475,
+        "pre_close": 8.95,
+        "ref_price": 8.89,
+        "source": "TPEx exDailyQ",
+        "first_seen": "2026-12-18",
+        "applied": true,
+        "factor_applied": 0.993296089385475
       }
     ],
     "8102": [
@@ -7015,6 +7031,30 @@
         "applied": true,
         "factor_applied": 0.9742346938775509
       }
+    ],
+    "2454": [
+      {
+        "ex_date": "2027-01-05",
+        "cash": 24.5,
+        "stock_ratio": 0.0,
+        "rights_ratio": 0.0,
+        "rights_price": 0.0,
+        "type": "息",
+        "first_seen": "2026-12-18",
+        "applied": false
+      }
+    ],
+    "5278": [
+      {
+        "ex_date": "2026-12-18",
+        "official_factor": 0.9866666666666667,
+        "pre_close": 23.25,
+        "ref_price": 22.94,
+        "source": "TPEx exDailyQ",
+        "first_seen": "2026-12-18",
+        "applied": true,
+        "factor_applied": 0.9866666666666667
+      }
     ]
   },
   "reductions": {
@@ -7282,7 +7322,8 @@
         "ref_price": 43.71,
         "reason": "退還股款",
         "first_seen": "2026-12-09",
-        "applied": false
+        "applied": true,
+        "factor_applied": 1.300892857142857
       }
     ],
     "6141": [
