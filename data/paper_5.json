@@ -3,27 +3,11 @@
  "started": true,
  "start": "2026-11-02",
  "note": "學界已知現象（選擇權賣方賺波動率風險溢酬）、只是研究；不提請真錢（先.九十一-1）",
- "generated_at": "2026-12-18T01:04:47+08:00",
- "nav": 89.1035,
- "last_date": "2026-12-16",
- "open_position": {
-  "logged_at": "2026-12-02T14:56:36+08:00",
-  "date": "2026-12-01",
-  "event": "entry",
-  "contract": "202612",
-  "expiry": "2026-12-16",
-  "strike": 41500.0,
-  "taiex": 41540.04,
-  "call": 1410.0,
-  "put": 1210.0,
-  "premium": 2620.0,
-  "premium_net": 2613.38,
-  "capital": 2077002.0,
-  "nav_at_entry": 93.935549,
-  "nav": 93.935549,
-  "note": "賣出價平跨式 1 組（1 倍名目、持有到期、滑價每口 1 點）"
- },
- "n_settled": 1,
+ "generated_at": "2026-12-18T09:14:27+08:00",
+ "nav": 89.2894,
+ "last_date": "2026-12-17",
+ "open_position": null,
+ "n_settled": 2,
  "prereg": "docs/PREREG_txo_vrp_2002_2014_FINAL.md",
  "trial_no": null,
  "trial_basis": 444,
@@ -32,14 +16,10 @@
  "judge_after_estimated": true,
  "judge": "前向判定條文未另訂（本支依據回測試驗通過、只做紙上追蹤、不提請真錢）；判定時點暫比照模擬 F-翼「滿 12 個結算月後判一次」",
  "board": {
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "start": "2026-11-02",
   "nav_start": 100.0,
   "nav_series": [
-   [
-    "2026-11-04",
-    97.533
-   ],
    [
     "2026-11-05",
     96.9342
@@ -155,13 +135,13 @@
    [
     "2026-12-16",
     89.1035
+   ],
+   [
+    "2026-12-17",
+    89.2894
    ]
   ],
   "bench_0050": [
-   [
-    "2026-11-04",
-    0.91242127
-   ],
    [
     "2026-11-05",
     0.88774888
@@ -277,15 +257,19 @@
    [
     "2026-12-16",
     0.79043004
+   ],
+   [
+    "2026-12-17",
+    0.82195586
    ]
   ],
-  "bench_0050_tr_pct": -16.91,
+  "bench_0050_tr_pct": -13.59,
   "bench_from": "2026-11-02",
-  "bench_to": "2026-12-16",
+  "bench_to": "2026-12-17",
   "bench_source": "research/data/bench_0050_tr.jsonl（price_history 0050 還原收盤相鄰日比值累乘）",
   "max_drawdown_pct": -14.28,
-  "n_holdings": 1,
-  "nav_rebased_return_pct": -10.9
+  "n_holdings": 0,
+  "nav_rebased_return_pct": -10.71
  },
  "max_drawdown_pct": -14.28
 }
