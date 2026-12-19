@@ -1,15 +1,13 @@
 {
-  "fetched_at": "2026-12-18T16:33:32+00:00",
-  "errors": [
-    "institutional: twse_t86回應HTTP 403，已標記封鎖2小時：<html>\r\n<head>\r\n  <meta http-equiv='Content-Type' content='text/html; charset=utf-8'>\r\n  <title>403 Forbidden</title>\r\n</head>\r\n<body>\r\n<div class='logo'></div>\r\n<center style='color:rgb(255, 0, 0);'>"
-  ],
+  "fetched_at": "2026-12-19T00:55:50+00:00",
+  "errors": [],
   "expected_trading_day": "2026-12-18",
   "taiex": {
     "name": "發行量加權股價指數",
     "close": 38437.38,
     "change_pct": 0.44,
     "data_date": "2026-12-18",
-    "source": "TWSE rwd MI_INDEX（openapi 落後，改用帶日期官方端點）",
+    "source": "TWSE openapi MI_INDEX",
     "sparkline_source": "TWSE FMTQIK（官方逐月）",
     "sparkline": [
       36811.89,
@@ -428,15 +426,14 @@
   },
   "tx_futures": {
     "contract_month": "202701",
-    "last": 38529.0,
-    "change": 1615.0,
-    "change_pct": 4.38,
-    "settlement_price": 38537.0,
+    "last": 38757.0,
+    "change": 220.0,
+    "change_pct": 0.57,
+    "settlement_price": 38729.0,
     "trading_session": "一般",
-    "date": "20261217",
-    "data_date": "2026-12-17",
+    "date": "20261218",
+    "data_date": "2026-12-18",
     "sparkline": [
-      35875.0,
       36576.0,
       40324.0,
       38062.0,
@@ -455,10 +452,10 @@
       37066.0,
       35967.0,
       36826.0,
-      38529.0
+      38529.0,
+      38757.0
     ],
     "sparkline_dates": [
-      "2026-11-20",
       "2026-11-23",
       "2026-11-24",
       "2026-11-25",
@@ -477,22 +474,22 @@
       "2026-12-14",
       "2026-12-15",
       "2026-12-16",
-      "2026-12-17"
+      "2026-12-17",
+      "2026-12-18"
     ],
     "sparkline_note": "近月連續序列，未做轉倉調整"
   },
   "futures": {
     "TX": {
       "contract_month": "202701",
-      "last": 38529.0,
-      "change": 1615.0,
-      "change_pct": 4.38,
-      "settlement_price": 38537.0,
+      "last": 38757.0,
+      "change": 220.0,
+      "change_pct": 0.57,
+      "settlement_price": 38729.0,
       "trading_session": "一般",
-      "date": "20261217",
-      "data_date": "2026-12-17",
+      "date": "20261218",
+      "data_date": "2026-12-18",
       "sparkline": [
-        35875.0,
         36576.0,
         40324.0,
         38062.0,
@@ -511,10 +508,10 @@
         37066.0,
         35967.0,
         36826.0,
-        38529.0
+        38529.0,
+        38757.0
       ],
       "sparkline_dates": [
-        "2026-11-20",
         "2026-11-23",
         "2026-11-24",
         "2026-11-25",
@@ -533,38 +530,77 @@
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-18"
       ],
       "sparkline_note": "近月連續序列，未做轉倉調整"
     },
     "MTX": {
       "contract_month": "202612W4",
-      "last": 38382.0,
-      "change": 1607.0,
-      "change_pct": 4.37,
-      "settlement_price": 38358.0,
+      "last": 38576.0,
+      "change": 218.0,
+      "change_pct": 0.57,
+      "settlement_price": 38519.0,
       "trading_session": "一般",
-      "date": "20261217"
+      "date": "20261218"
     },
     "TE": {
       "contract_month": "202701",
-      "last": 2403.45,
-      "change": 104.45,
-      "change_pct": 4.54,
-      "settlement_price": 2403.45,
+      "last": 2421.55,
+      "change": 18.1,
+      "change_pct": 0.75,
+      "settlement_price": 2410.95,
       "trading_session": "一般",
-      "date": "20261217"
+      "date": "20261218"
     },
     "TF": {
       "contract_month": "202701",
-      "last": 2990.8,
-      "change": 54.4,
-      "change_pct": 1.85,
-      "settlement_price": 2988.8,
+      "last": 2975.2,
+      "change": -13.6,
+      "change_pct": -0.46,
+      "settlement_price": 2977.6,
       "trading_session": "一般",
-      "date": "20261217"
+      "date": "20261218"
     }
   },
   "data_date": "2026-12-18",
-  "stale_note": "台指期資料停在 12/17"
+  "stale_note": null,
+  "institutional": {
+    "date": "20261218",
+    "foreign_net_lots": 311848.4,
+    "trust_net_lots": -431766.2,
+    "dealer_net_lots": 89389.1,
+    "total_net_lots": -30528.7,
+    "scope": "上市，不含權證／牛熊證（T86 ALLBUT0999）；外資含外資自營商",
+    "market_volume_lots": 12910292.1,
+    "foreign_net_amt": 207.71,
+    "trust_net_amt": -10.82,
+    "dealer_net_amt": 17.81,
+    "dealer_self_net_amt": 29.38,
+    "dealer_hedge_net_amt": -11.57,
+    "foreign_dealer_net_amt": 0.0,
+    "total_net_amt": 214.7,
+    "amt_unit": "億元",
+    "amt_scope": "上市全部證券金額（BFI82U，含一般／零股／盤後定價／鉅額，含權證）；外資＝外資及陸資（不含外資自營商），外資自營商已計入自營商（官方註記）"
+  },
+  "institutional_history": [
+    {
+      "date": "20261218",
+      "foreign_net_lots": 311848.4,
+      "trust_net_lots": -431766.2,
+      "dealer_net_lots": 89389.1,
+      "total_net_lots": -30528.7,
+      "scope": "上市，不含權證／牛熊證（T86 ALLBUT0999）；外資含外資自營商",
+      "market_volume_lots": 12910292.1,
+      "foreign_net_amt": 207.71,
+      "trust_net_amt": -10.82,
+      "dealer_net_amt": 17.81,
+      "dealer_self_net_amt": 29.38,
+      "dealer_hedge_net_amt": -11.57,
+      "foreign_dealer_net_amt": 0.0,
+      "total_net_amt": 214.7,
+      "amt_unit": "億元",
+      "amt_scope": "上市全部證券金額（BFI82U，含一般／零股／盤後定價／鉅額，含權證）；外資＝外資及陸資（不含外資自營商），外資自營商已計入自營商（官方註記）"
+    }
+  ]
 }

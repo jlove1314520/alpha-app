@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T16:39:31.305239+00:00",
-    "universe_size": 1989,
+    "generated_at": "2026-12-19T01:00:04.278363+00:00",
+    "universe_size": 1992,
     "reason_categories": {
       "R1": "個股完全無此類原始資料",
       "R2": "個股有資料但數量/期數不足以計算",
@@ -14,77 +14,79 @@
   "factors": {
     "earnings_growth": {
       "label": "財報成長",
-      "coverage_pct": 0.8235,
+      "coverage_pct": 0.8223,
       "covered_count": 1638,
-      "missing_count": 351,
+      "missing_count": 354,
       "missing_reason_breakdown": {
-        "個股完全無此類原始資料": 7,
+        "個股完全無此類原始資料": 10,
         "個股有資料但數量/期數不足以計算": 344
       }
     },
     "revenue_momentum": {
       "label": "營收動能",
-      "coverage_pct": 0.8864,
-      "covered_count": 1763,
-      "missing_count": 226,
+      "coverage_pct": 0.8855,
+      "covered_count": 1764,
+      "missing_count": 228,
       "missing_reason_breakdown": {
+        "個股完全無此類原始資料": 2,
         "個股有資料但數量/期數不足以計算": 226
       }
     },
     "growth_quality": {
       "label": "成長性/未來性",
-      "coverage_pct": 0.7245,
+      "coverage_pct": 0.7234,
       "covered_count": 1441,
-      "missing_count": 548,
+      "missing_count": 551,
       "missing_reason_breakdown": {
-        "個股有資料但數量/期數不足以計算": 548
+        "個股完全無此類原始資料": 2,
+        "個股有資料但數量/期數不足以計算": 549
       }
     },
     "chips": {
       "label": "籌碼",
-      "coverage_pct": 0.995,
-      "covered_count": 1979,
-      "missing_count": 10,
+      "coverage_pct": 0.9955,
+      "covered_count": 1983,
+      "missing_count": 9,
       "missing_reason_breakdown": {
-        "個股完全無此類原始資料": 10
+        "個股完全無此類原始資料": 9
       }
     },
     "valuation_adj": {
       "label": "估值(成長調整)",
-      "coverage_pct": 0.9985,
-      "covered_count": 1986,
-      "missing_count": 3,
+      "coverage_pct": 0.999,
+      "covered_count": 1990,
+      "missing_count": 2,
       "missing_reason_breakdown": {
-        "個股完全無此類原始資料": 3
+        "個股完全無此類原始資料": 2
       }
     },
     "technical": {
       "label": "技術型態",
-      "coverage_pct": 0.9975,
-      "covered_count": 1984,
-      "missing_count": 5,
+      "coverage_pct": 0.9955,
+      "covered_count": 1983,
+      "missing_count": 9,
       "missing_reason_breakdown": {
         "個股完全無此類原始資料": 1,
-        "個股有資料但數量/期數不足以計算": 1,
-        "其他（資料足夠但計算仍失敗，如虧損股/樣本不足）": 3
+        "個股有資料但數量/期數不足以計算": 4,
+        "其他（資料足夠但計算仍失敗，如虧損股/樣本不足）": 4
       }
     },
     "analyst": {
       "label": "機構行為",
-      "coverage_pct": 0.995,
-      "covered_count": 1979,
-      "missing_count": 10,
+      "coverage_pct": 0.9955,
+      "covered_count": 1983,
+      "missing_count": 9,
       "missing_reason_breakdown": {
-        "個股完全無此類原始資料": 10
+        "個股完全無此類原始資料": 9
       }
     },
     "catalyst": {
       "label": "題材/事件",
       "coverage_pct": 0.0,
       "covered_count": 0,
-      "missing_count": 1989,
+      "missing_count": 1992,
       "missing_reason_breakdown": {
-        "個股完全無此類原始資料": 1989
+        "個股完全無此類原始資料": 1992
       }
     }
   }
