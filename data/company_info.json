@@ -33,7 +33,7 @@
       "generated_at": "2026-09-29T23:33:27.123025+08:00"
     },
     "official_industry_2026_10_13": {
-      "applied_at": "2026-12-15T20:06:59+08:00",
+      "applied_at": "2026-12-22T06:41:54+08:00",
       "sources": [
         "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
         "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O",
@@ -42,17 +42,17 @@
       ],
       "note": "官方清單內的上市／上櫃／興櫃公司 industry 改用官方產業別代碼對應名稱；清單外（ETF 等）維持原值。腳本 scripts/apply_official_industry.py。",
       "counts": {
-        "twse_t187ap03_L": 1098,
-        "tpex_t187ap03_O": 900,
-        "tpex_t187ap03_R": 379,
-        "added_company": 2,
-        "changed": 2
+        "twse_t187ap03_L": 1101,
+        "tpex_t187ap03_O": 903,
+        "tpex_t187ap03_R": 376,
+        "added_company": 4,
+        "changed": 4
       },
       "unknown_codes": {},
       "code_name_conflicts": {},
       "ambiguity_before": {
         "label_differs_from_official": 0,
-        "missing": 2,
+        "missing": 4,
         "codes_with_multiple_spellings": 0,
         "extra_spellings": 0,
         "examples": {}
@@ -5874,7 +5874,7 @@
       "official_domain": "dadabroadband.com",
       "official_website_source": "tpex_R",
       "industry_code": "27",
-      "industry_source": "tpex_t187ap03_R"
+      "industry_source": "twse_t187ap03_L"
     },
     "7902": {
       "name": "宇越生醫*",
@@ -6117,7 +6117,7 @@
       "official_domain": "gstekic.com",
       "official_website_source": "tpex_R",
       "industry_code": "24",
-      "industry_source": "tpex_t187ap03_R"
+      "industry_source": "tpex_t187ap03_O"
     },
     "7873": {
       "name": "瑞峰",
@@ -6396,7 +6396,7 @@
       "official_domain": "nytex.com.tw",
       "official_website_source": "tpex_R",
       "industry_code": "31",
-      "industry_source": "tpex_t187ap03_R"
+      "industry_source": "twse_t187ap03_L"
     },
     "8044": {
       "name": "網家",
@@ -6855,7 +6855,7 @@
       "official_domain": "asustor.com",
       "official_website_source": "tpex_R",
       "industry_code": "30",
-      "industry_source": "tpex_t187ap03_R"
+      "industry_source": "tpex_t187ap03_O"
     },
     "7803": {
       "name": "雲象科技-創",
@@ -7197,7 +7197,7 @@
       "official_domain": "embestor.com",
       "official_website_source": "tpex_R",
       "industry_code": "24",
-      "industry_source": "tpex_t187ap03_R"
+      "industry_source": "twse_t187ap03_L"
     },
     "7846": {
       "name": "德揚",
@@ -7323,7 +7323,7 @@
       "official_domain": "bellwether-corp.com",
       "official_website_source": "tpex_R",
       "industry_code": "28",
-      "industry_source": "tpex_t187ap03_R"
+      "industry_source": "twse_t187ap03_L"
     },
     "7862": {
       "name": "聚泰",
@@ -20692,7 +20692,7 @@
       "official_domain": "volbin.com",
       "official_website_source": "tpex_R",
       "industry_code": "05",
-      "industry_source": "tpex_t187ap03_R"
+      "industry_source": "tpex_t187ap03_O"
     },
     "4537": {
       "name": "旭東",
@@ -24569,6 +24569,30 @@
       "name": "亞洲準譯",
       "industry": "生技醫療",
       "industry_code": "22",
+      "industry_source": "tpex_t187ap03_R"
+    },
+    "7978": {
+      "name": "明昌國際",
+      "industry": "其他",
+      "industry_code": "20",
+      "industry_source": "tpex_t187ap03_R"
+    },
+    "7979": {
+      "name": "中欣實業",
+      "industry": "其他",
+      "industry_code": "20",
+      "industry_source": "tpex_t187ap03_R"
+    },
+    "7982": {
+      "name": "森森燒肉",
+      "industry": "觀光餐旅",
+      "industry_code": "16",
+      "industry_source": "tpex_t187ap03_R"
+    },
+    "7983": {
+      "name": "欣亞",
+      "industry": "資訊服務業",
+      "industry_code": "30",
       "industry_source": "tpex_t187ap03_R"
     }
   }
