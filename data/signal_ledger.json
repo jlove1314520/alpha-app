@@ -2,8 +2,8 @@
  "meta": {
   "created_at": "2026-10-11T14:17:33.521387+08:00",
   "schema_note": "B19 前瞻訊號台帳（非回測）：每筆在事件發生後 4 日內事前寫入，寫入後內容不可修改；entry_close 為寫入日之後第一個交易日收盤（避免前視）；returns.t5/t20/t60 由 update_signal_ledger_returns.py 只回填 null 欄位。status=待驗證線索 者不得影響任何評分。規格 research/B19_SIGNAL_LEDGER_SPEC.md。非投資建議。",
-  "last_build_at": "2026-12-22T02:58:49.995497+08:00",
-  "total_signals": 7941,
+  "last_build_at": "2026-12-22T04:03:29.712376+08:00",
+  "total_signals": 7954,
   "source": ".github/scripts/build_signal_ledger.py（讀 events.json L1＋news.json L3＋price_history.json）",
   "last_returns_backfill_at": "2026-12-22T02:58:52.334307+08:00",
   "entry_skipped": {
@@ -332503,6 +332503,473 @@
    "anchor_trade_date": "2026-12-21",
    "weight": 1.0,
    "ref_close": 34.05,
+   "ref_close_date": "2026-12-21",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "c04ba6143b3a650e",
+   "recorded_at": "2026-12-22T04:03:29.712376+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%BC%B5%E5%BF%A0%E8%AC%80%E9%96%8B%E5%89%B5%E6%99%B6%E5%9C%93%E4%BB%A3%E5%B7%A5%E6%A8%A1%E5%BC%8F-%E5%A4%96%E5%AA%92%E5%9B%9E%E9%A1%A7%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%B8%82%E5%8D%A0%E7%A0%B4%E4%B8%83%E6%88%90%E5%82%B3%E5%A5%87-185952224.html",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-22",
+   "title": "張忠謀開創晶圓代工模式 外媒回顧台積電市占破七成傳奇",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0707,
+   "pre_vol_spike": 1.248,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-21",
+   "weight": 1.0,
+   "ref_close": 2195.0,
+   "ref_close_date": "2026-12-21",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "a734620074469b6c",
+   "recorded_at": "2026-12-22T04:03:29.712376+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5607/9953879",
+   "type": "媒體報導",
+   "code": "2454",
+   "event_date": "2026-12-22",
+   "title": "力積電、聯發科等業績撐腰股 擔綱領跑健將",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.1101,
+   "pre_vol_spike": 0.92,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-21",
+   "weight": 1.0,
+   "ref_close": 3830.0,
+   "ref_close_date": "2026-12-21",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "8052306153973468",
+   "recorded_at": "2026-12-22T04:03:29.712376+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5607/9953879",
+   "type": "媒體報導",
+   "code": "6770",
+   "event_date": "2026-12-22",
+   "title": "力積電、聯發科等業績撐腰股 擔綱領跑健將",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0685,
+   "pre_vol_spike": 1.093,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-21",
+   "weight": 1.0,
+   "ref_close": 49.15,
+   "ref_close_date": "2026-12-21",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "f3fbc6865c3cd858",
+   "recorded_at": "2026-12-22T04:03:29.712376+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5607/9953885",
+   "type": "媒體報導",
+   "code": "4960",
+   "event_date": "2026-12-22",
+   "title": "東典、誠美材合攻 AI 商機",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0694,
+   "pre_vol_spike": 0.796,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-21",
+   "weight": 1.0,
+   "ref_close": 22.35,
+   "ref_close_date": "2026-12-21",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "0dbc6d5d749c6b9c",
+   "recorded_at": "2026-12-22T04:03:29.712376+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/11074/9954355",
+   "type": "媒體報導",
+   "code": "4749",
+   "event_date": "2026-12-22",
+   "title": "新應材揪日商 設合資公司",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0571,
+   "pre_vol_spike": 0.644,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-21",
+   "weight": 1.0,
+   "ref_close": 592.0,
+   "ref_close_date": "2026-12-21",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "5347cc0d924c9edb",
+   "recorded_at": "2026-12-22T04:03:29.712376+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/11074/9953891",
+   "type": "媒體報導",
+   "code": "6432",
+   "event_date": "2026-12-22",
+   "title": "今展科跨足機器人關節",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0339,
+   "pre_vol_spike": 0.776,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-21",
+   "weight": 1.0,
+   "ref_close": 39.65,
+   "ref_close_date": "2026-12-21",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "0fe5468e2ae51102",
+   "recorded_at": "2026-12-22T04:03:29.712376+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/11162/9954313",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-22",
+   "title": "台積電、三星、馬斯克德州大對決 合計2,740億美元投資各有盤算",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0707,
+   "pre_vol_spike": 1.248,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-21",
+   "weight": 1.0,
+   "ref_close": 2195.0,
+   "ref_close_date": "2026-12-21",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "6e602e51c44a62c0",
+   "recorded_at": "2026-12-22T04:03:29.712376+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%B7%AB%E5%B8%AB-3-%E5%85%A8%E6%96%B0%E6%93%B4%E5%85%85%E5%85%A7%E5%AE%B9%E9%A0%90%E5%AE%9A-2027-%E5%B9%B4%E6%8E%A8%E5%87%BA-162144348.html",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2026-12-22",
+   "title": "《巫師 3》全新擴充內容預定 2027 年推出 硬體門檻全面提高",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0549,
+   "pre_vol_spike": 1.567,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-21",
+   "weight": 1.0,
+   "ref_close": 47.05,
+   "ref_close_date": "2026-12-21",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "d14d9e82970c1686",
+   "recorded_at": "2026-12-22T04:03:29.712376+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9954082",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2026-12-21",
+   "title": "歲末最強歡聚！從五國聖誕甜點到制服跨年派對 台中福華接力迎2027",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0549,
+   "pre_vol_spike": 1.567,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-21",
+   "weight": 1.0,
+   "ref_close": 47.05,
+   "ref_close_date": "2026-12-21",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "0044b23fe09e6e12",
+   "recorded_at": "2026-12-22T04:03:29.712376+08:00",
+   "layer": "L3",
+   "source": "中央社財經",
+   "source_id": "https://www.cna.com.tw/news/afe/202612210268.aspx",
+   "type": "媒體報導",
+   "code": "6446",
+   "event_date": "2026-12-21",
+   "title": "藥華藥取得抗體全球授權 拓展實體腫瘤研發",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0661,
+   "pre_vol_spike": 0.727,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-21",
+   "weight": 1.0,
+   "ref_close": 1290.0,
+   "ref_close_date": "2026-12-21",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "d7ff8b23759a5e8c",
+   "recorded_at": "2026-12-22T04:03:29.712376+08:00",
+   "layer": "L3",
+   "source": "中央社財經",
+   "source_id": "https://www.cna.com.tw/news/afe/202612210266.aspx",
+   "type": "媒體報導",
+   "code": "4960",
+   "event_date": "2026-12-21",
+   "title": "誠美材、東典光電股分交換 布局半導體先進封裝材料",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0694,
+   "pre_vol_spike": 0.796,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-21",
+   "weight": 1.0,
+   "ref_close": 22.35,
+   "ref_close_date": "2026-12-21",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "73da0367468ed3d2",
+   "recorded_at": "2026-12-22T04:03:29.712376+08:00",
+   "layer": "L3",
+   "source": "中央社財經",
+   "source_id": "https://www.cna.com.tw/news/afe/202612210266.aspx",
+   "type": "媒體報導",
+   "code": "6588",
+   "event_date": "2026-12-21",
+   "title": "誠美材、東典光電股分交換 布局半導體先進封裝材料",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0418,
+   "pre_vol_spike": 0.665,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-18",
+   "weight": 1.0,
+   "ref_close": 74.8,
+   "ref_close_date": "2026-12-18",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "d5ebe98c36c63869",
+   "recorded_at": "2026-12-22T04:03:29.712376+08:00",
+   "layer": "L3",
+   "source": "中央社財經",
+   "source_id": "https://www.cna.com.tw/news/afe/202612210265.aspx",
+   "type": "媒體報導",
+   "code": "2535",
+   "event_date": "2026-12-21",
+   "title": "日本清水建設入股達欣工15% 攜手拓展工程承攬",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "中央社財經"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0863,
+   "pre_vol_spike": 2.116,
+   "reflected": "fresh",
+   "pre_volume_spike": true,
+   "anchor_trade_date": "2026-12-21",
+   "weight": 0.5,
+   "ref_close": 90.6,
    "ref_close_date": "2026-12-21",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
    "entry_close": null,
