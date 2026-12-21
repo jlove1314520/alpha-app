@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T08:58:01.671297+08:00",
-    "last_fetch_count": 54,
-    "reductions_generated_at": "2026-12-19T08:58:08.300339+08:00"
+    "generated_at": "2026-12-22T02:57:35.228561+08:00",
+    "last_fetch_count": 20,
+    "reductions_generated_at": "2026-12-22T02:57:42.707811+08:00"
   },
   "events": {
     "01010T": [
@@ -1856,7 +1856,10 @@
         "rights_price": 0.0,
         "type": "息",
         "first_seen": "2026-12-07",
-        "applied": false
+        "applied": true,
+        "official_factor": 0.9851367419738407,
+        "official_source": "TWSE TWT49U",
+        "factor_applied": 0.9851367419738407
       }
     ],
     "00940": [
@@ -3360,7 +3363,10 @@
         "rights_price": 0.0,
         "type": "息",
         "first_seen": "2026-12-17",
-        "applied": false
+        "applied": true,
+        "official_factor": 0.9788494077834179,
+        "official_source": "TWSE TWT49U",
+        "factor_applied": 0.9788494077834179
       }
     ],
     "00918": [
@@ -5378,6 +5384,16 @@
         "official_factor": 0.985499462943072,
         "official_source": "TWSE TWT49U",
         "factor_applied": 0.985499462943072
+      },
+      {
+        "ex_date": "2026-12-23",
+        "cash": 0.268,
+        "stock_ratio": 0.0,
+        "rights_ratio": 0.0,
+        "rights_price": 0.0,
+        "type": "息",
+        "first_seen": "2026-12-21",
+        "applied": false
       }
     ],
     "2414": [
@@ -5475,6 +5491,16 @@
         "first_seen": "2026-11-20",
         "applied": true,
         "factor_applied": 0.9966777408637875
+      },
+      {
+        "ex_date": "2026-12-21",
+        "official_factor": 0.9967177242888401,
+        "pre_close": 9.14,
+        "ref_price": 9.11,
+        "source": "TPEx exDailyQ",
+        "first_seen": "2026-12-21",
+        "applied": true,
+        "factor_applied": 0.9967177242888401
       }
     ],
     "00968B": [
@@ -5497,6 +5523,16 @@
         "first_seen": "2026-11-20",
         "applied": true,
         "factor_applied": 0.9955654101995567
+      },
+      {
+        "ex_date": "2026-12-21",
+        "official_factor": 0.9955947136563875,
+        "pre_close": 9.08,
+        "ref_price": 9.04,
+        "source": "TPEx exDailyQ",
+        "first_seen": "2026-12-21",
+        "applied": true,
+        "factor_applied": 0.9955947136563875
       }
     ],
     "00981B": [
@@ -6168,7 +6204,10 @@
         "rights_price": 0.0,
         "type": "息",
         "first_seen": "2026-11-17",
-        "applied": false
+        "applied": true,
+        "official_factor": 0.9558823529411765,
+        "official_source": "TWSE TWT49U",
+        "factor_applied": 0.9558823529411765
       }
     ],
     "00754B": [
@@ -7055,6 +7094,42 @@
         "applied": true,
         "factor_applied": 0.9866666666666667
       }
+    ],
+    "00697B": [
+      {
+        "ex_date": "2026-12-21",
+        "official_factor": 0.9909215955983495,
+        "pre_close": 36.35,
+        "ref_price": 36.02,
+        "source": "TPEx exDailyQ",
+        "first_seen": "2026-12-21",
+        "applied": true,
+        "factor_applied": 0.9909215955983495
+      }
+    ],
+    "00751B": [
+      {
+        "ex_date": "2026-12-21",
+        "official_factor": 0.9861290322580645,
+        "pre_close": 31.0,
+        "ref_price": 30.57,
+        "source": "TPEx exDailyQ",
+        "first_seen": "2026-12-21",
+        "applied": true,
+        "factor_applied": 0.9861290322580645
+      }
+    ],
+    "00787B": [
+      {
+        "ex_date": "2026-12-21",
+        "official_factor": 0.9873690696241527,
+        "pre_close": 32.46,
+        "ref_price": 32.05,
+        "source": "TPEx exDailyQ",
+        "first_seen": "2026-12-21",
+        "applied": true,
+        "factor_applied": 0.9873690696241527
+      }
     ]
   },
   "reductions": {
@@ -7334,7 +7409,8 @@
         "ref_price": 33.69,
         "reason": "彌補虧損",
         "first_seen": "2026-12-09",
-        "applied": false
+        "applied": true,
+        "factor_applied": 1.2594392523364486
       }
     ]
   }
