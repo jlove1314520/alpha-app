@@ -2,9 +2,9 @@
   "meta": {
     "created_at": "2026-08-28T01:44:36.415088+08:00",
     "schema_note": "前瞻選股台帳（非回測）：每個snapshot是三榜其中一榜在某個data_asof的Top20快照，寫入後不可回頭修改內容（見already_snapshotted()）。returns.t5/t20/t60/t120由update_picks_ledger_returns.py（2026-08-28骨架新增，2026-09-01完整實作並掛進market.yml每日排程，2026-09-15補上price_stale進場價守門，不再是骨架）在對應的未來交易日回填，回填前恆為null——App顯示時null代表「還沒到回填時間點」，不是資料遺失。",
-    "last_snapshot_at": "2026-12-22T20:03:14.300586+08:00",
-    "total_snapshots": 245,
-    "generated_at": "2026-12-22T20:03:16.050849+08:00",
+    "last_snapshot_at": "2026-12-23T00:49:52.730699+08:00",
+    "total_snapshots": 248,
+    "generated_at": "2026-12-23T00:49:54.481435+08:00",
     "source": ".github/scripts/build_picks_ledger.py（market.yml排程；讀scores.json/scores_momentum.json/scores_future.json三榜Top20+quotes_all_tw.json收盤價+market_tw.json大盤收盤）",
     "last_returns_backfill_at": "2026-12-22T20:03:16.050846+08:00",
     "returns_anchor_note": "2026-10-11 先.七十七-4 更正進場點：進場＝快照 taken_at 之後第一個交易日收盤，出場＝其後第 N 個交易日收盤（持有恰 N 日）；舊規則用快照前的 price_date 收盤進場，已全部重算",
@@ -855,7 +855,7 @@
         "missing_entry": 0,
         "missing_exit": 2,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -1691,7 +1691,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -2475,7 +2475,7 @@
         "missing_entry": 2,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -3295,7 +3295,7 @@
         "missing_entry": 0,
         "missing_exit": 2,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -4079,7 +4079,7 @@
         "missing_entry": 2,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -4899,7 +4899,7 @@
         "missing_entry": 0,
         "missing_exit": 2,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -5736,7 +5736,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -6521,7 +6521,7 @@
         "missing_entry": 2,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -7342,7 +7342,7 @@
         "missing_entry": 0,
         "missing_exit": 2,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -8178,7 +8178,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -8962,7 +8962,7 @@
         "missing_entry": 2,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -9782,7 +9782,7 @@
         "missing_entry": 0,
         "missing_exit": 2,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -10618,7 +10618,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -11402,7 +11402,7 @@
         "missing_entry": 2,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -12222,7 +12222,7 @@
         "missing_entry": 0,
         "missing_exit": 2,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -13058,7 +13058,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -13834,7 +13834,7 @@
         "missing_entry": 2,
         "missing_exit": 1,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -14654,7 +14654,7 @@
         "missing_entry": 0,
         "missing_exit": 2,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -15490,7 +15490,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -16266,7 +16266,7 @@
         "missing_entry": 2,
         "missing_exit": 1,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -17086,7 +17086,7 @@
         "missing_entry": 0,
         "missing_exit": 2,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -17922,7 +17922,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -18706,7 +18706,7 @@
         "missing_entry": 2,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -19526,7 +19526,7 @@
         "missing_entry": 0,
         "missing_exit": 2,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -20363,7 +20363,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -21148,7 +21148,7 @@
         "missing_entry": 2,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -21985,7 +21985,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -22795,7 +22795,7 @@
         "missing_entry": 1,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -23579,7 +23579,7 @@
         "missing_entry": 2,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -24415,7 +24415,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -25251,7 +25251,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -26087,7 +26087,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -26923,7 +26923,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -27759,7 +27759,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -28595,7 +28595,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -29431,7 +29431,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -30267,7 +30267,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -31103,7 +31103,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -31939,7 +31939,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -32776,7 +32776,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -33613,7 +33613,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -34450,7 +34450,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -35286,7 +35286,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -36122,7 +36122,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -36958,7 +36958,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -37794,7 +37794,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -38630,7 +38630,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -39466,7 +39466,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -40302,7 +40302,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -41138,7 +41138,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -41974,7 +41974,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -42810,7 +42810,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -43646,7 +43646,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -44482,7 +44482,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -45318,7 +45318,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -46154,7 +46154,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -46990,7 +46990,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -47827,7 +47827,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -48664,7 +48664,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -49501,7 +49501,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -50337,7 +50337,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -51173,7 +51173,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -52009,7 +52009,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -52845,7 +52845,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -53681,7 +53681,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -54357,7 +54357,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -55033,7 +55033,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -55709,7 +55709,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -56385,7 +56385,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -57061,7 +57061,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -57737,7 +57737,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -58413,7 +58413,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -59090,7 +59090,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -59767,7 +59767,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -60444,7 +60444,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -61121,7 +61121,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -61798,7 +61798,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -62475,7 +62475,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -63151,7 +63151,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -63827,7 +63827,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -64504,7 +64504,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -65181,7 +65181,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -65858,7 +65858,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -66535,7 +66535,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -67212,7 +67212,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -67889,7 +67889,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -68566,7 +68566,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -69243,7 +69243,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -69920,7 +69920,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -70597,7 +70597,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -71275,7 +71275,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -71953,7 +71953,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -72631,7 +72631,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -73308,7 +73308,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -73985,7 +73985,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -74662,7 +74662,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -75339,7 +75339,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -76016,7 +76016,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -76693,7 +76693,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -77370,7 +77370,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -78047,7 +78047,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -78724,7 +78724,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -79402,7 +79402,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -80080,7 +80080,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -80758,7 +80758,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -81436,7 +81436,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -82114,7 +82114,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -82792,7 +82792,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -83469,7 +83469,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -84146,7 +84146,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -84816,7 +84816,7 @@
         "missing_entry": 0,
         "missing_exit": 1,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -85494,7 +85494,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -86172,7 +86172,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -86842,7 +86842,7 @@
         "missing_entry": 0,
         "missing_exit": 1,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -87520,7 +87520,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -88198,7 +88198,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -88876,7 +88876,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -89554,7 +89554,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -90232,7 +90232,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -90902,7 +90902,7 @@
         "missing_entry": 0,
         "missing_exit": 1,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -91580,7 +91580,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -92258,7 +92258,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -92928,7 +92928,7 @@
         "missing_entry": 0,
         "missing_exit": 1,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -93606,7 +93606,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -94284,7 +94284,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -94962,7 +94962,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -95640,7 +95640,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -96318,7 +96318,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -96996,7 +96996,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -97674,7 +97674,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -98352,7 +98352,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -99030,7 +99030,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -99708,7 +99708,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -100386,7 +100386,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -101064,7 +101064,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -101742,7 +101742,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -102420,7 +102420,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -103098,7 +103098,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -103776,7 +103776,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -104454,7 +104454,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -105132,7 +105132,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -105810,7 +105810,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -106488,7 +106488,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -107166,7 +107166,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -107844,7 +107844,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -108522,7 +108522,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -109200,7 +109200,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -109878,7 +109878,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -110556,7 +110556,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -111234,7 +111234,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -111912,7 +111912,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -112590,7 +112590,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -113268,7 +113268,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -113946,7 +113946,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -114624,7 +114624,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -115294,7 +115294,7 @@
         "missing_entry": 0,
         "missing_exit": 1,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -115972,7 +115972,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -116650,7 +116650,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -117328,7 +117328,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:15+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -118006,7 +118006,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -118684,7 +118684,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -119362,7 +119362,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -120040,7 +120040,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -120718,7 +120718,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -121396,7 +121396,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -122074,7 +122074,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -122752,7 +122752,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -123430,7 +123430,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -124108,7 +124108,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -124786,7 +124786,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -125464,7 +125464,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -126142,7 +126142,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -126820,7 +126820,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -127498,7 +127498,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -128158,7 +128158,7 @@
         "missing_entry": 1,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -128836,7 +128836,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -129506,7 +129506,7 @@
         "missing_entry": 0,
         "missing_exit": 1,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -130184,7 +130184,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -130862,7 +130862,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -131532,7 +131532,7 @@
         "missing_entry": 0,
         "missing_exit": 1,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -132210,7 +132210,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -132888,7 +132888,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -133566,7 +133566,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -134244,7 +134244,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -134922,7 +134922,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -135600,7 +135600,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -136278,7 +136278,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -136956,7 +136956,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -137634,7 +137634,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -138312,7 +138312,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -138990,7 +138990,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -139668,7 +139668,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -140346,7 +140346,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -141024,7 +141024,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -141542,7 +141542,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -142060,7 +142060,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -142578,7 +142578,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -143096,7 +143096,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -143614,7 +143614,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -144132,7 +144132,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -144650,7 +144650,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -145168,7 +145168,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -145686,7 +145686,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -146204,7 +146204,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -146722,7 +146722,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -147240,7 +147240,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -147758,7 +147758,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -148276,7 +148276,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -148794,7 +148794,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -149312,7 +149312,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -149830,7 +149830,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -150348,7 +150348,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -150866,7 +150866,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -151384,7 +151384,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -151902,7 +151902,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -152420,7 +152420,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -152938,7 +152938,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -153456,7 +153456,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -153974,7 +153974,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -154492,7 +154492,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -155010,7 +155010,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -155528,7 +155528,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -156046,7 +156046,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -156564,7 +156564,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -157082,7 +157082,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -157600,7 +157600,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -158118,7 +158118,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -158636,7 +158636,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -159154,7 +159154,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -159672,7 +159672,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -160030,7 +160030,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -160388,7 +160388,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -160746,7 +160746,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -161104,7 +161104,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -161462,7 +161462,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -161820,7 +161820,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -162178,7 +162178,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -162536,7 +162536,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -162894,7 +162894,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -163252,7 +163252,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -163610,7 +163610,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -163968,7 +163968,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -164326,7 +164326,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -164684,7 +164684,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
     },
     {
@@ -165042,8 +165042,941 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-22T20:03:16+08:00"
+        "checked_at": "2026-12-23T00:49:54+08:00"
       }
+    },
+    {
+      "snapshot_date": "2026-12-23",
+      "taken_at": "2026-12-23T00:49:52.654293+08:00",
+      "board": "value",
+      "engine_version": "scoring-live-json",
+      "no_recent_trade_rule": true,
+      "score_scheme": "計分方案 A（恢復）",
+      "taiex_close_at_snapshot": 38667.49,
+      "picks": [
+        {
+          "code": "2451",
+          "name": "創見",
+          "rank": 1,
+          "total_score": 9.2,
+          "close_price": 287.5,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "3260",
+          "name": "威剛",
+          "rank": 2,
+          "total_score": 9.0,
+          "close_price": 342.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "8299",
+          "name": "群聯",
+          "rank": 3,
+          "total_score": 9.0,
+          "close_price": 1600.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "5388",
+          "name": "中磊",
+          "rank": 4,
+          "total_score": 8.9,
+          "close_price": 93.2,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "2609",
+          "name": "陽明",
+          "rank": 5,
+          "total_score": 8.8,
+          "close_price": 60.8,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "6285",
+          "name": "啟碁",
+          "rank": 6,
+          "total_score": 8.8,
+          "close_price": 279.5,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "2615",
+          "name": "萬海",
+          "rank": 7,
+          "total_score": 8.6,
+          "close_price": 105.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "2344",
+          "name": "華邦電",
+          "rank": 8,
+          "total_score": 8.6,
+          "close_price": 104.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "5351",
+          "name": "鈺創",
+          "rank": 9,
+          "total_score": 8.6,
+          "close_price": 88.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "8383",
+          "name": "千附",
+          "rank": 10,
+          "total_score": 8.5,
+          "close_price": 62.9,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "6152",
+          "name": "百一",
+          "rank": 11,
+          "total_score": 8.5,
+          "close_price": 18.1,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "2603",
+          "name": "長榮",
+          "rank": 12,
+          "total_score": 8.5,
+          "close_price": 259.5,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "3006",
+          "name": "晶豪科",
+          "rank": 13,
+          "total_score": 8.5,
+          "close_price": 193.5,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "2337",
+          "name": "旺宏",
+          "rank": 14,
+          "total_score": 8.4,
+          "close_price": 61.7,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "2605",
+          "name": "新興",
+          "rank": 15,
+          "total_score": 8.4,
+          "close_price": 32.4,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "3702",
+          "name": "大聯大",
+          "rank": 16,
+          "total_score": 8.4,
+          "close_price": 85.7,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "8926",
+          "name": "台汽電",
+          "rank": 17,
+          "total_score": 8.4,
+          "close_price": 56.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "3706",
+          "name": "神達",
+          "rank": 18,
+          "total_score": 8.3,
+          "close_price": 72.3,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "3703",
+          "name": "欣陸",
+          "rank": 19,
+          "total_score": 8.3,
+          "close_price": 22.8,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "2382",
+          "name": "廣達",
+          "rank": 20,
+          "total_score": 8.3,
+          "close_price": 286.5,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        }
+      ]
+    },
+    {
+      "snapshot_date": "2026-12-23",
+      "taken_at": "2026-12-23T00:49:52.699424+08:00",
+      "board": "momentum",
+      "engine_version": "scoring-momentum-v1",
+      "no_recent_trade_rule": true,
+      "score_scheme": null,
+      "taiex_close_at_snapshot": 38667.49,
+      "picks": [
+        {
+          "code": "3704",
+          "name": "合勤控",
+          "rank": 1,
+          "total_score": 9.5,
+          "close_price": 55.8,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "5388",
+          "name": "中磊",
+          "rank": 2,
+          "total_score": 9.5,
+          "close_price": 93.2,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "3596",
+          "name": "智易",
+          "rank": 3,
+          "total_score": 9.4,
+          "close_price": 189.5,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "6245",
+          "name": "立端",
+          "rank": 4,
+          "total_score": 9.4,
+          "close_price": 160.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "2049",
+          "name": "上銀",
+          "rank": 5,
+          "total_score": 9.3,
+          "close_price": 411.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "6263",
+          "name": "普萊德",
+          "rank": 6,
+          "total_score": 9.3,
+          "close_price": 218.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "3029",
+          "name": "零壹",
+          "rank": 7,
+          "total_score": 9.2,
+          "close_price": 172.5,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "4576",
+          "name": "大銀微系統",
+          "rank": 8,
+          "total_score": 9.2,
+          "close_price": 317.5,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "2332",
+          "name": "友訊",
+          "rank": 9,
+          "total_score": 9.1,
+          "close_price": 20.1,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "6231",
+          "name": "系微",
+          "rank": 10,
+          "total_score": 9.1,
+          "close_price": 269.5,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "6214",
+          "name": "精誠",
+          "rank": 11,
+          "total_score": 9.0,
+          "close_price": 214.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "3147",
+          "name": "大綜",
+          "rank": 12,
+          "total_score": 8.9,
+          "close_price": 391.5,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "5410",
+          "name": "國眾",
+          "rank": 13,
+          "total_score": 8.9,
+          "close_price": 36.1,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "6183",
+          "name": "關貿",
+          "rank": 14,
+          "total_score": 8.9,
+          "close_price": 127.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "6865",
+          "name": "偉康科技",
+          "rank": 15,
+          "total_score": 8.9,
+          "close_price": 60.1,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "2480",
+          "name": "敦陽科",
+          "rank": 16,
+          "total_score": 8.8,
+          "close_price": 206.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "3380",
+          "name": "明泰",
+          "rank": 17,
+          "total_score": 8.8,
+          "close_price": 30.55,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "3558",
+          "name": "神準",
+          "rank": 18,
+          "total_score": 8.8,
+          "close_price": 130.5,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "6561",
+          "name": "是方",
+          "rank": 19,
+          "total_score": 8.8,
+          "close_price": 377.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "3529",
+          "name": "力旺",
+          "rank": 20,
+          "total_score": 8.7,
+          "close_price": 4025.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        }
+      ]
+    },
+    {
+      "snapshot_date": "2026-12-23",
+      "taken_at": "2026-12-23T00:49:52.728806+08:00",
+      "board": "future",
+      "engine_version": "scoring-future-v1",
+      "no_recent_trade_rule": true,
+      "score_scheme": null,
+      "taiex_close_at_snapshot": 38667.49,
+      "picks": [
+        {
+          "code": "2401",
+          "name": "凌陽",
+          "rank": 1,
+          "total_score": 8.9,
+          "close_price": 19.95,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "3356",
+          "name": "奇偶",
+          "rank": 2,
+          "total_score": 8.8,
+          "close_price": 61.3,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "6263",
+          "name": "普萊德",
+          "rank": 3,
+          "total_score": 8.7,
+          "close_price": 218.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "2454",
+          "name": "聯發科",
+          "rank": 4,
+          "total_score": 8.6,
+          "close_price": 3730.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "6146",
+          "name": "耕興",
+          "rank": 5,
+          "total_score": 8.6,
+          "close_price": 215.5,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "2379",
+          "name": "瑞昱",
+          "rank": 6,
+          "total_score": 8.5,
+          "close_price": 850.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "6409",
+          "name": "旭隼",
+          "rank": 7,
+          "total_score": 8.5,
+          "close_price": 786.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "3014",
+          "name": "聯陽",
+          "rank": 8,
+          "total_score": 8.4,
+          "close_price": 123.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "6643",
+          "name": "M31",
+          "rank": 9,
+          "total_score": 8.4,
+          "close_price": 346.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "3219",
+          "name": "倚強科",
+          "rank": 10,
+          "total_score": 8.3,
+          "close_price": 73.7,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "3617",
+          "name": "碩天",
+          "rank": 11,
+          "total_score": 8.3,
+          "close_price": 215.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "3689",
+          "name": "湧德",
+          "rank": 12,
+          "total_score": 8.3,
+          "close_price": 98.9,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "4961",
+          "name": "天鈺",
+          "rank": 13,
+          "total_score": 8.3,
+          "close_price": 196.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "5274",
+          "name": "信驊",
+          "rank": 14,
+          "total_score": 8.3,
+          "close_price": 11800.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "6138",
+          "name": "茂達",
+          "rank": 15,
+          "total_score": 8.3,
+          "close_price": 198.5,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "6166",
+          "name": "凌華",
+          "rank": 16,
+          "total_score": 8.3,
+          "close_price": 135.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "6491",
+          "name": "晶碩",
+          "rank": 17,
+          "total_score": 8.3,
+          "close_price": 374.5,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "7901",
+          "name": "大大寬頻",
+          "rank": 18,
+          "total_score": 8.3,
+          "close_price": 53.6,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "8054",
+          "name": "安國",
+          "rank": 19,
+          "total_score": 8.3,
+          "close_price": 64.8,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        },
+        {
+          "code": "6526",
+          "name": "達發",
+          "rank": 20,
+          "total_score": 8.2,
+          "close_price": 925.0,
+          "price_date": "2026-12-22",
+          "price_stale": false,
+          "returns": {
+            "t5": null,
+            "t20": null,
+            "t60": null,
+            "t120": null
+          }
+        }
+      ]
     }
   ]
 }
