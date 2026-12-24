@@ -2,12 +2,12 @@
  "meta": {
   "created_at": "2026-10-11T14:17:33.521387+08:00",
   "schema_note": "B19 前瞻訊號台帳（非回測）：每筆在事件發生後 4 日內事前寫入，寫入後內容不可修改；entry_close 為寫入日之後第一個交易日收盤（避免前視）；returns.t5/t20/t60 由 update_signal_ledger_returns.py 只回填 null 欄位。status=待驗證線索 者不得影響任何評分。規格 research/B19_SIGNAL_LEDGER_SPEC.md。非投資建議。",
-  "last_build_at": "2026-12-24T10:07:54.815535+08:00",
-  "total_signals": 8242,
+  "last_build_at": "2026-12-24T19:09:41.109972+08:00",
+  "total_signals": 8290,
   "source": ".github/scripts/build_signal_ledger.py（讀 events.json L1＋news.json L3＋price_history.json）",
-  "last_returns_backfill_at": "2026-12-23T19:14:29.257974+08:00",
+  "last_returns_backfill_at": "2026-12-24T19:09:43.205953+08:00",
   "entry_skipped": {
-   "count": 94,
+   "count": 95,
    "reason": "進場日無收盤（停牌／無成交／未掛牌）",
    "note": "這些訊號進場日沒有收盤、不回填報酬，任何勝率／平均報酬統計的分母都要排除並揭露這個筆數（先.一四〇-1）"
   }
@@ -255746,7 +255746,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845481+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 17.0213,
+     "excess_vs_taiex_pct": 19.861,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200593+08:00"
+    },
     "t60": null
    }
   },
@@ -255786,7 +255791,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845494+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -3.5842,
+     "excess_vs_taiex_pct": -0.7445,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200616+08:00"
+    },
     "t60": null
    }
   },
@@ -255827,7 +255837,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845506+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -38.4925,
+     "excess_vs_taiex_pct": -35.6528,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200630+08:00"
+    },
     "t60": null
    }
   },
@@ -255867,7 +255882,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845516+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 91.8367,
+     "excess_vs_taiex_pct": 94.6764,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200644+08:00"
+    },
     "t60": null
    }
   },
@@ -255907,7 +255927,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845528+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 63.5277,
+     "excess_vs_taiex_pct": 66.3673,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200657+08:00"
+    },
     "t60": null
    }
   },
@@ -255948,7 +255973,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845543+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 7.0826,
+     "excess_vs_taiex_pct": 9.9223,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200670+08:00"
+    },
     "t60": null
    }
   },
@@ -255988,7 +256018,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845555+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -3.2843,
+     "excess_vs_taiex_pct": -0.4446,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200683+08:00"
+    },
     "t60": null
    }
   },
@@ -256028,7 +256063,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845566+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 6.3364,
+     "excess_vs_taiex_pct": 9.1761,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200696+08:00"
+    },
     "t60": null
    }
   },
@@ -256140,7 +256180,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845574+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -1.1655,
+     "excess_vs_taiex_pct": 1.6742,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200707+08:00"
+    },
     "t60": null
    }
   },
@@ -256181,7 +256226,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845582+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 7.0826,
+     "excess_vs_taiex_pct": 9.9223,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200717+08:00"
+    },
     "t60": null
    }
   },
@@ -256222,7 +256272,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845589+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 7.0826,
+     "excess_vs_taiex_pct": 9.9223,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200726+08:00"
+    },
     "t60": null
    }
   },
@@ -256263,7 +256318,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845596+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 7.0826,
+     "excess_vs_taiex_pct": 9.9223,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200734+08:00"
+    },
     "t60": null
    }
   },
@@ -256305,7 +256365,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845604+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -1.1655,
+     "excess_vs_taiex_pct": 1.6742,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200743+08:00"
+    },
     "t60": null
    }
   },
@@ -256347,7 +256412,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845613+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -1.1655,
+     "excess_vs_taiex_pct": 1.6742,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200751+08:00"
+    },
     "t60": null
    }
   },
@@ -256389,7 +256459,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845620+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -1.1655,
+     "excess_vs_taiex_pct": 1.6742,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200760+08:00"
+    },
     "t60": null
    }
   },
@@ -256429,7 +256504,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845632+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 21.9745,
+     "excess_vs_taiex_pct": 24.8142,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200772+08:00"
+    },
     "t60": null
    }
   },
@@ -256471,7 +256551,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845639+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -1.1655,
+     "excess_vs_taiex_pct": 1.6742,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200781+08:00"
+    },
     "t60": null
    }
   },
@@ -256509,7 +256594,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845651+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 9.2184,
+     "excess_vs_taiex_pct": 12.0581,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200793+08:00"
+    },
     "t60": null
    }
   },
@@ -256547,7 +256637,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845663+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -2.8916,
+     "excess_vs_taiex_pct": -0.0519,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200806+08:00"
+    },
     "t60": null
    }
   },
@@ -256585,7 +256680,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845674+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 0.5505,
+     "excess_vs_taiex_pct": 3.3901,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200818+08:00"
+    },
     "t60": null
    }
   },
@@ -256623,7 +256723,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845685+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -8.9852,
+     "excess_vs_taiex_pct": -6.1455,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200830+08:00"
+    },
     "t60": null
    }
   },
@@ -256661,7 +256766,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845696+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -6.7485,
+     "excess_vs_taiex_pct": -3.9088,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200843+08:00"
+    },
     "t60": null
    }
   },
@@ -256699,7 +256809,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845707+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 6.1503,
+     "excess_vs_taiex_pct": 8.99,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200855+08:00"
+    },
     "t60": null
    }
   },
@@ -256737,7 +256852,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845719+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 36.5217,
+     "excess_vs_taiex_pct": 39.3614,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200867+08:00"
+    },
     "t60": null
    }
   },
@@ -256775,7 +256895,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845730+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -4.3103,
+     "excess_vs_taiex_pct": -1.4707,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200878+08:00"
+    },
     "t60": null
    }
   },
@@ -256813,7 +256938,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845741+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -2.2928,
+     "excess_vs_taiex_pct": 0.5469,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200890+08:00"
+    },
     "t60": null
    }
   },
@@ -256851,7 +256981,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845752+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -6.4713,
+     "excess_vs_taiex_pct": -3.6316,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200904+08:00"
+    },
     "t60": null
    }
   },
@@ -256889,7 +257024,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845763+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 3.1348,
+     "excess_vs_taiex_pct": 5.9745,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200915+08:00"
+    },
     "t60": null
    }
   },
@@ -256927,7 +257067,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845776+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 3.992,
+     "excess_vs_taiex_pct": 6.8317,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200928+08:00"
+    },
     "t60": null
    }
   },
@@ -256965,7 +257110,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845788+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 27.0921,
+     "excess_vs_taiex_pct": 29.9317,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200941+08:00"
+    },
     "t60": null
    }
   },
@@ -257003,7 +257153,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845799+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -9.0652,
+     "excess_vs_taiex_pct": -6.2255,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200953+08:00"
+    },
     "t60": null
    }
   },
@@ -257041,7 +257196,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845810+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 7.1259,
+     "excess_vs_taiex_pct": 9.9656,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200965+08:00"
+    },
     "t60": null
    }
   },
@@ -257079,7 +257239,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845818+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -9.0652,
+     "excess_vs_taiex_pct": -6.2255,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200974+08:00"
+    },
     "t60": null
    }
   },
@@ -257117,7 +257282,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845825+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -9.0652,
+     "excess_vs_taiex_pct": -6.2255,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200983+08:00"
+    },
     "t60": null
    }
   },
@@ -257155,7 +257325,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845837+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 5.5276,
+     "excess_vs_taiex_pct": 8.3673,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.200994+08:00"
+    },
     "t60": null
    }
   },
@@ -257193,7 +257368,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845847+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -5.985,
+     "excess_vs_taiex_pct": -3.1453,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.201007+08:00"
+    },
     "t60": null
    }
   },
@@ -257234,7 +257414,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845855+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 6.4773,
+     "excess_vs_taiex_pct": 9.317,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.201019+08:00"
+    },
     "t60": null
    }
   },
@@ -257274,7 +257459,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845863+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -3.8772,
+     "excess_vs_taiex_pct": -1.0375,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.201032+08:00"
+    },
     "t60": null
    }
   },
@@ -257314,7 +257504,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845871+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -5.1282,
+     "excess_vs_taiex_pct": -2.2885,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.201044+08:00"
+    },
     "t60": null
    }
   },
@@ -257354,7 +257549,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845881+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -12.5424,
+     "excess_vs_taiex_pct": -9.7027,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.201055+08:00"
+    },
     "t60": null
    }
   },
@@ -257431,7 +257631,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845890+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -1.1655,
+     "excess_vs_taiex_pct": 1.6742,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.201064+08:00"
+    },
     "t60": null
    }
   },
@@ -257473,7 +257678,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845897+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -1.1655,
+     "excess_vs_taiex_pct": 1.6742,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.201073+08:00"
+    },
     "t60": null
    }
   },
@@ -257513,7 +257723,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845908+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 13.7885,
+     "excess_vs_taiex_pct": 16.6282,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.201086+08:00"
+    },
     "t60": null
    }
   },
@@ -257553,7 +257768,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845918+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -7.5893,
+     "excess_vs_taiex_pct": -4.7496,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.201097+08:00"
+    },
     "t60": null
    }
   },
@@ -257593,7 +257813,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845930+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -11.2022,
+     "excess_vs_taiex_pct": -8.3625,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.201110+08:00"
+    },
     "t60": null
    }
   },
@@ -257635,7 +257860,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845937+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -1.1655,
+     "excess_vs_taiex_pct": 1.6742,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.201119+08:00"
+    },
     "t60": null
    }
   },
@@ -257676,7 +257906,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845944+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 6.4773,
+     "excess_vs_taiex_pct": 9.317,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.201128+08:00"
+    },
     "t60": null
    }
   },
@@ -257716,7 +257951,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845953+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 25.5656,
+     "excess_vs_taiex_pct": 28.4053,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.201140+08:00"
+    },
     "t60": null
    }
   },
@@ -257793,7 +258033,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845960+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -1.1655,
+     "excess_vs_taiex_pct": 1.6742,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.201149+08:00"
+    },
     "t60": null
    }
   },
@@ -257835,7 +258080,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845967+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -1.1655,
+     "excess_vs_taiex_pct": 1.6742,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.201158+08:00"
+    },
     "t60": null
    }
   },
@@ -257877,7 +258127,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-03T19:33:40.845975+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -1.1655,
+     "excess_vs_taiex_pct": 1.6742,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.201166+08:00"
+    },
     "t60": null
    }
   },
@@ -314778,7 +315033,12 @@
    "entry_close": 7.71,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.9455,
+     "excess_vs_taiex_pct": 2.5393,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.204961+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -314811,7 +315071,12 @@
    "entry_close": 6.16,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 30.6818,
+     "excess_vs_taiex_pct": 31.2756,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.204979+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -314844,7 +315109,12 @@
    "entry_close": 125.5,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -3.5857,
+     "excess_vs_taiex_pct": -2.9919,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.204994+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -314877,7 +315147,12 @@
    "entry_close": 57.4,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 18.6411,
+     "excess_vs_taiex_pct": 19.2349,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205008+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -314910,7 +315185,12 @@
    "entry_close": 109.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.4587,
+     "excess_vs_taiex_pct": 1.0525,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205022+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -314943,7 +315223,12 @@
    "entry_close": 123.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -12.1951,
+     "excess_vs_taiex_pct": -11.6014,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205035+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315011,7 +315296,12 @@
    "entry_close": 61.5,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -12.3577,
+     "excess_vs_taiex_pct": -11.764,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205051+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315044,7 +315334,12 @@
    "entry_close": 17.5,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -11.4286,
+     "excess_vs_taiex_pct": -10.8348,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205064+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315077,7 +315372,12 @@
    "entry_close": 44.05,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 8.9671,
+     "excess_vs_taiex_pct": 9.5608,
+     "exit_date": "2026-12-22",
+     "filled_at": "2026-12-24T19:09:43.205115+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315110,7 +315410,12 @@
    "entry_close": 98.8,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.6073,
+     "excess_vs_taiex_pct": -0.0135,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205130+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315143,7 +315448,12 @@
    "entry_close": 14.2,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -2.8169,
+     "excess_vs_taiex_pct": -2.2232,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205144+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315176,7 +315486,12 @@
    "entry_close": 19.2,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.0417,
+     "excess_vs_taiex_pct": 1.6354,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205157+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315209,7 +315524,12 @@
    "entry_close": 27.55,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -1.4519,
+     "excess_vs_taiex_pct": -0.8582,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205171+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315242,7 +315562,12 @@
    "entry_close": 32.4,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 3.3951,
+     "excess_vs_taiex_pct": 3.9888,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205184+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315275,7 +315600,12 @@
    "entry_close": 46.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 2.8261,
+     "excess_vs_taiex_pct": 3.4198,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205199+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315308,7 +315638,12 @@
    "entry_close": 95.2,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.9958,
+     "excess_vs_taiex_pct": 2.5895,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205213+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315341,7 +315676,12 @@
    "entry_close": 29.4,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -2.0408,
+     "excess_vs_taiex_pct": -1.4471,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205227+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315374,7 +315714,12 @@
    "entry_close": 25.45,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -1.7682,
+     "excess_vs_taiex_pct": -1.1744,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205241+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315407,7 +315752,12 @@
    "entry_close": 51.9,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 2.8902,
+     "excess_vs_taiex_pct": 3.4839,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205255+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315440,7 +315790,12 @@
    "entry_close": 37.95,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -3.2938,
+     "excess_vs_taiex_pct": -2.7001,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205268+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315473,7 +315828,12 @@
    "entry_close": 98.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.4082,
+     "excess_vs_taiex_pct": 1.0019,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205282+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315506,7 +315866,12 @@
    "entry_close": 121.5,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -19.0947,
+     "excess_vs_taiex_pct": -18.5009,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205296+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315539,7 +315904,12 @@
    "entry_close": 10.4,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 7.2115,
+     "excess_vs_taiex_pct": 7.8053,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205310+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315572,7 +315942,12 @@
    "entry_close": 58.3,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -1.0292,
+     "excess_vs_taiex_pct": -0.4354,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205323+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315605,7 +315980,12 @@
    "entry_close": 130.5,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -4.5977,
+     "excess_vs_taiex_pct": -4.004,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205337+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315638,7 +316018,12 @@
    "entry_close": 15.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": 0.5937,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205352+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315671,7 +316056,12 @@
    "entry_close": 45.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.1111,
+     "excess_vs_taiex_pct": 1.7049,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205365+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315704,7 +316094,12 @@
    "entry_close": 50.5,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.198,
+     "excess_vs_taiex_pct": 0.7918,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205379+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315737,7 +316132,12 @@
    "entry_close": 130.5,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -4.5977,
+     "excess_vs_taiex_pct": -4.004,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205389+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315770,7 +316170,12 @@
    "entry_close": 9.83,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 5.7986,
+     "excess_vs_taiex_pct": 6.3923,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205403+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315803,7 +316208,12 @@
    "entry_close": 17.5,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 6.8571,
+     "excess_vs_taiex_pct": 7.4509,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205417+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315836,7 +316246,12 @@
    "entry_close": 164.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 4.878,
+     "excess_vs_taiex_pct": 5.4718,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205432+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315869,7 +316284,12 @@
    "entry_close": 13.95,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 18.9964,
+     "excess_vs_taiex_pct": 19.5902,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205446+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315902,7 +316322,12 @@
    "entry_close": 32.05,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -5.1482,
+     "excess_vs_taiex_pct": -4.5545,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205460+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315935,7 +316360,12 @@
    "entry_close": 32.05,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -5.1482,
+     "excess_vs_taiex_pct": -4.5545,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205471+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -315970,7 +316400,12 @@
    "entry_close": 26.6,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -11.4662,
+     "excess_vs_taiex_pct": -10.8724,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205485+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316003,7 +316438,12 @@
    "entry_close": 4.76,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.2101,
+     "excess_vs_taiex_pct": 0.8038,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205509+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316036,7 +316476,12 @@
    "entry_close": 64.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 17.3437,
+     "excess_vs_taiex_pct": 17.9375,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205525+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316069,7 +316514,12 @@
    "entry_close": 37.1,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 10.5121,
+     "excess_vs_taiex_pct": 11.1059,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205539+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316102,7 +316552,12 @@
    "entry_close": 55.2,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 9.6014,
+     "excess_vs_taiex_pct": 10.1952,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205553+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316135,7 +316590,12 @@
    "entry_close": 42.95,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 5.7043,
+     "excess_vs_taiex_pct": 6.2981,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205567+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316168,7 +316628,12 @@
    "entry_close": 79.4,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 7.0529,
+     "excess_vs_taiex_pct": 7.6466,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205581+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316201,7 +316666,12 @@
    "entry_close": 79.4,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 7.0529,
+     "excess_vs_taiex_pct": 7.6466,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205592+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316234,7 +316704,12 @@
    "entry_close": 79.4,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 7.0529,
+     "excess_vs_taiex_pct": 7.6466,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205602+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316267,7 +316742,12 @@
    "entry_close": 759.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 3.4256,
+     "excess_vs_taiex_pct": 4.0193,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205615+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316302,7 +316782,12 @@
    "entry_close": 123.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 8.5366,
+     "excess_vs_taiex_pct": 9.1303,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205628+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316337,7 +316822,12 @@
    "entry_close": 112.5,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -12.8,
+     "excess_vs_taiex_pct": -12.2063,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205642+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316372,7 +316862,12 @@
    "entry_close": 317.5,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -14.9606,
+     "excess_vs_taiex_pct": -14.3669,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205657+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316408,7 +316903,12 @@
    "entry_close": 47.3,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.9514,
+     "excess_vs_taiex_pct": -0.3576,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205670+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316444,7 +316944,12 @@
    "entry_close": 1260.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 14.2857,
+     "excess_vs_taiex_pct": 14.8795,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205685+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316481,7 +316986,12 @@
    "entry_close": 2090.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.4354,
+     "excess_vs_taiex_pct": 2.0292,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205697+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316518,7 +317028,12 @@
    "entry_close": 2090.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.4354,
+     "excess_vs_taiex_pct": 2.0292,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205708+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316554,7 +317069,12 @@
    "entry_close": 47.3,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.9514,
+     "excess_vs_taiex_pct": -0.3576,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205718+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316590,7 +317110,12 @@
    "entry_close": 1260.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 14.2857,
+     "excess_vs_taiex_pct": 14.8795,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205728+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316625,7 +317150,12 @@
    "entry_close": 100.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -13.6,
+     "excess_vs_taiex_pct": -13.0063,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205742+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316662,7 +317192,12 @@
    "entry_close": 2090.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.4354,
+     "excess_vs_taiex_pct": 2.0292,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205752+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316697,7 +317232,12 @@
    "entry_close": 780.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -8.3333,
+     "excess_vs_taiex_pct": -7.7396,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205766+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316732,7 +317272,12 @@
    "entry_close": 4480.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -7.9241,
+     "excess_vs_taiex_pct": -7.3304,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205779+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316767,7 +317312,12 @@
    "entry_close": 3610.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -2.6316,
+     "excess_vs_taiex_pct": -2.0378,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205792+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316804,7 +317354,12 @@
    "entry_close": 2090.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.4354,
+     "excess_vs_taiex_pct": 2.0292,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205802+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316841,7 +317396,12 @@
    "entry_close": 2090.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.4354,
+     "excess_vs_taiex_pct": 2.0292,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205813+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316878,7 +317438,12 @@
    "entry_close": 2090.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.4354,
+     "excess_vs_taiex_pct": 2.0292,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205839+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316913,7 +317478,12 @@
    "entry_close": 19.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 5.2632,
+     "excess_vs_taiex_pct": 5.8569,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205852+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316950,7 +317520,12 @@
    "entry_close": 2090.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.4354,
+     "excess_vs_taiex_pct": 2.0292,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205863+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -316987,7 +317562,12 @@
    "entry_close": 2090.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.4354,
+     "excess_vs_taiex_pct": 2.0292,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205875+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -317024,7 +317604,12 @@
    "entry_close": 2090.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.4354,
+     "excess_vs_taiex_pct": 2.0292,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205885+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -317061,7 +317646,12 @@
    "entry_close": 2090.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.4354,
+     "excess_vs_taiex_pct": 2.0292,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205896+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -317098,7 +317688,12 @@
    "entry_close": 2090.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.4354,
+     "excess_vs_taiex_pct": 2.0292,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205907+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -317135,7 +317730,12 @@
    "entry_close": 2090.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.4354,
+     "excess_vs_taiex_pct": 2.0292,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205918+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -317172,7 +317772,12 @@
    "entry_close": 2090.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.4354,
+     "excess_vs_taiex_pct": 2.0292,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205928+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -317209,7 +317814,12 @@
    "entry_close": 2090.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.4354,
+     "excess_vs_taiex_pct": 2.0292,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205939+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -317246,7 +317856,12 @@
    "entry_close": 2090.0,
    "entry_date": "2026-12-17",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.4354,
+     "excess_vs_taiex_pct": 2.0292,
+     "exit_date": "2026-12-24",
+     "filled_at": "2026-12-24T19:09:43.205948+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -327673,7 +328288,9 @@
     "t5": null,
     "t20": null,
     "t60": null
-   }
+   },
+   "entry_skip_reason": "進場日無收盤（停牌／無成交／未掛牌）",
+   "entry_skip_marked_at": "2026-12-24T19:09:43.032409+08:00"
   },
   {
    "id": "08cd0669fbeca21a",
@@ -337063,8 +337680,8 @@
    "ref_close": 42.25,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 42.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337096,8 +337713,8 @@
    "ref_close": 17.2,
    "ref_close_date": "2026-12-21",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 17.5,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337129,8 +337746,8 @@
    "ref_close": 18.95,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 18.1,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337162,8 +337779,8 @@
    "ref_close": 35.7,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 36.5,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337195,8 +337812,8 @@
    "ref_close": 20.7,
    "ref_close_date": "2026-12-21",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 19.25,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337228,8 +337845,8 @@
    "ref_close": 17.0,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 16.9,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337261,8 +337878,8 @@
    "ref_close": 31.0,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 31.3,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337294,8 +337911,8 @@
    "ref_close": 41.6,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 44.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337327,8 +337944,8 @@
    "ref_close": 8.08,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 7.97,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337363,8 +337980,8 @@
    "ref_close": 14.05,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 13.95,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337396,8 +338013,8 @@
    "ref_close": 105.0,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 101.5,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337429,8 +338046,8 @@
    "ref_close": 17.7,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 17.1,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337462,8 +338079,8 @@
    "ref_close": 90.0,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 90.2,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337495,8 +338112,8 @@
    "ref_close": 13.65,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 13.65,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337528,8 +338145,8 @@
    "ref_close": 10.9,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 11.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337561,8 +338178,8 @@
    "ref_close": 251.5,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 247.5,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337627,8 +338244,8 @@
    "ref_close": 15.0,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 16.55,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337660,8 +338277,8 @@
    "ref_close": 10.05,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 12.15,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337693,8 +338310,8 @@
    "ref_close": 11800.0,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 9650.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337726,8 +338343,8 @@
    "ref_close": 22.35,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 22.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337759,8 +338376,8 @@
    "ref_close": 34.05,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 33.95,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337792,8 +338409,8 @@
    "ref_close": 24.0,
    "ref_close_date": "2026-12-21",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 23.6,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337825,8 +338442,8 @@
    "ref_close": 724.0,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 651.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337894,8 +338511,8 @@
    "ref_close": 14.05,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 13.95,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337930,8 +338547,8 @@
    "ref_close": 47.25,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 46.85,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -337965,8 +338582,8 @@
    "ref_close": 22.1,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 20.9,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338001,8 +338618,8 @@
    "ref_close": 47.25,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 46.85,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338037,8 +338654,8 @@
    "ref_close": 172.5,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 170.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338073,8 +338690,8 @@
    "ref_close": 47.25,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 46.85,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338109,8 +338726,8 @@
    "ref_close": 48.5,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 48.85,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338146,8 +338763,8 @@
    "ref_close": 2145.0,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338182,8 +338799,8 @@
    "ref_close": 47.25,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 46.85,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338219,8 +338836,8 @@
    "ref_close": 175.5,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 170.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338255,8 +338872,8 @@
    "ref_close": 48.5,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 48.85,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338292,8 +338909,8 @@
    "ref_close": 175.5,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 170.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338329,8 +338946,8 @@
    "ref_close": 175.5,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 170.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338401,8 +339018,8 @@
    "ref_close": 178.0,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 174.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338473,8 +339090,8 @@
    "ref_close": 178.0,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 174.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338508,8 +339125,8 @@
    "ref_close": 67.3,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 68.1,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338541,8 +339158,8 @@
    "ref_close": 39.45,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 39.45,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338574,8 +339191,8 @@
    "ref_close": 58.6,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 59.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338607,8 +339224,8 @@
    "ref_close": 11.05,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 11.1,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338640,8 +339257,8 @@
    "ref_close": 41.4,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 41.6,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338673,8 +339290,8 @@
    "ref_close": 6.98,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 6.92,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338706,8 +339323,8 @@
    "ref_close": 43.5,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 42.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338739,8 +339356,8 @@
    "ref_close": 10.5,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 10.45,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338772,8 +339389,8 @@
    "ref_close": 33.05,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 31.25,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338805,8 +339422,8 @@
    "ref_close": 14.6,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 15.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338838,8 +339455,8 @@
    "ref_close": 36.8,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 36.4,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338871,8 +339488,8 @@
    "ref_close": 36.4,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 35.05,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338904,8 +339521,8 @@
    "ref_close": 128.0,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 124.5,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338937,8 +339554,8 @@
    "ref_close": 25.15,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 25.2,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -338970,8 +339587,8 @@
    "ref_close": 201.0,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 201.5,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339003,8 +339620,8 @@
    "ref_close": 31.5,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 31.05,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339036,8 +339653,8 @@
    "ref_close": 201.0,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 201.5,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339069,8 +339686,8 @@
    "ref_close": 83.8,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 84.5,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339102,8 +339719,8 @@
    "ref_close": 14.0,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 13.7,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339135,8 +339752,8 @@
    "ref_close": 10.15,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 10.2,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339168,8 +339785,8 @@
    "ref_close": 218.0,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 202.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339203,8 +339820,8 @@
    "ref_close": 27.05,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 26.65,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339236,8 +339853,8 @@
    "ref_close": 23.15,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 23.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339269,8 +339886,8 @@
    "ref_close": 10.3,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 10.3,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339302,8 +339919,8 @@
    "ref_close": 304.0,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 294.5,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339335,8 +339952,8 @@
    "ref_close": 18.75,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 18.85,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339368,8 +339985,8 @@
    "ref_close": 1060.0,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 1035.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339401,8 +340018,8 @@
    "ref_close": 1035.0,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 1030.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339434,8 +340051,8 @@
    "ref_close": 1035.0,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 1030.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339469,8 +340086,8 @@
    "ref_close": 27.05,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 26.65,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339502,8 +340119,8 @@
    "ref_close": 5.73,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 5.67,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339535,8 +340152,8 @@
    "ref_close": 29.45,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 28.6,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339568,8 +340185,8 @@
    "ref_close": 13.85,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 13.95,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339601,8 +340218,8 @@
    "ref_close": 108.5,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 103.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339634,8 +340251,8 @@
    "ref_close": 108.5,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 103.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339667,8 +340284,8 @@
    "ref_close": 15.6,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 15.25,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339700,8 +340317,8 @@
    "ref_close": 25.65,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 26.05,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339733,8 +340350,8 @@
    "ref_close": 38.5,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 36.1,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339766,8 +340383,8 @@
    "ref_close": 72.2,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 73.5,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339799,8 +340416,8 @@
    "ref_close": 38.5,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 36.1,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339832,8 +340449,8 @@
    "ref_close": 110.5,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 117.5,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339865,8 +340482,8 @@
    "ref_close": 9.6,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 9.47,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339898,8 +340515,8 @@
    "ref_close": 31.35,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 32.75,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339934,8 +340551,8 @@
    "ref_close": 2145.0,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -339969,8 +340586,8 @@
    "ref_close": 1620.0,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 1550.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340004,8 +340621,8 @@
    "ref_close": 530.0,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 508.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340040,8 +340657,8 @@
    "ref_close": 47.25,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 46.85,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340075,8 +340692,8 @@
    "ref_close": 14.3,
    "ref_close_date": "2026-12-22",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 13.8,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340108,8 +340725,8 @@
    "ref_close": 30.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 29.35,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340141,8 +340758,8 @@
    "ref_close": 26.4,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 27.3,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340174,8 +340791,8 @@
    "ref_close": 295.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 295.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340207,8 +340824,8 @@
    "ref_close": 150.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 150.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340240,8 +340857,8 @@
    "ref_close": 46.75,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 46.95,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340273,8 +340890,8 @@
    "ref_close": 42.6,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 42.75,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340306,8 +340923,8 @@
    "ref_close": 20.4,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 20.25,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340339,8 +340956,8 @@
    "ref_close": 21.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 21.75,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340372,8 +340989,8 @@
    "ref_close": 107.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 118.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340405,8 +341022,8 @@
    "ref_close": 29.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 28.65,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340438,8 +341055,8 @@
    "ref_close": 13.75,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 13.8,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340471,8 +341088,8 @@
    "ref_close": 8.86,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 8.97,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340504,8 +341121,8 @@
    "ref_close": 15.7,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 15.7,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340537,8 +341154,8 @@
    "ref_close": 28.15,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 28.3,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340570,8 +341187,8 @@
    "ref_close": 11.05,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 12.15,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340603,8 +341220,8 @@
    "ref_close": 17.7,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 17.65,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340636,8 +341253,8 @@
    "ref_close": 15.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 15.6,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340669,8 +341286,8 @@
    "ref_close": 149.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 151.5,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340702,8 +341319,8 @@
    "ref_close": 14.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 14.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340735,8 +341352,8 @@
    "ref_close": 116.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 118.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340768,8 +341385,8 @@
    "ref_close": 30.85,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 31.3,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340805,8 +341422,8 @@
    "ref_close": 46.9,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 46.85,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340841,8 +341458,8 @@
    "ref_close": 201.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 215.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340876,8 +341493,8 @@
    "ref_close": 6.75,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 6.93,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340911,8 +341528,8 @@
    "ref_close": 3.45,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 3.77,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -340947,8 +341564,8 @@
    "ref_close": 201.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 215.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -341017,8 +341634,8 @@
    "ref_close": 27.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 27.5,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -341052,8 +341669,8 @@
    "ref_close": 16.05,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 16.25,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -341087,8 +341704,8 @@
    "ref_close": 81.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 84.5,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -341227,8 +341844,8 @@
    "ref_close": 61.9,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 62.3,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -341264,8 +341881,8 @@
    "ref_close": 46.9,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 46.85,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -341299,8 +341916,8 @@
    "ref_close": 108.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 108.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -341336,8 +341953,8 @@
    "ref_close": 46.9,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 46.85,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -341371,8 +341988,8 @@
    "ref_close": 46.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 46.7,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -341581,8 +342198,8 @@
    "ref_close": 48.8,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 48.85,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -341616,8 +342233,8 @@
    "ref_close": 276.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 270.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -341653,8 +342270,8 @@
    "ref_close": 2065.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -341688,8 +342305,8 @@
    "ref_close": 90.4,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 99.4,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -341725,8 +342342,8 @@
    "ref_close": 2065.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -341762,8 +342379,8 @@
    "ref_close": 2065.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -341797,8 +342414,8 @@
    "ref_close": 1445.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 1440.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -341834,8 +342451,8 @@
    "ref_close": 2065.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -341871,8 +342488,8 @@
    "ref_close": 46.9,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 46.85,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -341906,8 +342523,8 @@
    "ref_close": 1445.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 1440.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -341941,8 +342558,8 @@
    "ref_close": 169.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 170.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -341976,8 +342593,8 @@
    "ref_close": 44.32,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 44.76,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -342048,8 +342665,8 @@
    "ref_close": 46.9,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 46.85,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -342083,8 +342700,8 @@
    "ref_close": 169.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 170.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -342118,8 +342735,8 @@
    "ref_close": 4200.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 4125.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -342155,8 +342772,8 @@
    "ref_close": 2065.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -342192,8 +342809,8 @@
    "ref_close": 2065.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -342229,8 +342846,8 @@
    "ref_close": 2065.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -342266,8 +342883,8 @@
    "ref_close": 2065.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -342301,8 +342918,8 @@
    "ref_close": 242.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 247.5,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -342336,8 +342953,8 @@
    "ref_close": 31.95,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 32.65,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -342373,8 +342990,8 @@
    "ref_close": 2065.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -342410,8 +343027,8 @@
    "ref_close": 2065.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -342445,8 +343062,8 @@
    "ref_close": 31.95,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 32.65,
+   "entry_date": "2026-12-24",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344417,6 +345034,1678 @@
    "weight": 1.0,
    "ref_close": 169.5,
    "ref_close_date": "2026-12-23",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "e2e1cdf110a5b551",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "8088",
+   "event_date": "2026-12-23",
+   "title": "公告本公司115年自辦法人說明會之相關資訊",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0157,
+   "pre_vol_spike": 1.744,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-23",
+   "weight": 1.0,
+   "ref_close": 35.7,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "95ad3655dfb1d385",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "6015",
+   "event_date": "2026-12-23",
+   "title": "本公司舉辦線上法人說明會",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0189,
+   "pre_vol_spike": 0.471,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-23",
+   "weight": 1.0,
+   "ref_close": 13.55,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "d11fadd2e4558be5",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "3628",
+   "event_date": "2026-12-23",
+   "title": "本公司受邀參加富邦證券舉辦之法人說明會",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0119,
+   "pre_vol_spike": 0.406,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-23",
+   "weight": 1.0,
+   "ref_close": 58.9,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "7530d2ad2c1ee286",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "5364",
+   "event_date": "2026-12-23",
+   "title": "本公司受邀參加兆豐證券舉辦之線上法人說明會",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0175,
+   "pre_vol_spike": 0.613,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-23",
+   "weight": 1.0,
+   "ref_close": 6.11,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "d0e8ccfbfd1aee29",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "8277",
+   "event_date": "2026-12-23",
+   "title": "本公司受邀參加富邦證券舉辦之線上法人說明會",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0295,
+   "pre_vol_spike": 0.505,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-23",
+   "weight": 1.0,
+   "ref_close": 11.35,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "091ba2a2910f022f",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "處分資產",
+   "code": "5289",
+   "event_date": "2026-12-23",
+   "title": "更正本公司115年10月關係人交易申報之處分資產資訊",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.1411,
+   "pre_vol_spike": 1.797,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-23",
+   "weight": 1.0,
+   "ref_close": 813.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "3f7999890f40e033",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "財務",
+   "code": "8291",
+   "event_date": "2026-12-23",
+   "title": "公告115年11月自結個別財務報告之流動比率、速動比率及 負債比率",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.1524,
+   "pre_vol_spike": 0.423,
+   "reflected": "caution",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-23",
+   "weight": 0.5,
+   "ref_close": 40.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "0d29b31a9a71be85",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "3086",
+   "event_date": "2026-12-23",
+   "title": "公告本公司召開法人說明會相關資訊",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0388,
+   "pre_vol_spike": 0.661,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-23",
+   "weight": 1.0,
+   "ref_close": 16.25,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "732b6fdf1d802d93",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "3071",
+   "event_date": "2026-12-23",
+   "title": "公告本公司召開法人說明會相關資訊",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0437,
+   "pre_vol_spike": 0.418,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-23",
+   "weight": 1.0,
+   "ref_close": 17.65,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "acc63e73fa6292b7",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "8933",
+   "event_date": "2026-12-23",
+   "title": "本公司受邀參加台新證券法人說明會，說明本公司之經營概況及營運展望。",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0237,
+   "pre_vol_spike": 0.61,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-23",
+   "weight": 1.0,
+   "ref_close": 3.77,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "b0b11324c4cd04c4",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "3272",
+   "event_date": "2026-12-23",
+   "title": "公告本公司召開法人說明會相關資訊",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.031,
+   "pre_vol_spike": 1.0,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-23",
+   "weight": 1.0,
+   "ref_close": 8.8,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "eb14f1439810df0f",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "6844",
+   "event_date": "2026-12-23",
+   "title": "本公司受邀參加台新證券舉辦之法人說明會",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0132,
+   "pre_vol_spike": 1.769,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-23",
+   "weight": 1.0,
+   "ref_close": 52.9,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "de3e4c91bbf3ed05",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "5386",
+   "event_date": "2026-12-23",
+   "title": "本公司召開線上法人說明會相關資訊",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0121,
+   "pre_vol_spike": 0.522,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-23",
+   "weight": 1.0,
+   "ref_close": 124.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "a8e350e63559fbb1",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "3685",
+   "event_date": "2026-12-23",
+   "title": "公告本公司受邀參加宏遠證券舉辦之線上法人說明會",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0013,
+   "pre_vol_spike": 1.381,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-23",
+   "weight": 1.0,
+   "ref_close": 37.7,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "9c20795c8c132fbf",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "5489",
+   "event_date": "2026-12-23",
+   "title": "本公司受邀參加群益金鼎證券舉辦之線上法人說明會",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.23,
+   "pre_vol_spike": 8.333,
+   "reflected": "caution",
+   "pre_volume_spike": true,
+   "anchor_trade_date": "2026-12-23",
+   "weight": 0.5,
+   "ref_close": 44.35,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "cc732242cb56ab3d",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "增減資",
+   "code": "2726",
+   "event_date": "2026-12-23",
+   "title": "代重要子公司展欣企業控股有限公司 公告 董事會決議辦理現金增資",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0477,
+   "pre_vol_spike": 0.286,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-23",
+   "weight": 1.0,
+   "ref_close": 3.99,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "cdf0507c165c9bb5",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "增減資",
+   "code": "6160",
+   "event_date": "2026-12-23",
+   "title": "公告本公司115年現金增資催繳股款相關事宜",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0098,
+   "pre_vol_spike": 0.492,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-23",
+   "weight": 1.0,
+   "ref_close": 10.35,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "a5b812aba283941e",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E7%AC%AC-%E5%82%B3%E5%8B%95%E6%9D%B1%E8%8E%9E%E6%96%B0%E5%BB%A0%E5%8B%95%E5%9C%9F-%E4%B9%9D%E5%BB%A0%E5%90%88-%E5%8A%A0%E9%80%9F%E5%85%A8%E7%90%83%E8%A3%BD%E9%80%A0%E5%B8%83%E5%B1%80%E5%8D%87%E7%B4%9A-082623723.html",
+   "type": "媒體報導",
+   "code": "7957",
+   "event_date": "2026-12-24",
+   "title": "第一傳動東莞新廠動土，九廠合一加速全球製造布局升級",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": null,
+   "pre_vol_spike": null,
+   "reflected": "unknown",
+   "pre_volume_spike": null,
+   "reason": "價格序列不足（0<23 筆）",
+   "weight": 1.0,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "bbd432790ea64c8b",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E6%A5%A0%E6%A2%93%E9%9B%BB%E4%BB%A3%E9%87%8D%E8%A6%81%E5%AD%90%E5%85%AC%E5%8F%B8%E6%98%86%E5%B1%B1%E5%85%88%E5%89%B5%E9%9B%BB%E5%AD%90%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%E5%85%AC%E5%91%8A%E5%8F%96%E5%BE%97%E5%8F%8A%E8%99%95%E5%88%86%E7%90%86%E8%B2%A1%E7%94%A2%E5%93%81-082547881.html",
+   "type": "媒體報導",
+   "code": "2316",
+   "event_date": "2026-12-24",
+   "title": "【公告】楠梓電代重要子公司昆山先創電子有限公司公告取得及處分理財產品",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.2362,
+   "pre_vol_spike": 3.368,
+   "reflected": "caution",
+   "pre_volume_spike": true,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 0.5,
+   "ref_close": 157.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "27312b5106eb0204",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E6%97%A5%E6%9C%88%E5%85%89%E6%8A%95%E6%8E%A7%E4%BB%A3%E5%AD%90%E5%85%AC%E5%8F%B8%E7%9F%BD%E5%93%81%E7%B2%BE%E5%AF%86%E5%B7%A5%E6%A5%AD-%E8%82%A1-%E5%85%AC%E5%8F%B8%E5%85%AC%E5%91%8A%E5%8F%96%E5%BE%97%E5%BB%A0%E5%8B%99%E5%B7%A5%E7%A8%8B-082545751.html",
+   "type": "媒體報導",
+   "code": "3711",
+   "event_date": "2026-12-24",
+   "title": "【公告】日月光投控代子公司矽品精密工業(股)公司公告取得廠務工程",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0487,
+   "pre_vol_spike": 0.758,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 508.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "021517c9e1cff86f",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E7%AC%AC-%E5%82%B3%E5%8B%95%E4%B8%AD%E5%9C%8B%E6%9D%B1%E8%8E%9E%E6%96%B0%E5%BB%A0%E5%8B%95%E5%9C%9F-%E6%89%93%E9%80%A0%E6%99%BA%E6%85%A7%E7%B6%A0%E8%89%B2%E8%A3%BD%E9%80%A0%E5%9F%BA%E5%9C%B0-082543740.html",
+   "type": "媒體報導",
+   "code": "7957",
+   "event_date": "2026-12-24",
+   "title": "第一傳動中國東莞新廠動土 打造智慧綠色製造基地",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": null,
+   "pre_vol_spike": null,
+   "reflected": "unknown",
+   "pre_volume_spike": null,
+   "reason": "價格序列不足（0<23 筆）",
+   "weight": 1.0,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "5f61bf95c81c5eef",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E4%B8%8A%E7%B7%AF%E6%8A%95%E6%8E%A7%E5%BA%AB%E8%97%8F%E8%82%A1%E8%A8%BB%E9%8A%B7%E6%B8%9B%E8%B3%87%E5%8F%8A%E5%8F%AF%E8%BD%89%E6%8F%9B%E5%85%AC%E5%8F%B8%E5%82%B5%E8%BD%89%E6%8F%9B%E6%99%AE%E9%80%9A%E8%82%A1%E8%AE%8A%E6%9B%B4%E7%99%BB%E8%A8%98%E5%AE%8C%E6%88%90-082537252.html",
+   "type": "媒體報導",
+   "code": "3708",
+   "event_date": "2026-12-24",
+   "title": "【公告】上緯投控庫藏股註銷減資及可轉換公司債轉換普通股變更登記完成",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.041,
+   "pre_vol_spike": 2.435,
+   "reflected": "fresh",
+   "pre_volume_spike": true,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 0.5,
+   "ref_close": 93.9,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "ad83dc9289ca9560",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E4%BA%9E%E6%B3%B0%E9%87%91%E5%B1%AC%E5%8F%97%E9%82%80%E5%8F%83%E5%8A%A0%E5%87%B1%E5%9F%BA%E8%AD%89%E5%88%B8%E8%88%89%E8%BE%A6%E4%B9%8B%E7%B7%9A%E4%B8%8A%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83-082532223.html",
+   "type": "媒體報導",
+   "code": "6727",
+   "event_date": "2026-12-24",
+   "title": "【公告】亞泰金屬受邀參加凱基證券舉辦之線上法人說明會",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.179,
+   "pre_vol_spike": 1.112,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 227.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "8a5b94dbc6bbf9a3",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E9%80%9A%E7%94%A8%E5%B9%B9%E7%B4%B0%E8%83%9E-%E8%91%A3%E4%BA%8B%E6%9C%83%E6%B1%BA%E8%AD%B0%E5%8F%AC%E9%96%8B116%E5%B9%B4%E7%AC%AC-%E6%AC%A1%E8%82%A1%E6%9D%B1%E8%87%A8%E6%99%82%E6%9C%83-082530870.html",
+   "type": "媒體報導",
+   "code": "7607",
+   "event_date": "2026-12-24",
+   "title": "【公告】通用幹細胞*董事會決議召開116年第一次股東臨時會",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0375,
+   "pre_vol_spike": 0.114,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2024-12-31",
+   "weight": 1.0,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "e0d6777034588989",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E4%B8%89%E9%99%BD%E5%B7%A5%E6%A5%AD%E7%A0%94%E7%99%BC%E4%B8%BB%E7%AE%A1%E7%95%B0%E5%8B%95-081817904.html",
+   "type": "媒體報導",
+   "code": "2206",
+   "event_date": "2026-12-24",
+   "title": "【公告】三陽工業研發主管異動",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0066,
+   "pre_vol_spike": 0.804,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 60.1,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "726543abf116ad9b",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E9%80%9A%E7%94%A8%E5%B9%B9%E7%B4%B0%E8%83%9E-%E8%91%A3%E4%BA%8B%E6%9C%83%E9%80%9A%E9%81%8E%E6%9B%B4%E6%8F%9B%E8%82%A1%E5%8B%99%E4%BB%A3%E7%90%86%E6%A9%9F%E6%A7%8B-081815690.html",
+   "type": "媒體報導",
+   "code": "7607",
+   "event_date": "2026-12-24",
+   "title": "【公告】通用幹細胞*董事會通過更換股務代理機構",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0375,
+   "pre_vol_spike": 0.114,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2024-12-31",
+   "weight": 1.0,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "4310efc7c18181b4",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%8A%A0%E7%99%BE%E8%A3%95%E5%8F%97%E9%82%80%E5%8F%83%E5%8A%A0%E5%85%86%E8%B1%90%E8%AD%89%E5%88%B8%E8%88%89%E8%BE%A6%E4%B9%8B%E7%B7%9A%E4%B8%8A%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83-081813116.html",
+   "type": "媒體報導",
+   "code": "3323",
+   "event_date": "2026-12-24",
+   "title": "【公告】加百裕受邀參加兆豐證券舉辦之線上法人說明會",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0069,
+   "pre_vol_spike": 1.787,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 21.5,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "0e45594cc66d515d",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E9%B4%BB%E8%8F%AF%E5%85%88%E9%80%B2-%E5%89%B5%E5%8F%97%E9%82%80%E5%8F%83%E5%8A%A0%E7%A6%8F%E9%82%A6%E8%AD%89%E5%88%B8%E8%88%89%E8%BE%A6%E4%B9%8B%E6%B3%95%E8%AA%AA%E6%9C%83-081711876.html",
+   "type": "媒體報導",
+   "code": "2258",
+   "event_date": "2026-12-24",
+   "title": "【公告】鴻華先進-創受邀參加福邦證券舉辦之法說會",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0078,
+   "pre_vol_spike": 0.963,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 26.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "0137e31cf34e528a",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E9%B4%BB%E8%8F%AF%E5%85%88%E9%80%B2-%E5%89%B5%E5%8F%97%E9%82%80%E5%8F%83%E5%8A%A0%E7%A6%8F%E9%82%A6%E8%AD%89%E5%88%B8%E8%88%89%E8%BE%A6%E4%B9%8B%E6%B3%95%E8%AA%AA%E6%9C%83-081711876.html",
+   "type": "媒體報導",
+   "code": "6026",
+   "event_date": "2026-12-24",
+   "title": "【公告】鴻華先進-創受邀參加福邦證券舉辦之法說會",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0109,
+   "pre_vol_spike": 0.926,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 13.95,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "d8f3f16b20048d3a",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9960617",
+   "type": "媒體報導",
+   "code": "7921",
+   "event_date": "2026-12-24",
+   "title": "台普威聯手東電綠能、盛齊開發深化澳洲儲能五座案場",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": null,
+   "pre_vol_spike": null,
+   "reflected": "unknown",
+   "pre_volume_spike": null,
+   "reason": "價格序列不足（0<23 筆）",
+   "weight": 1.0,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "4779814762b7b353",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9960613",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-24",
+   "title": "台積電第4季法說會預計1月14日召開",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0144,
+   "pre_vol_spike": 0.672,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 2120.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "20ae5a090d1456b4",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9960490",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-24",
+   "title": "美中科技戰延燒稀土 台積電傳啟動設備去稀土化 供應鏈啟動備援計畫",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0144,
+   "pre_vol_spike": 0.672,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 2120.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "0ed861432cf7f4a4",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/12509/9960274",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-24",
+   "title": "台股收盤／漲768點收38,040點漲幅2.06% 台積電漲2.66%",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0144,
+   "pre_vol_spike": 0.672,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 2120.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "0344c88262f538fe",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5607/9960254",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-24",
+   "title": "台股強彈768點重返3萬8、量縮逾千億元 台積電收盤上漲55元",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0144,
+   "pre_vol_spike": 0.672,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 2120.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "f1b121e8130dc303",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5607/9960239",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-24",
+   "title": "台積電上漲55元 台股收漲768點站穩38000點大關",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0144,
+   "pre_vol_spike": 0.672,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 2120.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "7ff8ee47a9894824",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "中央社財經",
+   "source_id": "https://www.cna.com.tw/news/afe/202612240146.aspx",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-24",
+   "title": "台積電上漲55元 台股收漲768點站穩38000點大關",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0144,
+   "pre_vol_spike": 0.672,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 2120.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "8f75122079c7cec1",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5607/9960190",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2026-12-24",
+   "title": "2027 AI 族群成長估33% 大都會投信：中小型股的配置回歸基本面",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0095,
+   "pre_vol_spike": 0.573,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 46.85,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "3a85cc0eae717bfb",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5607/9960030",
+   "type": "媒體報導",
+   "code": "7765",
+   "event_date": "2026-12-24",
+   "title": "資安股6檔波段翻倍！全景軟體、中華資安飆逾2倍 財報透露什麼端倪？",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.357,
+   "pre_vol_spike": 1.478,
+   "reflected": "caution",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 0.5,
+   "ref_close": 688.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "05bb8d4dfe184137",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5607/9960030",
+   "type": "媒體報導",
+   "code": "8272",
+   "event_date": "2026-12-24",
+   "title": "資安股6檔波段翻倍！全景軟體、中華資安飆逾2倍 財報透露什麼端倪？",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.4669,
+   "pre_vol_spike": 1.044,
+   "reflected": "caution",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 0.5,
+   "ref_close": 221.5,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "2282788c8c9468f2",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5607/9959953",
+   "type": "媒體報導",
+   "code": "7765",
+   "event_date": "2026-12-24",
+   "title": "資安七雄漲停 中華資安兩個月飆漲200%、還能追嗎？",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.357,
+   "pre_vol_spike": 1.478,
+   "reflected": "caution",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 0.5,
+   "ref_close": 688.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "d6e122c403c07b05",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%85%89%E5%AF%B6%E7%A7%91%E4%BB%8A%E8%B5%B7%E5%AF%A6%E6%96%BD%E5%BA%AB%E8%97%8F%E8%82%A1-%E7%9B%A4%E4%B8%AD%E8%82%A1%E5%83%B9%E6%BC%B2%E9%80%BE5-47-%E4%BC%B0q4%E4%BD%8E%E8%BB%8C%E8%A1%9B%E6%98%9F%E9%9B%BB%E6%BA%90%E5%87%BA%E8%B2%A8%E5%80%8D%E5%A2%9E-015135505.html",
+   "type": "媒體報導",
+   "code": "2301",
+   "event_date": "2026-12-24",
+   "title": "光寶科今起實施庫藏股，盤中股價漲逾5.47%，估Q4低軌衛星電源出貨倍增",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.007,
+   "pre_vol_spike": 0.879,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 215.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "1daa2e785780b465",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E7%B0%A1%E5%BF%97%E8%AA%A0%E4%B8%80%E5%B8%AD%E8%A9%B1%E5%8A%A9%E9%A3%9B%E5%A4%A9%EF%BC%9F%E4%B8%AD%E8%8F%AF%E8%B3%87%E5%AE%89%E6%BC%B28%E5%8F%88%E5%AF%AB730%E5%85%83%E6%96%B0%E5%A4%A9%E5%83%B9-%E5%88%86%E6%9E%90%E5%B8%AB%E9%80%99%E6%A8%A3%E7%9C%8B-015112522.html",
+   "type": "媒體報導",
+   "code": "7765",
+   "event_date": "2026-12-24",
+   "title": "簡志誠一席話助飛天？中華資安漲8%又寫730元新天價 分析師這樣看",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.357,
+   "pre_vol_spike": 1.478,
+   "reflected": "caution",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 0.5,
+   "ref_close": 688.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "e37a515a105634d7",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%87%8D%E8%BF%942100%E5%85%83%E9%80%81%E8%81%96%E8%AA%95%E7%A6%AE%E7%89%A9%EF%BC%81%E6%98%A8%E9%80%B2%E5%A0%B4%E4%BB%8A%E7%8F%BE%E8%B3%BA45%E8%90%AC%E5%85%83-%E5%88%86%E6%9E%90%E5%B8%AB%E7%9C%8B%E5%A4%9A-012445415.html",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-24",
+   "title": "台積電重返2100元送聖誕禮物！昨進場今現賺4.5萬元 分析師看多",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0144,
+   "pre_vol_spike": 0.672,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 2120.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "0bd79e3583ae9526",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E6%BC%B2640%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%8B%81%E6%8F%9A45%E5%85%83-%E8%B3%87%E5%AE%89%E8%82%A1-3%E6%AA%94-%E6%94%BB%E6%BC%B2%E5%81%9C-012200934.html",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-24",
+   "title": "台股漲640點！台積電勁揚45元 資安股「3檔」攻漲停",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0144,
+   "pre_vol_spike": 0.672,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 2120.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "18503b4d16d28c36",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E6%94%B6%E7%B4%85-%E5%A4%9C%E7%9B%A4%E7%8B%82%E9%A3%86%E6%BF%80%E5%8B%B5-%E5%8F%B0%E8%82%A1%E6%97%A9%E7%9B%A4%E5%A4%A7%E6%BC%B2700%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%96%8B2100%E5%85%83-012103724.html",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-24",
+   "title": "美股收紅＋夜盤狂飆激勵！台股早盤大漲700點 台積電開2100元",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0144,
+   "pre_vol_spike": 0.672,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 2120.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "5e15046e59517bcf",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5607/9959375",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-24",
+   "title": "台股開高一度大漲近720點！台積電領軍五大權值股 挑戰重返3.8萬關",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0144,
+   "pre_vol_spike": 0.672,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 2120.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "d7ca50162ab7d17f",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E7%84%A6%E9%BB%9E%E8%82%A1-%E5%8D%9A%E6%99%9F%E7%94%9F%E9%86%AB%E6%84%9B%E8%86%9D%E5%BA%B7%E5%9C%8B%E9%9A%9B%E6%8E%88%E6%AC%8A%E5%82%B3%E6%8D%B7-%E6%88%90%E5%8A%9F%E6%8E%88%E6%AC%8A%E7%BE%8E%E5%9C%8Bzentia%E6%8E%A8%E9%80%B2%E8%87%A8%E5%BA%8A%E5%8F%8A%E4%B8%8A%E5%B8%82-011010440.html",
+   "type": "媒體報導",
+   "code": "6733",
+   "event_date": "2026-12-24",
+   "title": "焦點股：博晟生醫愛膝康國際授權傳捷！成功授權美國Zentia推進臨床及上市",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.2217,
+   "pre_vol_spike": 4.783,
+   "reflected": "caution",
+   "pre_volume_spike": true,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 0.5,
+   "ref_close": 24.25,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "937fb0d449a2ec45",
+   "recorded_at": "2026-12-24T19:09:41.109972+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E9%99%B8%E7%BE%8E%E8%B2%BF%E6%98%93%E4%BC%91%E6%88%B0%E5%86%8D%E5%BB%B6%E5%8D%8A%E5%B9%B4-%E5%8F%B0%E8%82%A1%E5%8B%81%E6%8F%9A%E9%80%BE700%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%87%8D%E8%BF%942110%E5%85%83-010722290.html",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-24",
+   "title": "陸美貿易休戰再延半年 台股勁揚逾700點 台積電重返2110元",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0144,
+   "pre_vol_spike": 0.672,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 2120.0,
+   "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
    "entry_close": null,
    "entry_date": null,
