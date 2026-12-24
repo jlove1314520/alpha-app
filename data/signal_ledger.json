@@ -2,8 +2,8 @@
  "meta": {
   "created_at": "2026-10-11T14:17:33.521387+08:00",
   "schema_note": "B19 前瞻訊號台帳（非回測）：每筆在事件發生後 4 日內事前寫入，寫入後內容不可修改；entry_close 為寫入日之後第一個交易日收盤（避免前視）；returns.t5/t20/t60 由 update_signal_ledger_returns.py 只回填 null 欄位。status=待驗證線索 者不得影響任何評分。規格 research/B19_SIGNAL_LEDGER_SPEC.md。非投資建議。",
-  "last_build_at": "2026-12-25T00:32:29.151488+08:00",
-  "total_signals": 8290,
+  "last_build_at": "2026-12-25T01:34:57.371433+08:00",
+  "total_signals": 8298,
   "source": ".github/scripts/build_signal_ledger.py（讀 events.json L1＋news.json L3＋price_history.json）",
   "last_returns_backfill_at": "2026-12-24T19:09:43.205953+08:00",
   "entry_skipped": {
@@ -346706,6 +346706,289 @@
    "weight": 1.0,
    "ref_close": 2120.0,
    "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "da8c993edc166f3e",
+   "recorded_at": "2026-12-25T01:34:57.371433+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5710/9961190",
+   "type": "媒體報導",
+   "code": "2412",
+   "event_date": "2026-12-24",
+   "title": "中華電運動轉播成果豐",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0058,
+   "pre_vol_spike": 0.358,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 170.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "9e3d90d85ee1ee57",
+   "recorded_at": "2026-12-25T01:34:57.371433+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5710/9961191",
+   "type": "媒體報導",
+   "code": "6906",
+   "event_date": "2026-12-24",
+   "title": "現觀科三效益 營運衝鋒",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0687,
+   "pre_vol_spike": 2.782,
+   "reflected": "fresh",
+   "pre_volume_spike": true,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 0.5,
+   "ref_close": 66.9,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "58313f944917d278",
+   "recorded_at": "2026-12-25T01:34:57.371433+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E7%AC%AC-%E5%82%B3%E5%8B%95%E6%9D%B1%E8%8E%9E%E6%96%B0%E5%BB%A0%E5%8B%95%E5%9C%9F-%E4%B9%9D%E5%BB%A0%E5%90%88-%E6%89%93%E9%80%A0%E6%99%BA%E6%85%A7%E7%B6%A0%E8%89%B2%E8%A3%BD%E9%80%A0%E5%9F%BA%E5%9C%B0-150100434.html",
+   "type": "媒體報導",
+   "code": "7957",
+   "event_date": "2026-12-24",
+   "title": "第一傳動東莞新廠動土 九廠合一打造智慧綠色製造基地",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": null,
+   "pre_vol_spike": null,
+   "reflected": "unknown",
+   "pre_volume_spike": null,
+   "reason": "價格序列不足（0<23 筆）",
+   "weight": 1.0,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "024dc502706c023c",
+   "recorded_at": "2026-12-25T01:34:57.371433+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E5%90%88%E4%BD%9C%E9%87%91%E5%BA%AB%E8%AD%89%E5%88%B8%E8%87%AA12%E6%9C%8829%E6%97%A5%E8%B5%B7%E5%8A%A0%E5%85%A5%E6%9D%B1%E4%BD%91%E9%81%94%E8%88%88%E6%AB%83%E8%82%A1%E7%A5%A8%E6%8E%A8%E8%96%A6%E8%AD%89%E5%88%B8%E5%95%86-132840727.html",
+   "type": "媒體報導",
+   "code": "7942",
+   "event_date": "2026-12-24",
+   "title": "【公告】合作金庫證券自12月29日起加入東佑達興櫃股票推薦證券商",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": null,
+   "pre_vol_spike": null,
+   "reflected": "unknown",
+   "pre_volume_spike": null,
+   "reason": "價格序列不足（0<23 筆）",
+   "weight": 1.0,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "40c86484cfbeaf32",
+   "recorded_at": "2026-12-25T01:34:57.371433+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9961102",
+   "type": "媒體報導",
+   "code": "2454",
+   "event_date": "2026-12-24",
+   "title": "蔡力行帶領聯發科布局AI 獲經濟學人頂尖CEO肯定",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0263,
+   "pre_vol_spike": 0.816,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 3515.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "622f1acce86ab741",
+   "recorded_at": "2026-12-25T01:34:57.371433+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9961099",
+   "type": "媒體報導",
+   "code": "2454",
+   "event_date": "2026-12-24",
+   "title": "聯發科蔡力行獲《經濟學人》全球最佳CEO評選第4名 AI轉型策略獲肯定",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0263,
+   "pre_vol_spike": 0.816,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 3515.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "5de455c311223afb",
+   "recorded_at": "2026-12-25T01:34:57.371433+08:00",
+   "layer": "L3",
+   "source": "中央社財經",
+   "source_id": "https://www.cna.com.tw/news/afe/202612240328.aspx",
+   "type": "媒體報導",
+   "code": "2454",
+   "event_date": "2026-12-24",
+   "title": "蔡力行帶領聯發科布局AI 獲經濟學人頂尖CEO肯定",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0263,
+   "pre_vol_spike": 0.816,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 3515.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "59af5b2436f9bd9c",
+   "recorded_at": "2026-12-25T01:34:57.371433+08:00",
+   "layer": "L3",
+   "source": "中央社財經",
+   "source_id": "https://www.cna.com.tw/news/afe/202612240308.aspx",
+   "type": "媒體報導",
+   "code": "5863",
+   "event_date": "2026-12-24",
+   "title": "瑞興銀疑遭駭客開數位帳戶 金管會收到重大偶發通報",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "中央社財經"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.02,
+   "pre_vol_spike": 0.255,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2024-12-31",
+   "weight": 1.0,
+   "ref_close": null,
+   "ref_close_date": null,
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
    "entry_close": null,
    "entry_date": null,
