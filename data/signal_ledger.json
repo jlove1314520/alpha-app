@@ -2,8 +2,8 @@
  "meta": {
   "created_at": "2026-10-11T14:17:33.521387+08:00",
   "schema_note": "B19 前瞻訊號台帳（非回測）：每筆在事件發生後 4 日內事前寫入，寫入後內容不可修改；entry_close 為寫入日之後第一個交易日收盤（避免前視）；returns.t5/t20/t60 由 update_signal_ledger_returns.py 只回填 null 欄位。status=待驗證線索 者不得影響任何評分。規格 research/B19_SIGNAL_LEDGER_SPEC.md。非投資建議。",
-  "last_build_at": "2026-12-26T00:37:24.084472+08:00",
-  "total_signals": 8351,
+  "last_build_at": "2026-12-26T01:30:59.767213+08:00",
+  "total_signals": 8361,
   "source": ".github/scripts/build_signal_ledger.py（讀 events.json L1＋news.json L3＋price_history.json）",
   "last_returns_backfill_at": "2026-12-24T19:09:43.205953+08:00",
   "entry_skipped": {
@@ -348775,6 +348775,369 @@
    "anchor_trade_date": "2026-12-24",
    "weight": 1.0,
    "ref_close": 33.95,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "f68728677a1834e2",
+   "recorded_at": "2026-12-26T01:30:59.767213+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5710/9962664",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2026-12-25",
+   "title": "冠西電2027業績將攀升",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0095,
+   "pre_vol_spike": 0.573,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 46.85,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "c5da92261a2f1d25",
+   "recorded_at": "2026-12-26T01:30:59.767213+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5710/9962664",
+   "type": "媒體報導",
+   "code": "2466",
+   "event_date": "2026-12-25",
+   "title": "冠西電2027業績將攀升",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0653,
+   "pre_vol_spike": 0.658,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 365.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "4bf99ee64fe60199",
+   "recorded_at": "2026-12-26T01:30:59.767213+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/11074/9962659",
+   "type": "媒體報導",
+   "code": "7974",
+   "event_date": "2026-12-25",
+   "title": "興櫃一周回顧／數聯資安漲122%稱冠",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": null,
+   "pre_vol_spike": null,
+   "reflected": "unknown",
+   "pre_volume_spike": null,
+   "reason": "價格序列不足（0<23 筆）",
+   "weight": 1.0,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "bd03c293c44ec5b1",
+   "recorded_at": "2026-12-26T01:30:59.767213+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.news.yahoo.com/2027%E7%B4%85%E5%8C%85%E8%A1%8C%E6%83%85%E6%8F%90%E5%89%8D%E5%8D%A1%E4%BD%8D-%E5%A4%96%E8%B3%87%E7%8B%82%E6%8E%8315%E6%AA%94%E8%82%A1-%E6%8A%BC%E5%AF%B6%E5%90%8D%E5%96%AE%E6%9B%9D%E5%85%89-145257375.html",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2026-12-25",
+   "title": "2027紅包行情提前卡位！外資狂掃15檔股 押寶名單曝光",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0095,
+   "pre_vol_spike": 0.573,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 46.85,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "ad7fa629a111d37f",
+   "recorded_at": "2026-12-26T01:30:59.767213+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9962767",
+   "type": "媒體報導",
+   "code": "3045",
+   "event_date": "2026-12-25",
+   "title": "台灣大尾牙祭千萬獎金 蔡明忠再喊「兆元」營收目標",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0118,
+   "pre_vol_spike": 0.928,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 125.5,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "f45c4812023e27ea",
+   "recorded_at": "2026-12-26T01:30:59.767213+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9962757",
+   "type": "媒體報導",
+   "code": "3045",
+   "event_date": "2026-12-25",
+   "title": "台灣大尾牙登場 蔡明忠再喊年營收拚兆元",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0118,
+   "pre_vol_spike": 0.928,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 125.5,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "1d37ed80cf27c65d",
+   "recorded_at": "2026-12-26T01:30:59.767213+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%81%A3%E5%A4%A7%E5%B0%BE%E7%89%99%E7%99%BB%E5%A0%B4-%E8%94%A1%E6%98%8E%E5%BF%A0%E5%86%8D%E5%96%8A%E5%B9%B4%E7%87%9F%E6%94%B6%E6%8B%9A%E5%85%86%E5%85%83-141012383.html",
+   "type": "媒體報導",
+   "code": "3045",
+   "event_date": "2026-12-25",
+   "title": "台灣大尾牙登場 蔡明忠再喊年營收拚兆元",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0118,
+   "pre_vol_spike": 0.928,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 125.5,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "81cc733cd528acbc",
+   "recorded_at": "2026-12-26T01:30:59.767213+08:00",
+   "layer": "L3",
+   "source": "中央社財經",
+   "source_id": "https://www.cna.com.tw/news/afe/202612250245.aspx",
+   "type": "媒體報導",
+   "code": "3045",
+   "event_date": "2026-12-25",
+   "title": "台灣大尾牙登場 蔡明忠再喊年營收拚兆元",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0118,
+   "pre_vol_spike": 0.928,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 125.5,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "ae4ccbc313d70d75",
+   "recorded_at": "2026-12-26T01:30:59.767213+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/nasa%E7%94%A8%E5%95%86%E7%94%A8%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%B8%AC%E6%9C%88%E7%90%83%E8%BB%9F%E9%AB%94-%E7%81%AB%E7%AE%AD%E6%8E%A2%E6%B8%AC%E5%99%A8moonfall%E9%A0%90%E5%AE%9A2028%E7%99%BB%E6%9C%88-140531731.html",
+   "type": "媒體報導",
+   "code": "2028",
+   "event_date": "2026-12-25",
+   "title": "NASA用商用無人機測月球軟體 火箭探測器MoonFall預定2028登月",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0418,
+   "pre_vol_spike": 0.517,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 12.6,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "60b9996f9ee91334",
+   "recorded_at": "2026-12-26T01:30:59.767213+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E9%82%84%E8%83%BD%E5%86%8D%E6%93%B4%E5%BC%B5-%E9%BE%94%E6%98%8E%E9%91%AB%E6%9B%9D%E9%AD%8F%E5%93%B2%E5%AE%B6-%E5%90%83%E5%85%89%E6%A1%8C%E4%B8%8A%E9%A3%9F%E7%89%A9-%E8%B6%85%E7%8B%82%E7%AD%96%E7%95%A5-%E5%B0%8D%E6%89%8B%E6%B0%B8%E9%81%A0%E8%BF%BD%E4%B8%8D%E4%B8%8A-133520666.html",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-25",
+   "title": "台積電還能再擴張？龔明鑫曝魏哲家「吃光桌上食物」超狂策略：對手永遠追不上",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0144,
+   "pre_vol_spike": 0.672,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 2120.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
    "entry_close": null,
