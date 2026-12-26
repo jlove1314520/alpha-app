@@ -2,8 +2,8 @@
  "meta": {
   "created_at": "2026-10-11T14:17:33.521387+08:00",
   "schema_note": "B19 前瞻訊號台帳（非回測）：每筆在事件發生後 4 日內事前寫入，寫入後內容不可修改；entry_close 為寫入日之後第一個交易日收盤（避免前視）；returns.t5/t20/t60 由 update_signal_ledger_returns.py 只回填 null 欄位。status=待驗證線索 者不得影響任何評分。規格 research/B19_SIGNAL_LEDGER_SPEC.md。非投資建議。",
-  "last_build_at": "2026-12-26T01:30:59.767213+08:00",
-  "total_signals": 8361,
+  "last_build_at": "2026-12-26T09:52:24.076190+08:00",
+  "total_signals": 8365,
   "source": ".github/scripts/build_signal_ledger.py（讀 events.json L1＋news.json L3＋price_history.json）",
   "last_returns_backfill_at": "2026-12-24T19:09:43.205953+08:00",
   "entry_skipped": {
@@ -349138,6 +349138,149 @@
    "anchor_trade_date": "2026-12-24",
    "weight": 1.0,
    "ref_close": 2120.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "860bab3a43dcdca9",
+   "recorded_at": "2026-12-26T09:52:24.076190+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/2027%E4%B8%8B-%E6%AA%94%E9%A3%86%E8%82%A1%E6%98%AF%E8%AA%B0-%E9%80%995%E6%AA%94%E9%9B%99%E4%B8%BB%E6%B5%81%E6%90%B6%E5%85%88%E6%9A%B4%E5%8B%95-%E5%88%A5%E9%8C%AF%E9%81%8E%E6%98%8E%E5%B9%B4%E5%A4%A7%E8%A1%8C%E6%83%85-210530093.html",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2026-12-26",
+   "title": "2027下一檔飆股是誰？這5檔雙主流搶先暴動 別錯過明年大行情",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0095,
+   "pre_vol_spike": 0.573,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 46.85,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "0b4c24c12c11683c",
+   "recorded_at": "2026-12-26T09:52:24.076190+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5607/9962843",
+   "type": "媒體報導",
+   "code": "2454",
+   "event_date": "2026-12-26",
+   "title": "17檔外資認錯回補 南亞、聯發科等業績亮眼 有望扮台股攻高領頭羊",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0263,
+   "pre_vol_spike": 0.816,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 3515.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "adce337b35a0db65",
+   "recorded_at": "2026-12-26T09:52:24.076190+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9962816",
+   "type": "媒體報導",
+   "code": "2035",
+   "event_date": "2026-12-26",
+   "title": "日載板龍頭喊訂單滿到2035 擴產不及 欣興、景碩等迎轉單",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0,
+   "pre_vol_spike": 2.015,
+   "reflected": "fresh",
+   "pre_volume_spike": true,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 0.5,
+   "ref_close": 29.0,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "9992f7ed83b67d82",
+   "recorded_at": "2026-12-26T09:52:24.076190+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9962833",
+   "type": "媒體報導",
+   "code": "3045",
+   "event_date": "2026-12-26",
+   "title": "台灣大長期營收挑戰兆元 整合精誠、串聯台日資源 搶攻 AI 大商機",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0118,
+   "pre_vol_spike": 0.928,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 125.5,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
    "entry_close": null,
