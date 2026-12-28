@@ -2,12 +2,12 @@
  "meta": {
   "created_at": "2026-10-11T14:17:33.521387+08:00",
   "schema_note": "B19 前瞻訊號台帳（非回測）：每筆在事件發生後 4 日內事前寫入，寫入後內容不可修改；entry_close 為寫入日之後第一個交易日收盤（避免前視）；returns.t5/t20/t60 由 update_signal_ledger_returns.py 只回填 null 欄位。status=待驗證線索 者不得影響任何評分。規格 research/B19_SIGNAL_LEDGER_SPEC.md。非投資建議。",
-  "last_build_at": "2026-12-26T09:52:24.076190+08:00",
-  "total_signals": 8365,
+  "last_build_at": "2026-12-29T04:04:23.751606+08:00",
+  "total_signals": 8410,
   "source": ".github/scripts/build_signal_ledger.py（讀 events.json L1＋news.json L3＋price_history.json）",
-  "last_returns_backfill_at": "2026-12-24T19:09:43.205953+08:00",
+  "last_returns_backfill_at": "2026-12-29T04:04:25.562586+08:00",
   "entry_skipped": {
-   "count": 95,
+   "count": 96,
    "reason": "進場日無收盤（停牌／無成交／未掛牌）",
    "note": "這些訊號進場日沒有收盤、不回填報酬，任何勝率／平均報酬統計的分母都要排除並揭露這個筆數（先.一四〇-1）"
   }
@@ -258170,7 +258170,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713483+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 3.5979,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557212+08:00"
+    },
     "t60": null
    }
   },
@@ -258208,7 +258213,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713497+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 12.4361,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557230+08:00"
+    },
     "t60": null
    }
   },
@@ -258246,7 +258256,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713506+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 4.0446,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557241+08:00"
+    },
     "t60": null
    }
   },
@@ -258284,7 +258299,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713519+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 15.2263,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557250+08:00"
+    },
     "t60": null
    }
   },
@@ -258322,7 +258342,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713528+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 6.5574,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557259+08:00"
+    },
     "t60": null
    }
   },
@@ -258360,7 +258385,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713536+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 9.6721,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557267+08:00"
+    },
     "t60": null
    }
   },
@@ -258398,7 +258428,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713546+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -4.6296,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557277+08:00"
+    },
     "t60": null
    }
   },
@@ -258436,7 +258471,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713554+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 5.0388,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557286+08:00"
+    },
     "t60": null
    }
   },
@@ -258474,7 +258514,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713563+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 14.5717,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557295+08:00"
+    },
     "t60": null
    }
   },
@@ -258512,7 +258557,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713572+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 4.25,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557304+08:00"
+    },
     "t60": null
    }
   },
@@ -258585,7 +258635,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713581+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 4.6243,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557314+08:00"
+    },
     "t60": null
    }
   },
@@ -258623,7 +258678,12 @@
      "exit_date": "2026-12-03",
      "filled_at": "2026-12-04T18:54:27.713625+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 0.9938,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557322+08:00"
+    },
     "t60": null
    }
   },
@@ -258661,7 +258721,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713635+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -17.5725,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557332+08:00"
+    },
     "t60": null
    }
   },
@@ -258699,7 +258764,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713644+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 6.1571,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557340+08:00"
+    },
     "t60": null
    }
   },
@@ -258737,7 +258807,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713653+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557350+08:00"
+    },
     "t60": null
    }
   },
@@ -258775,7 +258850,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713662+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 24.3697,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557358+08:00"
+    },
     "t60": null
    }
   },
@@ -258813,7 +258893,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713671+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 20.2263,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557367+08:00"
+    },
     "t60": null
    }
   },
@@ -258851,7 +258936,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713679+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 8.1886,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557375+08:00"
+    },
     "t60": null
    }
   },
@@ -258889,7 +258979,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713688+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 5.7143,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557384+08:00"
+    },
     "t60": null
    }
   },
@@ -258927,7 +259022,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713696+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 6.8017,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557392+08:00"
+    },
     "t60": null
    }
   },
@@ -258965,7 +259065,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713706+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -2.8192,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557401+08:00"
+    },
     "t60": null
    }
   },
@@ -259003,7 +259108,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713715+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 2.2831,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557409+08:00"
+    },
     "t60": null
    }
   },
@@ -259041,7 +259151,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713724+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 3.3333,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557418+08:00"
+    },
     "t60": null
    }
   },
@@ -259079,7 +259194,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713732+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -0.3236,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557426+08:00"
+    },
     "t60": null
    }
   },
@@ -259117,7 +259237,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713742+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 1.0753,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557434+08:00"
+    },
     "t60": null
    }
   },
@@ -259155,7 +259280,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713751+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -3.2258,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557443+08:00"
+    },
     "t60": null
    }
   },
@@ -259193,7 +259323,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713761+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -0.8929,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557452+08:00"
+    },
     "t60": null
    }
   },
@@ -259233,7 +259368,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713769+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -11.6505,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557460+08:00"
+    },
     "t60": null
    }
   },
@@ -259273,7 +259413,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713779+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -17.0139,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557470+08:00"
+    },
     "t60": null
    }
   },
@@ -259314,7 +259459,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713787+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -2.7523,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557477+08:00"
+    },
     "t60": null
    }
   },
@@ -259354,7 +259504,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713796+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 65.3846,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557486+08:00"
+    },
     "t60": null
    }
   },
@@ -259394,7 +259549,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713824+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -7.5342,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557494+08:00"
+    },
     "t60": null
    }
   },
@@ -259435,7 +259595,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713832+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -2.7523,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557500+08:00"
+    },
     "t60": null
    }
   },
@@ -259475,7 +259640,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713842+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557508+08:00"
+    },
     "t60": null
    }
   },
@@ -259515,7 +259685,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713849+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557515+08:00"
+    },
     "t60": null
    }
   },
@@ -259556,7 +259731,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713857+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -2.7523,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557521+08:00"
+    },
     "t60": null
    }
   },
@@ -259598,7 +259778,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713866+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -3.842,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557531+08:00"
+    },
     "t60": null
    }
   },
@@ -259640,7 +259825,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713873+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -3.842,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557536+08:00"
+    },
     "t60": null
    }
   },
@@ -259682,7 +259872,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713881+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -3.842,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557542+08:00"
+    },
     "t60": null
    }
   },
@@ -259720,7 +259915,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713889+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 1.8265,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557551+08:00"
+    },
     "t60": null
    }
   },
@@ -259758,7 +259958,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713898+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 10.1562,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557560+08:00"
+    },
     "t60": null
    }
   },
@@ -259796,7 +260001,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713907+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 28.5714,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557568+08:00"
+    },
     "t60": null
    }
   },
@@ -259834,7 +260044,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713915+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 1.6975,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557577+08:00"
+    },
     "t60": null
    }
   },
@@ -259872,7 +260087,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713924+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -0.885,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557585+08:00"
+    },
     "t60": null
    }
   },
@@ -259910,7 +260130,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713933+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -4.3825,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557594+08:00"
+    },
     "t60": null
    }
   },
@@ -259948,7 +260173,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713941+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -8.1356,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557602+08:00"
+    },
     "t60": null
    }
   },
@@ -259986,7 +260216,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713950+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 3.3465,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557610+08:00"
+    },
     "t60": null
    }
   },
@@ -260024,7 +260259,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713959+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -5.1753,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557618+08:00"
+    },
     "t60": null
    }
   },
@@ -260062,7 +260302,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713968+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -22.6837,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557627+08:00"
+    },
     "t60": null
    }
   },
@@ -260100,7 +260345,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713977+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -2.9412,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557635+08:00"
+    },
     "t60": null
    }
   },
@@ -260138,7 +260388,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713985+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -6.3197,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557644+08:00"
+    },
     "t60": null
    }
   },
@@ -260176,7 +260431,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.713994+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -5.7576,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557652+08:00"
+    },
     "t60": null
    }
   },
@@ -260214,7 +260474,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714003+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 0.9766,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557660+08:00"
+    },
     "t60": null
    }
   },
@@ -260252,7 +260517,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714011+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -3.1505,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557667+08:00"
+    },
     "t60": null
    }
   },
@@ -260290,7 +260560,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714020+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -17.2632,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557676+08:00"
+    },
     "t60": null
    }
   },
@@ -260328,7 +260603,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714030+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 1.2987,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557684+08:00"
+    },
     "t60": null
    }
   },
@@ -260366,7 +260646,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714039+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -3.8339,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557693+08:00"
+    },
     "t60": null
    }
   },
@@ -260404,7 +260689,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714047+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -6.5844,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557701+08:00"
+    },
     "t60": null
    }
   },
@@ -260442,7 +260732,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714058+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 7.8431,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557709+08:00"
+    },
     "t60": null
    }
   },
@@ -260480,7 +260775,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714066+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -2.9412,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557716+08:00"
+    },
     "t60": null
    }
   },
@@ -260518,7 +260818,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714074+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -4.1353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557724+08:00"
+    },
     "t60": null
    }
   },
@@ -260556,7 +260861,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714083+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 4.6798,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557733+08:00"
+    },
     "t60": null
    }
   },
@@ -260594,7 +260904,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714092+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -3.9146,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557741+08:00"
+    },
     "t60": null
    }
   },
@@ -260632,7 +260947,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714101+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -14.3963,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557750+08:00"
+    },
     "t60": null
    }
   },
@@ -260670,7 +260990,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714110+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -6.5789,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557758+08:00"
+    },
     "t60": null
    }
   },
@@ -260708,7 +261033,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714120+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -18.2339,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557767+08:00"
+    },
     "t60": null
    }
   },
@@ -260746,7 +261076,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714129+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -2.5641,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557775+08:00"
+    },
     "t60": null
    }
   },
@@ -260784,7 +261119,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714138+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -1.9967,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557783+08:00"
+    },
     "t60": null
    }
   },
@@ -260822,7 +261162,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714149+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -12.1076,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557791+08:00"
+    },
     "t60": null
    }
   },
@@ -260860,7 +261205,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714157+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -19.1582,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557798+08:00"
+    },
     "t60": null
    }
   },
@@ -260898,7 +261248,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714166+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 4.8106,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557829+08:00"
+    },
     "t60": null
    }
   },
@@ -260936,7 +261291,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714175+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 5.1447,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557839+08:00"
+    },
     "t60": null
    }
   },
@@ -260974,7 +261334,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714184+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 37.7778,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557847+08:00"
+    },
     "t60": null
    }
   },
@@ -261012,7 +261377,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714193+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -7.393,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557856+08:00"
+    },
     "t60": null
    }
   },
@@ -261050,7 +261420,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714202+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 20.1786,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557864+08:00"
+    },
     "t60": null
    }
   },
@@ -261088,7 +261463,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714211+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -16.1928,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557873+08:00"
+    },
     "t60": null
    }
   },
@@ -261129,7 +261509,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714219+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -2.7523,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557879+08:00"
+    },
     "t60": null
    }
   },
@@ -261169,7 +261554,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714228+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -6.7164,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557887+08:00"
+    },
     "t60": null
    }
   },
@@ -261209,7 +261599,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714237+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -6.0547,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557896+08:00"
+    },
     "t60": null
    }
   },
@@ -261249,7 +261644,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714246+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": 0.5693,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557904+08:00"
+    },
     "t60": null
    }
   },
@@ -261289,7 +261689,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714255+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -35.0915,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557913+08:00"
+    },
     "t60": null
    }
   },
@@ -261329,7 +261734,12 @@
      "exit_date": "2026-12-04",
      "filled_at": "2026-12-04T18:54:27.714263+08:00"
     },
-    "t20": null,
+    "t20": {
+     "return_pct": -11.6505,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.557921+08:00"
+    },
     "t60": null
    }
   },
@@ -317894,7 +318304,12 @@
    "entry_close": 33.4,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -6.5868,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560649+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -317927,7 +318342,12 @@
    "entry_close": 17.2,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -3.1977,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560663+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -317995,7 +318415,12 @@
    "entry_close": 96.6,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.5176,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560676+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318028,7 +318453,12 @@
    "entry_close": 14.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -3.5714,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560687+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318061,7 +318491,12 @@
    "entry_close": 18.8,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.7979,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560698+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318094,7 +318529,12 @@
    "entry_close": 29.5,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.8475,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560709+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318127,7 +318567,12 @@
    "entry_close": 7.9,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.1392,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560721+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318160,7 +318605,12 @@
    "entry_close": 20.65,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.6949,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560734+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318193,7 +318643,12 @@
    "entry_close": 35.1,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -1.1396,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560745+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318226,7 +318681,12 @@
    "entry_close": 81.6,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -1.9608,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560756+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318259,7 +318719,12 @@
    "entry_close": 36.85,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 4.2062,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560767+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318292,7 +318757,12 @@
    "entry_close": 19.3,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.2953,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560777+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318325,7 +318795,12 @@
    "entry_close": 49.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -10.2041,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560788+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318358,7 +318833,12 @@
    "entry_close": 1640.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -8.2317,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560799+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318391,7 +318871,12 @@
    "entry_close": 114.5,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 53.7118,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560824+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318424,7 +318909,12 @@
    "entry_close": 64.9,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 12.943,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560837+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318457,7 +318947,12 @@
    "entry_close": 268.5,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -17.1322,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560848+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318490,7 +318985,12 @@
    "entry_close": 9.95,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 3.5176,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560859+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318523,7 +319023,12 @@
    "entry_close": 26.2,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -9.7328,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560869+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318556,7 +319061,12 @@
    "entry_close": 38.1,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.1312,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560879+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318589,7 +319099,12 @@
    "entry_close": 236.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -5.9322,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560890+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318622,7 +319137,12 @@
    "entry_close": 50.5,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -6.5347,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560902+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318655,7 +319175,12 @@
    "entry_close": 13.05,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -1.9157,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560913+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318688,7 +319213,12 @@
    "entry_close": 13.05,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -1.9157,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560921+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318721,7 +319251,12 @@
    "entry_close": 20.15,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560934+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318754,7 +319289,12 @@
    "entry_close": 5.82,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 46.0481,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560944+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318787,7 +319327,12 @@
    "entry_close": 90.1,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.222,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560957+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318820,7 +319365,12 @@
    "entry_close": 46.35,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -1.2945,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560968+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318853,7 +319403,12 @@
    "entry_close": 51.8,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.5792,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560979+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318919,7 +319474,12 @@
    "entry_close": 166.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 25.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.560991+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318956,7 +319516,12 @@
    "entry_close": 19.95,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561008+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -318993,7 +319558,12 @@
    "entry_close": 19.95,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561016+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319030,7 +319600,12 @@
    "entry_close": 19.95,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561024+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319067,7 +319642,12 @@
    "entry_close": 19.95,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561031+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319104,7 +319684,12 @@
    "entry_close": 19.95,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561039+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319141,7 +319726,12 @@
    "entry_close": 19.95,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561046+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319178,7 +319768,12 @@
    "entry_close": 19.95,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561054+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319215,7 +319810,12 @@
    "entry_close": 19.95,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561061+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319252,7 +319852,12 @@
    "entry_close": 19.95,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561069+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319289,7 +319894,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561078+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319324,7 +319934,12 @@
    "entry_close": 225.5,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -7.3171,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561088+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319359,7 +319974,12 @@
    "entry_close": 53.4,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 2.6217,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561095+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319396,7 +320016,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561103+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319433,7 +320058,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561111+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319468,7 +320098,12 @@
    "entry_close": 34.5,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -6.6667,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561122+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319501,7 +320136,12 @@
    "entry_close": 10.05,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.995,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561135+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319534,7 +320174,12 @@
    "entry_close": 86.5,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.3468,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561147+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319567,7 +320212,12 @@
    "entry_close": 412.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.7282,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561158+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319600,7 +320250,12 @@
    "entry_close": 13.1,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.145,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561170+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319633,7 +320288,12 @@
    "entry_close": 57.4,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -5.4007,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561181+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319666,7 +320326,12 @@
    "entry_close": 3780.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -15.7407,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561193+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319699,7 +320364,12 @@
    "entry_close": 76.4,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 2.0942,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561204+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319732,7 +320402,12 @@
    "entry_close": 205.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 5.6098,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561215+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319765,7 +320440,12 @@
    "entry_close": 16.75,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.8955,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561225+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319798,7 +320478,12 @@
    "entry_close": 24.15,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -4.7619,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561236+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319831,7 +320516,12 @@
    "entry_close": 171.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -6.1404,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561247+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319864,7 +320554,12 @@
    "entry_close": 13.25,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.7547,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561257+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319897,7 +320592,12 @@
    "entry_close": 38.5,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.039,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561269+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319930,7 +320630,12 @@
    "entry_close": 38.5,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.039,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561276+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319963,7 +320668,12 @@
    "entry_close": 39.8,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -5.2764,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561287+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -319998,7 +320708,12 @@
    "entry_close": 225.5,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -7.3171,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561295+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320031,7 +320746,12 @@
    "entry_close": 38.45,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -3.251,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561305+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320064,7 +320784,12 @@
    "entry_close": 15.4,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.2987,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561316+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320097,7 +320822,12 @@
    "entry_close": 1050.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.4762,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561327+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320130,7 +320860,12 @@
    "entry_close": 23.3,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -2.5751,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561338+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320163,7 +320898,12 @@
    "entry_close": 9.48,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.4768,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561349+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320196,7 +320936,12 @@
    "entry_close": 1600.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.9375,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561361+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320229,7 +320974,12 @@
    "entry_close": 17.5,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561372+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320262,7 +321012,12 @@
    "entry_close": 148.5,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -1.3468,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561384+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320295,7 +321050,12 @@
    "entry_close": 9.73,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.1305,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561395+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320328,7 +321088,12 @@
    "entry_close": 6.7,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561406+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320361,7 +321126,12 @@
    "entry_close": 67.8,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -1.6224,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561417+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320394,7 +321164,12 @@
    "entry_close": 13.35,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -2.2472,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561429+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320427,7 +321202,12 @@
    "entry_close": 10.5,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -3.8095,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561442+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320460,7 +321240,12 @@
    "entry_close": 46.4,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.4009,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561452+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320493,7 +321278,12 @@
    "entry_close": 60.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -4.1667,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561463+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320526,7 +321316,12 @@
    "entry_close": 7.67,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -9.648,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561473+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320559,7 +321354,12 @@
    "entry_close": 537.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -13.0354,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561484+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320592,7 +321392,12 @@
    "entry_close": 11.65,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561495+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320625,7 +321430,12 @@
    "entry_close": 136.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -6.9853,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561506+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320658,7 +321468,12 @@
    "entry_close": 136.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -6.9853,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561513+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320691,7 +321506,12 @@
    "entry_close": 136.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -6.9853,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561520+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320724,7 +321544,12 @@
    "entry_close": 23.35,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -2.3555,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561533+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320757,7 +321582,12 @@
    "entry_close": 40.15,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -17.5592,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561545+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320792,7 +321622,12 @@
    "entry_close": 443.5,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.1127,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561557+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320828,7 +321663,12 @@
    "entry_close": 19.95,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561565+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320864,7 +321704,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561572+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320900,7 +321745,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561579+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320935,7 +321785,12 @@
    "entry_close": 172.5,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -2.029,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561590+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -320971,7 +321826,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561597+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321006,7 +321866,12 @@
    "entry_close": 60.1,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -2.1631,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561607+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321042,7 +321907,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561614+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321078,7 +321948,12 @@
    "entry_close": 19.95,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561621+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321113,7 +321988,12 @@
    "entry_close": 443.5,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.1127,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561628+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321184,7 +322064,12 @@
    "entry_close": 47.15,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -2.1209,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561639+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321219,7 +322104,12 @@
    "entry_close": 12.9,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -3.1008,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561648+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321255,7 +322145,12 @@
    "entry_close": 101.5,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -4.9261,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561659+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321291,7 +322186,12 @@
    "entry_close": 289.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -6.5744,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561669+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321327,7 +322227,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561677+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321363,7 +322268,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561684+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321399,7 +322309,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561692+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321435,7 +322350,12 @@
    "entry_close": 47.15,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -2.1209,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561699+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321470,7 +322390,12 @@
    "entry_close": 50.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.2,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561709+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321505,7 +322430,12 @@
    "entry_close": 53.4,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 2.6217,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561716+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321541,7 +322471,12 @@
    "entry_close": 19.95,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561723+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321574,7 +322509,12 @@
    "entry_close": 74.6,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.8767,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561735+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321607,7 +322547,12 @@
    "entry_close": 15.05,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.9967,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561746+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321640,7 +322585,12 @@
    "entry_close": 58.4,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.6849,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561758+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321673,7 +322623,12 @@
    "entry_close": 9.89,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 1.1122,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561769+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321706,7 +322661,12 @@
    "entry_close": 47.1,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -3.2909,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561779+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321739,7 +322699,12 @@
    "entry_close": 29.95,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 5.3422,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561789+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321772,7 +322737,12 @@
    "entry_close": 111.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -7.6577,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561816+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321805,7 +322775,12 @@
    "entry_close": 14.75,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -5.0847,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561831+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321838,7 +322813,12 @@
    "entry_close": 23.6,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561845+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321871,7 +322851,12 @@
    "entry_close": 23.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.8696,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561857+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321939,7 +322924,12 @@
    "entry_close": 13.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 8.0769,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561869+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -321972,7 +322962,12 @@
    "entry_close": 396.5,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -14.2497,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561882+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322005,7 +323000,12 @@
    "entry_close": 158.5,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -14.511,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561893+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322038,7 +323038,12 @@
    "entry_close": 6.5,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-22",
+     "filled_at": "2026-12-29T04:04:25.561947+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322071,7 +323076,12 @@
    "entry_close": 9.17,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.3272,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561961+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322104,7 +323114,12 @@
    "entry_close": 13.9,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 22.3022,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561973+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322137,7 +323152,12 @@
    "entry_close": 12.3,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.813,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561985+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322170,7 +323190,12 @@
    "entry_close": 78.1,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -1.4085,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.561996+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322203,7 +323228,12 @@
    "entry_close": 9.33,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562008+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322236,7 +323266,12 @@
    "entry_close": 644.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -7.2981,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562020+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322269,7 +323304,12 @@
    "entry_close": 60.4,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -8.4437,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562031+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322302,7 +323342,12 @@
    "entry_close": 14.05,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 5.3381,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562041+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322335,7 +323380,12 @@
    "entry_close": 115.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 4.3478,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562051+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322368,7 +323418,12 @@
    "entry_close": 152.5,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -16.7213,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562062+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322401,7 +323456,12 @@
    "entry_close": 117.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 21.3675,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562072+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322434,7 +323494,12 @@
    "entry_close": 117.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 21.3675,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562079+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322467,7 +323532,12 @@
    "entry_close": 26.75,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -1.6822,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562103+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322500,7 +323570,12 @@
    "entry_close": 10.8,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 4.1667,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562117+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322533,7 +323608,12 @@
    "entry_close": 10.8,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 4.1667,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562124+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322568,7 +323648,12 @@
    "entry_close": 55.6,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 10.0719,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562136+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322638,7 +323723,12 @@
    "entry_close": 90.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -1.2778,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562147+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322673,7 +323763,12 @@
    "entry_close": 34.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.5882,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562156+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322780,7 +323875,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562164+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322815,7 +323915,12 @@
    "entry_close": 13.9,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -1.0791,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562177+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322850,7 +323955,12 @@
    "entry_close": 24.8,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -11.2903,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562187+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322885,7 +323995,12 @@
    "entry_close": 13.9,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -1.0791,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562195+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -322955,7 +324070,12 @@
    "entry_close": 48.75,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 3.1795,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562206+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323025,7 +324145,12 @@
    "entry_close": 34.3,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.4373,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562218+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323095,7 +324220,12 @@
    "entry_close": 52.7,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -1.1385,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562229+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323165,7 +324295,12 @@
    "entry_close": 10.15,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 26.601,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562239+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323202,7 +324337,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562246+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323237,7 +324377,12 @@
    "entry_close": 289.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -6.5744,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562256+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323272,7 +324417,12 @@
    "entry_close": 24.8,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -11.2903,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562263+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323308,7 +324458,12 @@
    "entry_close": 101.5,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -4.9261,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562273+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323343,7 +324498,12 @@
    "entry_close": 214.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 3.0374,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562287+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323378,7 +324538,12 @@
    "entry_close": 13.05,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562299+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323413,7 +324578,12 @@
    "entry_close": 43.75,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -11.4286,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562311+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323483,7 +324653,12 @@
    "entry_close": 15.15,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -4.2904,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562321+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323518,7 +324693,12 @@
    "entry_close": 225.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -9.7778,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562334+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323555,7 +324735,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562341+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323592,7 +324777,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562348+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323628,7 +324818,12 @@
    "entry_close": 47.15,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -2.1209,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562356+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323665,7 +324860,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562363+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323702,7 +324902,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562370+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323739,7 +324944,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562377+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323776,7 +324986,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562384+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323811,7 +325026,12 @@
    "entry_close": 3630.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -4.27,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562396+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323848,7 +325068,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562403+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323883,7 +325108,12 @@
    "entry_close": 12.9,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -3.1008,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562412+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323918,7 +325148,12 @@
    "entry_close": 51.3,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.1949,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562423+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323954,7 +325189,12 @@
    "entry_close": 19.95,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 0.0,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562431+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -323989,7 +325229,12 @@
    "entry_close": 1050.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.4762,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562441+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -324026,7 +325271,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562449+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -324061,7 +325311,12 @@
    "entry_close": 90.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -1.2778,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562456+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -324096,7 +325351,12 @@
    "entry_close": 44.97,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.6893,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562468+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -324133,7 +325393,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562475+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -324168,7 +325433,12 @@
    "entry_close": 12.9,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -3.1008,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562482+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -324203,7 +325473,12 @@
    "entry_close": 1050.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.4762,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562489+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -324240,7 +325515,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562496+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -324275,7 +325555,12 @@
    "entry_close": 34.5,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -6.6667,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562506+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -324312,7 +325597,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562515+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -324349,7 +325639,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562522+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -324386,7 +325681,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562529+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -324423,7 +325723,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562537+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -324458,7 +325763,12 @@
    "entry_close": 14.9,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": 3.0201,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562547+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -324530,7 +325840,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562554+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -324567,7 +325882,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562561+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -324604,7 +325924,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562568+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -324641,7 +325966,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562575+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -324678,7 +326008,12 @@
    "entry_close": 2125.0,
    "entry_date": "2026-12-18",
    "returns": {
-    "t5": null,
+    "t5": {
+     "return_pct": -0.2353,
+     "excess_vs_taiex_pct": null,
+     "exit_date": "2026-12-28",
+     "filled_at": "2026-12-29T04:04:25.562583+08:00"
+    },
     "t20": null,
     "t60": null
    }
@@ -338481,7 +339816,9 @@
     "t5": null,
     "t20": null,
     "t60": null
-   }
+   },
+   "entry_skip_reason": "進場日無收盤（停牌／無成交／未掛牌）",
+   "entry_skip_marked_at": "2026-12-29T04:04:25.398906+08:00"
   },
   {
    "id": "f1e95290d54004da",
@@ -343097,8 +344434,8 @@
    "ref_close": 75.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 73.3,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343132,8 +344469,8 @@
    "ref_close": 18.05,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 17.85,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343167,8 +344504,8 @@
    "ref_close": 53.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 54.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343204,8 +344541,8 @@
    "ref_close": 169.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 169.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343241,8 +344578,8 @@
    "ref_close": 169.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 169.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343278,8 +344615,8 @@
    "ref_close": 169.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 169.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343314,8 +344651,8 @@
    "ref_close": 2065.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343351,8 +344688,8 @@
    "ref_close": 169.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 169.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343388,8 +344725,8 @@
    "ref_close": 61.9,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 62.4,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343425,8 +344762,8 @@
    "ref_close": 61.9,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 62.4,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343458,8 +344795,8 @@
    "ref_close": 30.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 29.3,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343491,8 +344828,8 @@
    "ref_close": 17.35,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 17.15,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343524,8 +344861,8 @@
    "ref_close": 30.05,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 29.4,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343557,8 +344894,8 @@
    "ref_close": 40.35,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 39.6,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343590,8 +344927,8 @@
    "ref_close": 31.45,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 31.35,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343623,8 +344960,8 @@
    "ref_close": 11.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 10.95,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343656,8 +344993,8 @@
    "ref_close": 9.15,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 9.3,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343689,8 +345026,8 @@
    "ref_close": 12.25,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 12.4,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343722,8 +345059,8 @@
    "ref_close": 13.55,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 13.15,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343755,8 +345092,8 @@
    "ref_close": 12.9,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 12.9,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343788,8 +345125,8 @@
    "ref_close": 136.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 135.5,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343821,8 +345158,8 @@
    "ref_close": 12.25,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 12.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343854,8 +345191,8 @@
    "ref_close": 56.9,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 58.3,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343887,8 +345224,8 @@
    "ref_close": 162.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 160.5,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343920,8 +345257,8 @@
    "ref_close": 8.41,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 8.58,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343953,8 +345290,8 @@
    "ref_close": 10.6,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 10.75,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -343986,8 +345323,8 @@
    "ref_close": 24.3,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 23.15,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344019,8 +345356,8 @@
    "ref_close": 24.3,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 23.15,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344052,8 +345389,8 @@
    "ref_close": 57.1,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 57.4,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344085,8 +345422,8 @@
    "ref_close": 578.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 599.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344118,8 +345455,8 @@
    "ref_close": 114.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 112.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344151,8 +345488,8 @@
    "ref_close": 82.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 92.8,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344184,8 +345521,8 @@
    "ref_close": 16.85,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 16.15,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344217,8 +345554,8 @@
    "ref_close": 6.04,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 5.94,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344250,8 +345587,8 @@
    "ref_close": 22.75,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 22.7,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344283,8 +345620,8 @@
    "ref_close": 71.3,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 67.3,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344316,8 +345653,8 @@
    "ref_close": 60.2,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 59.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344349,8 +345686,8 @@
    "ref_close": 27.45,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 27.7,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344382,8 +345719,8 @@
    "ref_close": 186.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 185.5,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344448,8 +345785,8 @@
    "ref_close": 20.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 21.95,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344481,8 +345818,8 @@
    "ref_close": 17.6,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 17.3,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344514,8 +345851,8 @@
    "ref_close": 49.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 48.1,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344547,8 +345884,8 @@
    "ref_close": 10.35,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 10.15,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344580,8 +345917,8 @@
    "ref_close": 35.45,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 35.9,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344613,8 +345950,8 @@
    "ref_close": 190.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 200.5,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344646,8 +345983,8 @@
    "ref_close": 19.9,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 19.9,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344679,8 +346016,8 @@
    "ref_close": 20.9,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 17.15,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344712,8 +346049,8 @@
    "ref_close": 20.9,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 17.15,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344745,8 +346082,8 @@
    "ref_close": 10.95,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 11.1,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344778,8 +346115,8 @@
    "ref_close": 73.0,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 69.3,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344815,8 +346152,8 @@
    "ref_close": 46.9,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 46.15,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344850,8 +346187,8 @@
    "ref_close": 12.6,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 12.5,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344887,8 +346224,8 @@
    "ref_close": 46.9,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 46.15,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344924,8 +346261,8 @@
    "ref_close": 46.9,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 46.15,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344961,8 +346298,8 @@
    "ref_close": 46.9,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 46.15,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -344998,8 +346335,8 @@
    "ref_close": 46.9,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 46.15,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345035,8 +346372,8 @@
    "ref_close": 169.5,
    "ref_close_date": "2026-12-23",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 169.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345068,8 +346405,8 @@
    "ref_close": 35.7,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 35.1,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345101,8 +346438,8 @@
    "ref_close": 13.55,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 13.25,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345134,8 +346471,8 @@
    "ref_close": 58.9,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 59.7,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345167,8 +346504,8 @@
    "ref_close": 6.11,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 6.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345200,8 +346537,8 @@
    "ref_close": 11.35,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 11.35,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345233,8 +346570,8 @@
    "ref_close": 813.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 779.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345299,8 +346636,8 @@
    "ref_close": 16.25,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 15.8,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345332,8 +346669,8 @@
    "ref_close": 17.65,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 17.65,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345365,8 +346702,8 @@
    "ref_close": 3.77,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 3.62,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345398,8 +346735,8 @@
    "ref_close": 8.8,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 8.61,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345431,8 +346768,8 @@
    "ref_close": 52.9,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 52.8,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345464,8 +346801,8 @@
    "ref_close": 124.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 124.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345497,8 +346834,8 @@
    "ref_close": 37.7,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 38.3,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345530,8 +346867,8 @@
    "ref_close": 44.35,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 44.65,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345563,8 +346900,8 @@
    "ref_close": 3.99,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 4.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345596,8 +346933,8 @@
    "ref_close": 10.35,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 10.4,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345666,8 +347003,8 @@
    "ref_close": 157.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 157.5,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345701,8 +347038,8 @@
    "ref_close": 508.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 498.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345771,8 +347108,8 @@
    "ref_close": 93.9,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 94.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345806,8 +347143,8 @@
    "ref_close": 227.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 222.5,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345876,8 +347213,8 @@
    "ref_close": 60.1,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 58.8,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345946,8 +347283,8 @@
    "ref_close": 21.5,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 21.05,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -345981,8 +347318,8 @@
    "ref_close": 26.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 25.5,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346016,8 +347353,8 @@
    "ref_close": 13.95,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 13.75,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346088,8 +347425,8 @@
    "ref_close": 2120.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346125,8 +347462,8 @@
    "ref_close": 2120.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346162,8 +347499,8 @@
    "ref_close": 2120.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346199,8 +347536,8 @@
    "ref_close": 2120.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346236,8 +347573,8 @@
    "ref_close": 2120.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346273,8 +347610,8 @@
    "ref_close": 2120.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346309,8 +347646,8 @@
    "ref_close": 46.85,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 46.15,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346345,8 +347682,8 @@
    "ref_close": 688.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 643.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346380,8 +347717,8 @@
    "ref_close": 221.5,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 207.5,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346416,8 +347753,8 @@
    "ref_close": 688.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 643.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346451,8 +347788,8 @@
    "ref_close": 215.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 215.5,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346487,8 +347824,8 @@
    "ref_close": 688.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 643.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346524,8 +347861,8 @@
    "ref_close": 2120.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346561,8 +347898,8 @@
    "ref_close": 2120.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346598,8 +347935,8 @@
    "ref_close": 2120.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346635,8 +347972,8 @@
    "ref_close": 2120.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346670,8 +348007,8 @@
    "ref_close": 24.25,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 26.65,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346707,8 +348044,8 @@
    "ref_close": 2120.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346742,8 +348079,8 @@
    "ref_close": 170.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 169.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346777,8 +348114,8 @@
    "ref_close": 66.9,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 68.2,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346883,8 +348220,8 @@
    "ref_close": 3515.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 3475.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346919,8 +348256,8 @@
    "ref_close": 3515.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 3475.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -346955,8 +348292,8 @@
    "ref_close": 3515.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 3475.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347023,8 +348360,8 @@
    "ref_close": 69.2,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 72.2,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347056,8 +348393,8 @@
    "ref_close": 9.73,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 9.73,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347089,8 +348426,8 @@
    "ref_close": 52.4,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 51.7,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347122,8 +348459,8 @@
    "ref_close": 184.5,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 184.5,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347155,8 +348492,8 @@
    "ref_close": 19.15,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 18.85,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347188,8 +348525,8 @@
    "ref_close": 9.19,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 9.15,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347221,8 +348558,8 @@
    "ref_close": 95.3,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 94.5,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347254,8 +348591,8 @@
    "ref_close": 573.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 570.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347289,8 +348626,8 @@
    "ref_close": 2120.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347324,8 +348661,8 @@
    "ref_close": 26.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 25.5,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347359,8 +348696,8 @@
    "ref_close": 93.9,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 94.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347392,8 +348729,8 @@
    "ref_close": 17.35,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 17.15,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347425,8 +348762,8 @@
    "ref_close": 34.45,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 33.65,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347458,8 +348795,8 @@
    "ref_close": 19.05,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 17.15,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347491,8 +348828,8 @@
    "ref_close": 34.45,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 33.65,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347524,8 +348861,8 @@
    "ref_close": 58.1,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 57.4,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347557,8 +348894,8 @@
    "ref_close": 58.1,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 57.4,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347590,8 +348927,8 @@
    "ref_close": 56.4,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 55.7,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347623,8 +348960,8 @@
    "ref_close": 9.77,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 9.75,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347656,8 +348993,8 @@
    "ref_close": 13.1,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 13.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347689,8 +349026,8 @@
    "ref_close": 380.5,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 372.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347722,8 +349059,8 @@
    "ref_close": 32.5,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 31.9,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347755,8 +349092,8 @@
    "ref_close": 124.5,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 122.5,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347788,8 +349125,8 @@
    "ref_close": 17.25,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 17.05,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347823,8 +349160,8 @@
    "ref_close": 46.85,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 46.15,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347859,8 +349196,8 @@
    "ref_close": 3515.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 3475.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347892,8 +349229,8 @@
    "ref_close": 15.5,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 15.3,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347925,8 +349262,8 @@
    "ref_close": 12.25,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 12.2,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347958,8 +349295,8 @@
    "ref_close": 110.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 102.5,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -347991,8 +349328,8 @@
    "ref_close": 150.5,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 150.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348024,8 +349361,8 @@
    "ref_close": 17.25,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 16.9,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348057,8 +349394,8 @@
    "ref_close": 19.9,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 19.9,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348090,8 +349427,8 @@
    "ref_close": 137.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 137.5,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348123,8 +349460,8 @@
    "ref_close": 21.5,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 21.05,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348156,8 +349493,8 @@
    "ref_close": 227.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 222.5,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348189,8 +349526,8 @@
    "ref_close": 18.6,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 19.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348222,8 +349559,8 @@
    "ref_close": 39.8,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 38.9,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348255,8 +349592,8 @@
    "ref_close": 19.9,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 19.9,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348288,8 +349625,8 @@
    "ref_close": 53.4,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 53.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348321,8 +349658,8 @@
    "ref_close": 14.55,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 14.55,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348387,8 +349724,8 @@
    "ref_close": 73.4,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 74.3,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348420,8 +349757,8 @@
    "ref_close": 10.35,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 10.4,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348453,8 +349790,8 @@
    "ref_close": 62.3,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 62.4,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348488,8 +349825,8 @@
    "ref_close": 38.25,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 37.2,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348523,8 +349860,8 @@
    "ref_close": 108.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 105.5,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348559,8 +349896,8 @@
    "ref_close": 46.85,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 46.15,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348594,8 +349931,8 @@
    "ref_close": 12.6,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 12.5,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348631,8 +349968,8 @@
    "ref_close": 2120.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348668,8 +350005,8 @@
    "ref_close": 2120.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348705,8 +350042,8 @@
    "ref_close": 2120.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348742,8 +350079,8 @@
    "ref_close": 2120.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348813,8 +350150,8 @@
    "ref_close": 46.85,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 46.15,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348848,8 +350185,8 @@
    "ref_close": 365.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 388.5,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348919,8 +350256,8 @@
    "ref_close": 46.85,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 46.15,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348956,8 +350293,8 @@
    "ref_close": 125.5,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 124.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -348993,8 +350330,8 @@
    "ref_close": 125.5,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 124.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -349030,8 +350367,8 @@
    "ref_close": 125.5,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 124.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -349067,8 +350404,8 @@
    "ref_close": 125.5,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 124.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -349103,8 +350440,8 @@
    "ref_close": 12.6,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 12.5,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -349140,8 +350477,8 @@
    "ref_close": 2120.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 2120.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -349176,8 +350513,8 @@
    "ref_close": 46.85,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 46.15,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -349211,8 +350548,8 @@
    "ref_close": 3515.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 3475.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -349246,8 +350583,8 @@
    "ref_close": 29.0,
    "ref_close_date": "2026-12-24",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
-   "entry_close": null,
-   "entry_date": null,
+   "entry_close": 29.0,
+   "entry_date": "2026-12-28",
    "returns": {
     "t5": null,
     "t20": null,
@@ -349282,6 +350619,1607 @@
    "weight": 1.0,
    "ref_close": 125.5,
    "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": 124.0,
+   "entry_date": "2026-12-28",
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "95036f32c7a63bad",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "4924",
+   "event_date": "2026-12-26",
+   "title": "本公司自辦之法人說明會，說明115年第三季營運成果",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.006,
+   "pre_vol_spike": 0.207,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 1.0,
+   "ref_close": 15.45,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "803b47f63a8068c4",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "併購",
+   "code": "4609",
+   "event_date": "2026-12-25",
+   "title": "公告115年11月份自結合併財務報告之 負債比率、流動比率及速動比率",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0054,
+   "pre_vol_spike": 2.083,
+   "reflected": "fresh",
+   "pre_volume_spike": true,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 0.5,
+   "ref_close": 3.56,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "9c71f092023a3838",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/2027%E7%A7%91%E6%8A%80%E5%89%8D%E7%9E%BB-iphone%E8%BF%8E20%E9%80%B1%E5%B9%B4%E5%A4%A7%E6%94%B9%E7%89%88%E8%88%87ai%E8%B3%87%E5%AE%89%E5%A8%81%E8%84%85%E6%88%90%E7%84%A6%E9%BB%9E-191247729.html",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2026-12-29",
+   "title": "2027科技前瞻 iPhone迎20週年大改版與AI資安威脅成焦點",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0212,
+   "pre_vol_spike": 0.53,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 46.15,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "15856897fbf13cf6",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9967274",
+   "type": "媒體報導",
+   "code": "2308",
+   "event_date": "2026-12-29",
+   "title": "台達電砸131億加碼泰國 啟動 AI 產能關鍵布局",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0048,
+   "pre_vol_spike": 0.658,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 1045.0,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "7d118cd3f66c538e",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9967285",
+   "type": "媒體報導",
+   "code": "2492",
+   "event_date": "2026-12-29",
+   "title": "華新科擴產 兩年砸120億",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0732,
+   "pre_vol_spike": 0.656,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 209.0,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "93d39418bd2958c1",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9967289",
+   "type": "媒體報導",
+   "code": "6770",
+   "event_date": "2026-12-29",
+   "title": "成熟製程代工下季漲兩成 力積電、聯電坐擁雙重利多",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.019,
+   "pre_vol_spike": 1.216,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 46.5,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "18dc2e12628ece60",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/11162/9967214",
+   "type": "媒體報導",
+   "code": "3406",
+   "event_date": "2026-12-29",
+   "title": "蘋果衝刺 AI 眼鏡打造可搜尋記憶庫 預計2027年底上市 台積、玉晶光等有望受惠",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0207,
+   "pre_vol_spike": 0.791,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 662.0,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "36d6f1dc1a564c5d",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/11162/9967218",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-29",
+   "title": "兩款i18明年3月開賣 挹注台積電、鴻海、大立光等下季出貨",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0024,
+   "pre_vol_spike": 0.663,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 2120.0,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "0339a764f6569fcb",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/11162/9967218",
+   "type": "媒體報導",
+   "code": "3008",
+   "event_date": "2026-12-29",
+   "title": "兩款i18明年3月開賣 挹注台積電、鴻海、大立光等下季出貨",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0074,
+   "pre_vol_spike": 0.746,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 4060.0,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "03f3e3f12b40b1a3",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9967294",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-29",
+   "title": "台積電先進製程明年再漲 業界看好未來四年「價格不是問題」",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0024,
+   "pre_vol_spike": 0.663,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 2120.0,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "2803f3787152dfa9",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9967286",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-29",
+   "title": "台積電籌組面板級封裝鏈",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0024,
+   "pre_vol_spike": 0.663,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 2120.0,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "949fec2eb8c78319",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9967440",
+   "type": "媒體報導",
+   "code": "4573",
+   "event_date": "2026-12-29",
+   "title": "誰說鐵工廠只能做鐵？ 高明鐵靠奈米級技術打進 AI 晶片供應鏈",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.6051,
+   "pre_vol_spike": 3.14,
+   "reflected": "caution",
+   "pre_volume_spike": true,
+   "anchor_trade_date": "2024-12-31",
+   "weight": 0.5,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "b8d1d5a43351c5b7",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5710/9967027",
+   "type": "媒體報導",
+   "code": "2412",
+   "event_date": "2026-12-29",
+   "title": "中華電目標價喊193元 預期明年營運穩健成長 給予「買進」建議",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0203,
+   "pre_vol_spike": 0.399,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 169.0,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "6bc1d90101ebafc2",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%BE%8E%E5%9C%8B%E5%BB%A0%E8%B2%B7%E8%A8%AD%E5%82%99%E4%B9%9F%E8%A6%81%E5%8C%97%E4%BA%AC%E9%BB%9E%E9%A0%AD-%E7%BE%8E%E4%B8%AD%E6%99%B6%E7%89%87%E6%88%B04%E5%A4%A7%E6%A5%B5%E7%AB%AF%E6%83%85%E5%A2%83%E6%9B%9D%E5%85%89-160003918.html",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-29",
+   "title": "台積電美國廠買設備也要北京點頭？美中晶片戰4大極端情境曝光",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0024,
+   "pre_vol_spike": 0.663,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 2120.0,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "0f2eee4d761fc274",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "中央社財經",
+   "source_id": "https://www.cna.com.tw/news/afe/202612280290.aspx",
+   "type": "媒體報導",
+   "code": "3026",
+   "event_date": "2026-12-28",
+   "title": "禾伸堂現增訂價每股235元折價24.5% 擬籌資16.45億",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "中央社財經"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.1074,
+   "pre_vol_spike": 0.806,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 311.5,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "3c62de89bce6abcf",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "中央社財經",
+   "source_id": "https://www.cna.com.tw/news/afe/202612280285.aspx",
+   "type": "媒體報導",
+   "code": "4979",
+   "event_date": "2026-12-28",
+   "title": "穩懋、華星光爆違約交割 合計2560萬元",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "中央社財經"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0074,
+   "pre_vol_spike": 1.077,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 268.0,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "acede13ecf7babf8",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%90%89%E6%99%9F%E7%94%9F%E6%98%8E%E4%B8%8A%E6%AB%83-fbb%E9%AB%98%E6%88%90%E9%95%B7%E5%BC%95%E6%93%8E%E7%BA%8C%E7%86%B1%E8%BD%89-%E6%98%8E%E5%B9%B4%E7%87%9F%E6%94%B6%E6%8B%9A%E7%A0%B4%E5%84%84%E5%85%83-%E5%8D%A0%E6%AF%94%E9%81%8E%E4%BA%94%E6%88%90-080159300.html",
+   "type": "媒體報導",
+   "code": "7762",
+   "event_date": "2026-12-28",
+   "title": "吉晟生明上櫃，FBB高成長引擎續熱轉，明年營收拚破億元、占比過五成",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0061,
+   "pre_vol_spike": 3.414,
+   "reflected": "fresh",
+   "pre_volume_spike": true,
+   "anchor_trade_date": "2024-12-31",
+   "weight": 0.5,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "e4825421814df3c5",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E6%9D%B1%E5%93%A5%E9%81%8A%E8%89%87%E5%8F%96%E5%BE%97%E4%BD%BF%E7%94%A8%E6%AC%8A%E8%B3%87%E7%94%A2-%E7%BA%8C%E7%A7%9F-075504264.html",
+   "type": "媒體報導",
+   "code": "8478",
+   "event_date": "2026-12-28",
+   "title": "【公告】東哥遊艇取得使用權資產(續租)",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0173,
+   "pre_vol_spike": 4.033,
+   "reflected": "fresh",
+   "pre_volume_spike": true,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 0.5,
+   "ref_close": 117.5,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "add484e81c1fa56b",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E6%9D%B1%E5%93%A5%E9%81%8A%E8%89%87%E8%91%A3%E4%BA%8B%E6%9C%83%E6%B1%BA%E8%AD%B0%E8%B2%B7%E5%9B%9E%E5%BA%AB%E8%97%8F%E8%82%A1-075502790.html",
+   "type": "媒體報導",
+   "code": "8478",
+   "event_date": "2026-12-28",
+   "title": "【公告】東哥遊艇董事會決議買回庫藏股",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0173,
+   "pre_vol_spike": 4.033,
+   "reflected": "fresh",
+   "pre_volume_spike": true,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 0.5,
+   "ref_close": 117.5,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "d1f4931eb0c0d0f6",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E6%B0%B8%E8%B1%90%E6%9C%9F%E8%B2%A8-%E5%B7%9D%E6%99%AE%E8%A8%80%E8%AB%96%E6%8E%80%E5%8D%83%E9%BB%9E%E9%9C%87%E7%9B%AA-%E5%A4%A7%E7%9B%A4%E6%94%B6%E8%B7%8C170%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%AE%88%E5%B9%B3%E7%9B%A4-074946152.html",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-28",
+   "title": "永豐期貨：川普言論掀千點震盪！大盤收跌170點、台積電守平盤",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0024,
+   "pre_vol_spike": 0.663,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 2120.0,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "7c050584c7cdfea3",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9966518",
+   "type": "媒體報導",
+   "code": "2344",
+   "event_date": "2026-12-28",
+   "title": "華邦電資訊系統遭駭 營運財務無重大影響",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0493,
+   "pre_vol_spike": 0.698,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 96.5,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "c26b1e36341a1a28",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9966504",
+   "type": "媒體報導",
+   "code": "4573",
+   "event_date": "2026-12-28",
+   "title": "「矽光子國家隊」成軍 高明鐵掌握奈米級對位技術 搶攻兆元商機",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.6051,
+   "pre_vol_spike": 3.14,
+   "reflected": "caution",
+   "pre_volume_spike": true,
+   "anchor_trade_date": "2024-12-31",
+   "weight": 0.5,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "8cd1e0ab19bc14e0",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9966503",
+   "type": "媒體報導",
+   "code": "6873",
+   "event_date": "2026-12-28",
+   "title": "泓德能源人事底定 鄭涵接任董事長吳俊儀出任總經理",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0243,
+   "pre_vol_spike": 1.032,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 36.1,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "ee4712236d1a183c",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9966496",
+   "type": "媒體報導",
+   "code": "6873",
+   "event_date": "2026-12-28",
+   "title": "泓德能源通過高階人事案 鄭涵接任董事長、吳俊儀出任總經理",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0243,
+   "pre_vol_spike": 1.032,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 36.1,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "8f7b84893cf2359b",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/123397/9966485",
+   "type": "媒體報導",
+   "code": "6416",
+   "event_date": "2026-12-28",
+   "title": "台股擂台／「統一 e 起發」陳立委：瑞祺電通亮燈漲停 PQC、資安商機助攻",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.2194,
+   "pre_vol_spike": 2.869,
+   "reflected": "caution",
+   "pre_volume_spike": true,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 0.5,
+   "ref_close": 194.5,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "549172338b2aa201",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E8%81%AF%E7%99%BC%E7%A7%91%E7%AD%8920%E5%AE%B6%E5%8F%B0%E5%BB%A0%E6%90%B6%E6%94%BBai%E5%85%89%E5%82%B3%E8%BC%B8%E5%95%86%E6%A9%9F-%E7%B6%93%E6%BF%9F%E9%83%A8%E5%96%8A2031%E5%B9%B4%E5%85%A8%E7%90%83%E5%B8%82%E5%8D%A0%E7%8E%87%E7%9B%AE%E6%A8%9950-072553951.html",
+   "type": "媒體報導",
+   "code": "2454",
+   "event_date": "2026-12-28",
+   "title": "聯發科等20家台廠搶攻AI光傳輸商機，經濟部喊2031年全球市占率目標50%",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0427,
+   "pre_vol_spike": 0.791,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 3475.0,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "7d463cbf9cf6c524",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/0050%E7%9C%9F%E7%9A%84%E8%83%BD%E8%B2%A1%E5%AF%8C%E8%87%AA%E7%94%B1-%E6%96%BD%E6%98%87%E8%BC%9D%E6%9B%9D18%E5%B9%B4%E5%89%8D%E6%85%98%E6%B3%81-%E7%95%B6%E5%B9%B4%E5%8F%AA%E6%B1%82%E8%83%BD%E7%9D%A1%E5%BE%97%E8%91%97-072200282.html",
+   "type": "媒體報導",
+   "code": "0050",
+   "event_date": "2026-12-28",
+   "title": "0050真的能財富自由？ 施昇輝曝18年前慘況：當年只求能睡得著",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0128,
+   "pre_vol_spike": 1.021,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 88.85,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "6b565db44e30b28f",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E6%B3%93%E5%BE%B7%E8%83%BD%E6%BA%90%E9%80%9A%E9%81%8E%E9%AB%98%E9%9A%8E%E4%BA%BA%E4%BA%8B%E6%A1%88-%E9%84%AD%E6%B6%B5%E6%8E%A5%E4%BB%BB%E8%91%A3%E4%BA%8B%E9%95%B7-%E5%90%B3%E4%BF%8A%E5%84%80%E5%87%BA%E4%BB%BB%E7%B8%BD%E7%B6%93%E7%90%86-072149132.html",
+   "type": "媒體報導",
+   "code": "6873",
+   "event_date": "2026-12-28",
+   "title": "泓德能源通過高階人事案，鄭涵接任董事長，吳俊儀出任總經理",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0243,
+   "pre_vol_spike": 1.032,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 36.1,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "b83ea0b8dfd4e218",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9966397",
+   "type": "媒體報導",
+   "code": "6873",
+   "event_date": "2026-12-28",
+   "title": "泓德能源高層異動 代理董座鄭涵正式接任董事長",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0243,
+   "pre_vol_spike": 1.032,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 36.1,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "c6a8e1c8ec9aa529",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報焦點",
+   "source_id": "https://money.udn.com/money/story/5599/9966326",
+   "type": "媒體報導",
+   "code": "2308",
+   "event_date": "2026-12-28",
+   "title": "台達電拚擴產！路透：泰國核准泰達電136億泰銖新投資 擴大製造業務",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0048,
+   "pre_vol_spike": 0.658,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 1045.0,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "c76720b6f749bd89",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/12509/9966281",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-28",
+   "title": "台股收盤／跌169.68點收37,870.34點 台積電收2,120元平盤",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0024,
+   "pre_vol_spike": 0.663,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 2120.0,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "7f01bbb745b9631d",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5607/9966274",
+   "type": "媒體報導",
+   "code": "2308",
+   "event_date": "2026-12-28",
+   "title": "台股盤中震盪逾千點 終場收跌169點 台達電逆勢走強難撐盤",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0048,
+   "pre_vol_spike": 0.658,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 1045.0,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "a970ae41ad81da61",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5607/9966240",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-28",
+   "title": "台積電平盤 台股下跌169.68點收37870.34點",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0024,
+   "pre_vol_spike": 0.663,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 2120.0,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "29faa64dc37a48ba",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "中央社財經",
+   "source_id": "https://www.cna.com.tw/news/afe/202612280108.aspx",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-28",
+   "title": "台積電平盤 台股下跌169.68點收37870.34點",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0024,
+   "pre_vol_spike": 0.663,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 2120.0,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "1ffa8b4f6e5786fd",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5607/9966179",
+   "type": "媒體報導",
+   "code": "3715",
+   "event_date": "2026-12-28",
+   "title": "三大業務動能強勁 法人調升定穎投控投資評等及目標價",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0717,
+   "pre_vol_spike": 1.051,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 149.0,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "830b3fadd917e6c0",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5710/9966025",
+   "type": "媒體報導",
+   "code": "6416",
+   "event_date": "2026-12-28",
+   "title": "通信網路4檔漲停 瑞祺電通股價創新高飆194.5元、明年雙引擎齊發",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.2194,
+   "pre_vol_spike": 2.869,
+   "reflected": "caution",
+   "pre_volume_spike": true,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 0.5,
+   "ref_close": 194.5,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "346f10c323cc6dd8",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%82%B3%E7%B5%84%E5%BB%BAcopos%E5%B0%81%E8%A3%9D%E4%BE%9B%E6%87%89%E9%8F%88-%E9%8E%96%E5%AE%9A2028%E5%B9%B4%E9%87%8F%E7%94%A2-004521965.html",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2026-12-28",
+   "title": "台積電傳組建CoPoS封裝供應鏈 鎖定2028年量產",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0024,
+   "pre_vol_spike": 0.663,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 2120.0,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "5107f7427f1a21e9",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E9%97%9C%E4%B8%AD%E5%8F%97%E9%82%80%E5%8F%83%E5%8A%A0%E5%AE%8F%E9%81%A0%E8%AD%89%E5%88%B8%E8%88%89%E8%BE%A6%E4%B9%8B%E7%B7%9A%E4%B8%8A%E6%B3%95%E8%AA%AA%E6%9C%83-003609511.html",
+   "type": "媒體報導",
+   "code": "6015",
+   "event_date": "2026-12-28",
+   "title": "【公告】關中受邀參加宏遠證券舉辦之線上法說會",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0293,
+   "pre_vol_spike": 0.836,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 13.25,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "4978840d95875cf6",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9965482",
+   "type": "媒體報導",
+   "code": "2344",
+   "event_date": "2026-12-28",
+   "title": "華邦電資訊系統遭駭 資料是否外洩在調查評估中",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0493,
+   "pre_vol_spike": 0.698,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 96.5,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "9b0580493e932088",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E4%B8%8A%E9%80%B1%E5%8A%A0%E6%AC%8A%E6%8C%87%E6%95%B8%E8%B7%8C%E5%B9%851-03-%E7%94%A2%E6%A5%AD%E5%88%A5%E8%A1%A8%E7%8F%BE%E4%BB%A5%E8%B3%87%E8%A8%8A%E6%9C%8D%E5%8B%99%E9%A1%9E%E6%8C%87%E6%95%B8%E4%B8%8A%E6%BC%B29-95-%E6%9C%80%E4%BD%B3-002640959.html",
+   "type": "媒體報導",
+   "code": "InformationService",
+   "event_date": "2026-12-28",
+   "title": "上週加權指數跌幅1.03%，產業別表現以資訊服務類指數上漲9.95%最佳",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": null,
+   "pre_vol_spike": null,
+   "reflected": "unknown",
+   "pre_volume_spike": null,
+   "reason": "價格序列不足（0<23 筆）",
+   "weight": 1.0,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "6ea5ab239cd1b3c5",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E4%B8%8A%E9%80%B1%E5%8A%A0%E6%AC%8A%E6%8C%87%E6%95%B8%E8%B7%8C%E5%B9%851-03-%E7%94%A2%E6%A5%AD%E5%88%A5%E8%A1%A8%E7%8F%BE%E4%BB%A5%E8%B3%87%E8%A8%8A%E6%9C%8D%E5%8B%99%E9%A1%9E%E6%8C%87%E6%95%B8%E4%B8%8A%E6%BC%B29-95-%E6%9C%80%E4%BD%B3-002640959.html",
+   "type": "媒體報導",
+   "code": "TAIEX",
+   "event_date": "2026-12-28",
+   "title": "上週加權指數跌幅1.03%，產業別表現以資訊服務類指數上漲9.95%最佳",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": null,
+   "pre_vol_spike": null,
+   "reflected": "unknown",
+   "pre_volume_spike": null,
+   "reason": "價格序列不足（0<23 筆）",
+   "weight": 1.0,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "860fdce50e3e5fae",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E7%B5%B1-%E8%AD%89%E5%88%B8%E6%99%A8%E8%A8%8A-%E5%8F%B0%E8%82%A1%E5%8D%80%E9%96%93%E9%9C%87%E7%9B%AA-%E9%A1%9E%E8%82%A1%E8%BC%AA%E5%8B%95-002506660.html",
+   "type": "媒體報導",
+   "code": "2855",
+   "event_date": "2026-12-28",
+   "title": "【統一證券晨訊】台股區間震盪 類股輪動",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0062,
+   "pre_vol_spike": 0.575,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 48.05,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "170c5b91b47f64ec",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E8%8F%AF%E9%82%A6%E9%9B%BB%E8%B3%87%E8%A8%8A%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%A7%AD-%E8%B3%87%E6%96%99%E6%98%AF%E5%90%A6%E5%A4%96%E6%B4%A9%E5%9C%A8%E8%AA%BF%E6%9F%A5%E8%A9%95%E4%BC%B0%E4%B8%AD-002404942.html",
+   "type": "媒體報導",
+   "code": "2344",
+   "event_date": "2026-12-28",
+   "title": "華邦電資訊系統遭駭 資料是否外洩在調查評估中",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0493,
+   "pre_vol_spike": 0.698,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 96.5,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "d673b26de07b3041",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "中央社財經",
+   "source_id": "https://www.cna.com.tw/news/afe/202612280015.aspx",
+   "type": "媒體報導",
+   "code": "2344",
+   "event_date": "2026-12-28",
+   "title": "華邦電資訊系統遭駭 資料是否外洩在調查評估中",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0493,
+   "pre_vol_spike": 0.698,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 96.5,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "d1044dd8224a355b",
+   "recorded_at": "2026-12-29T04:04:23.751606+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5607/9965460",
+   "type": "媒體報導",
+   "code": "2890",
+   "event_date": "2026-12-28",
+   "title": "永豐金證券大戶豐 APP 推兩大新服務 定期定額基金申購0手續費至年底",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0667,
+   "pre_vol_spike": 1.035,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 32.2,
+   "ref_close_date": "2026-12-28",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
    "entry_close": null,
    "entry_date": null,
