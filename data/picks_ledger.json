@@ -2,11 +2,11 @@
   "meta": {
     "created_at": "2026-08-28T01:44:36.415088+08:00",
     "schema_note": "前瞻選股台帳（非回測）：每個snapshot是三榜其中一榜在某個data_asof的Top20快照，寫入後不可回頭修改內容（見already_snapshotted()）。returns.t5/t20/t60/t120由update_picks_ledger_returns.py（2026-08-28骨架新增，2026-09-01完整實作並掛進market.yml每日排程，2026-09-15補上price_stale進場價守門，不再是骨架）在對應的未來交易日回填，回填前恆為null——App顯示時null代表「還沒到回填時間點」，不是資料遺失。",
-    "last_snapshot_at": "2026-12-29T05:15:35.949045+08:00",
+    "last_snapshot_at": "2026-12-29T12:07:32.358531+08:00",
     "total_snapshots": 254,
-    "generated_at": "2026-12-29T05:15:37.763314+08:00",
+    "generated_at": "2026-12-29T12:07:34.109822+08:00",
     "source": ".github/scripts/build_picks_ledger.py（market.yml排程；讀scores.json/scores_momentum.json/scores_future.json三榜Top20+quotes_all_tw.json收盤價+market_tw.json大盤收盤）",
-    "last_returns_backfill_at": "2026-12-29T04:04:23.472759+08:00",
+    "last_returns_backfill_at": "2026-12-29T12:07:34.109820+08:00",
     "returns_anchor_note": "2026-10-11 先.七十七-4 更正進場點：進場＝快照 taken_at 之後第一個交易日收盤，出場＝其後第 N 個交易日收盤（持有恰 N 日）；舊規則用快照前的 price_date 收盤進場，已全部重算",
     "returns_recomputed_at": "2026-10-11T18:02:28.426925+08:00",
     "returns_anchor_rule": "taken_at_next_close_v2",
@@ -855,7 +855,7 @@
         "missing_entry": 0,
         "missing_exit": 2,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -1691,7 +1691,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -2475,7 +2475,7 @@
         "missing_entry": 2,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -3295,7 +3295,7 @@
         "missing_entry": 0,
         "missing_exit": 2,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -4079,7 +4079,7 @@
         "missing_entry": 2,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -4899,7 +4899,7 @@
         "missing_entry": 0,
         "missing_exit": 2,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -5736,7 +5736,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -6521,7 +6521,7 @@
         "missing_entry": 2,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -7342,7 +7342,7 @@
         "missing_entry": 0,
         "missing_exit": 2,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -8178,7 +8178,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -8962,7 +8962,7 @@
         "missing_entry": 2,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -9782,7 +9782,7 @@
         "missing_entry": 0,
         "missing_exit": 2,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -10618,7 +10618,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -11402,7 +11402,7 @@
         "missing_entry": 2,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -12222,7 +12222,7 @@
         "missing_entry": 0,
         "missing_exit": 2,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -13058,7 +13058,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -13834,7 +13834,7 @@
         "missing_entry": 2,
         "missing_exit": 1,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -14654,7 +14654,7 @@
         "missing_entry": 0,
         "missing_exit": 2,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -15490,7 +15490,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -16266,7 +16266,7 @@
         "missing_entry": 2,
         "missing_exit": 1,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -17086,7 +17086,7 @@
         "missing_entry": 0,
         "missing_exit": 2,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -17922,7 +17922,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -18706,7 +18706,7 @@
         "missing_entry": 2,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -19526,7 +19526,7 @@
         "missing_entry": 0,
         "missing_exit": 2,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -20363,7 +20363,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -21148,7 +21148,7 @@
         "missing_entry": 2,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -21985,7 +21985,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -22795,7 +22795,7 @@
         "missing_entry": 1,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -23579,7 +23579,7 @@
         "missing_entry": 2,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -24415,7 +24415,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -25251,7 +25251,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -26087,7 +26087,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -26923,7 +26923,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -27759,7 +27759,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -28595,7 +28595,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -29431,7 +29431,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -30267,7 +30267,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -31103,7 +31103,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -31939,7 +31939,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -32776,7 +32776,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -33613,7 +33613,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -34450,7 +34450,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -35286,7 +35286,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -36122,7 +36122,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -36958,7 +36958,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -37794,7 +37794,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -38630,7 +38630,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -39466,7 +39466,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -40302,7 +40302,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -41138,7 +41138,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -41974,7 +41974,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -42810,7 +42810,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -43646,7 +43646,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -44482,7 +44482,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -45318,7 +45318,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -46154,7 +46154,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -46990,7 +46990,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -47827,7 +47827,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -48664,7 +48664,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -49501,7 +49501,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -50337,7 +50337,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -51173,7 +51173,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -52009,7 +52009,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -52845,7 +52845,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -53681,7 +53681,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -54517,7 +54517,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -55353,7 +55353,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -56189,7 +56189,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -57025,7 +57025,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -57861,7 +57861,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -58697,7 +58697,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -58736,7 +58736,7 @@
             },
             "t60": {
               "return_pct": -17.1304,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 3.3634,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -58777,7 +58777,7 @@
             },
             "t60": {
               "return_pct": -2.983,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 17.5108,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -58818,7 +58818,7 @@
             },
             "t60": {
               "return_pct": -22.4339,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -1.9401,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -58859,7 +58859,7 @@
             },
             "t60": {
               "return_pct": -9.2943,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 11.1995,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -58900,7 +58900,7 @@
             },
             "t60": {
               "return_pct": 4.1958,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 24.6896,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -58941,7 +58941,7 @@
             },
             "t60": {
               "return_pct": -23.8971,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -3.4033,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -58982,7 +58982,7 @@
             },
             "t60": {
               "return_pct": 0.1311,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 20.6249,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59023,7 +59023,7 @@
             },
             "t60": {
               "return_pct": -14.8325,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 5.6613,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59064,7 +59064,7 @@
             },
             "t60": {
               "return_pct": -1.6878,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 18.806,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59105,7 +59105,7 @@
             },
             "t60": {
               "return_pct": 12.6882,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 33.182,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59146,7 +59146,7 @@
             },
             "t60": {
               "return_pct": -43.75,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -23.2562,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59187,7 +59187,7 @@
             },
             "t60": {
               "return_pct": -55.4898,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -34.996,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59228,7 +59228,7 @@
             },
             "t60": {
               "return_pct": -59.405,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -38.9112,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59269,7 +59269,7 @@
             },
             "t60": {
               "return_pct": 2.5685,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 23.0623,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59310,7 +59310,7 @@
             },
             "t60": {
               "return_pct": -44.5402,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -24.0464,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59351,7 +59351,7 @@
             },
             "t60": {
               "return_pct": -40.5138,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -20.02,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59392,7 +59392,7 @@
             },
             "t60": {
               "return_pct": -59.7917,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -39.2979,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59433,7 +59433,7 @@
             },
             "t60": {
               "return_pct": -22.2694,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -1.7756,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59474,7 +59474,7 @@
             },
             "t60": {
               "return_pct": -64.1284,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -43.6346,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59515,7 +59515,7 @@
             },
             "t60": {
               "return_pct": -44.3062,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -23.8124,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59533,7 +59533,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -59573,7 +59573,7 @@
             },
             "t60": {
               "return_pct": -16.2304,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 4.2634,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59614,7 +59614,7 @@
             },
             "t60": {
               "return_pct": -40.9415,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -20.4477,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59655,7 +59655,7 @@
             },
             "t60": {
               "return_pct": -52.7655,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -32.2717,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59696,7 +59696,7 @@
             },
             "t60": {
               "return_pct": -57.1899,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -36.6961,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59737,7 +59737,7 @@
             },
             "t60": {
               "return_pct": -1.6878,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 18.806,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59778,7 +59778,7 @@
             },
             "t60": {
               "return_pct": -36.8009,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -16.3071,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59819,7 +59819,7 @@
             },
             "t60": {
               "return_pct": -48.0122,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -27.5184,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59860,7 +59860,7 @@
             },
             "t60": {
               "return_pct": -28.7433,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -8.2495,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59901,7 +59901,7 @@
             },
             "t60": {
               "return_pct": -59.405,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -38.9112,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59942,7 +59942,7 @@
             },
             "t60": {
               "return_pct": -24.0164,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -3.5226,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -59983,7 +59983,7 @@
             },
             "t60": {
               "return_pct": -26.2162,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -5.7224,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60024,7 +60024,7 @@
             },
             "t60": {
               "return_pct": -8.8178,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 11.676,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60065,7 +60065,7 @@
             },
             "t60": {
               "return_pct": -59.7917,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -39.2979,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60106,7 +60106,7 @@
             },
             "t60": {
               "return_pct": -45.5008,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -25.007,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60147,7 +60147,7 @@
             },
             "t60": {
               "return_pct": -29.2261,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -8.7323,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60188,7 +60188,7 @@
             },
             "t60": {
               "return_pct": -58.6667,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -38.1729,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60229,7 +60229,7 @@
             },
             "t60": {
               "return_pct": 6.4909,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 26.9847,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60270,7 +60270,7 @@
             },
             "t60": {
               "return_pct": 15.7337,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 36.2275,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60311,7 +60311,7 @@
             },
             "t60": {
               "return_pct": -23.9554,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -3.4616,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60352,7 +60352,7 @@
             },
             "t60": {
               "return_pct": -28.5985,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -8.1047,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60370,7 +60370,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -60410,7 +60410,7 @@
             },
             "t60": {
               "return_pct": 7.8624,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 28.3562,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60451,7 +60451,7 @@
             },
             "t60": {
               "return_pct": -29.2261,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -8.7323,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60492,7 +60492,7 @@
             },
             "t60": {
               "return_pct": -12.0743,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 8.4195,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60533,7 +60533,7 @@
             },
             "t60": {
               "return_pct": -54.1579,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -33.6641,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60574,7 +60574,7 @@
             },
             "t60": {
               "return_pct": -41.9531,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -21.4593,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60615,7 +60615,7 @@
             },
             "t60": {
               "return_pct": -12.1813,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 8.3125,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60656,7 +60656,7 @@
             },
             "t60": {
               "return_pct": -13.4234,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 7.0704,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60697,7 +60697,7 @@
             },
             "t60": {
               "return_pct": -16.5803,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 3.9135,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60738,7 +60738,7 @@
             },
             "t60": {
               "return_pct": -14.9784,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 5.5154,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60779,7 +60779,7 @@
             },
             "t60": {
               "return_pct": -14.9701,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 5.5237,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60820,7 +60820,7 @@
             },
             "t60": {
               "return_pct": -48.0122,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -27.5184,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60861,7 +60861,7 @@
             },
             "t60": {
               "return_pct": 0.8188,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 21.3126,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60902,7 +60902,7 @@
             },
             "t60": {
               "return_pct": -43.0518,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -22.558,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60943,7 +60943,7 @@
             },
             "t60": {
               "return_pct": -32.3695,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -11.8757,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -60984,7 +60984,7 @@
             },
             "t60": {
               "return_pct": 67.6724,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 88.1662,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61025,7 +61025,7 @@
             },
             "t60": {
               "return_pct": -56.4549,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -35.9611,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61066,7 +61066,7 @@
             },
             "t60": {
               "return_pct": -6.0403,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 14.4535,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61107,7 +61107,7 @@
             },
             "t60": {
               "return_pct": -25.9939,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -5.5001,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61148,7 +61148,7 @@
             },
             "t60": {
               "return_pct": 26.0188,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 46.5126,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61189,7 +61189,7 @@
             },
             "t60": {
               "return_pct": -5.5319,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 14.9619,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61207,7 +61207,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -61247,7 +61247,7 @@
             },
             "t60": {
               "return_pct": -17.1304,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 3.3634,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61288,7 +61288,7 @@
             },
             "t60": {
               "return_pct": -2.983,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 17.5108,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61329,7 +61329,7 @@
             },
             "t60": {
               "return_pct": -22.4339,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -1.9401,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61370,7 +61370,7 @@
             },
             "t60": {
               "return_pct": -9.2943,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 11.1995,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61411,7 +61411,7 @@
             },
             "t60": {
               "return_pct": 4.1958,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 24.6896,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61452,7 +61452,7 @@
             },
             "t60": {
               "return_pct": -23.8971,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -3.4033,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61493,7 +61493,7 @@
             },
             "t60": {
               "return_pct": 0.1311,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 20.6249,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61534,7 +61534,7 @@
             },
             "t60": {
               "return_pct": -14.8325,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 5.6613,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61575,7 +61575,7 @@
             },
             "t60": {
               "return_pct": -1.6878,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 18.806,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61616,7 +61616,7 @@
             },
             "t60": {
               "return_pct": 12.6882,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 33.182,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61657,7 +61657,7 @@
             },
             "t60": {
               "return_pct": -43.75,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -23.2562,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61698,7 +61698,7 @@
             },
             "t60": {
               "return_pct": -55.4898,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -34.996,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61739,7 +61739,7 @@
             },
             "t60": {
               "return_pct": -59.405,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -38.9112,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61780,7 +61780,7 @@
             },
             "t60": {
               "return_pct": 2.5685,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 23.0623,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61821,7 +61821,7 @@
             },
             "t60": {
               "return_pct": -44.5402,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -24.0464,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61862,7 +61862,7 @@
             },
             "t60": {
               "return_pct": -40.5138,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -20.02,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61903,7 +61903,7 @@
             },
             "t60": {
               "return_pct": -59.7917,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -39.2979,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61944,7 +61944,7 @@
             },
             "t60": {
               "return_pct": -22.2694,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -1.7756,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -61985,7 +61985,7 @@
             },
             "t60": {
               "return_pct": -64.1284,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -43.6346,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -62026,7 +62026,7 @@
             },
             "t60": {
               "return_pct": -44.3062,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -23.8124,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -62044,7 +62044,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -62084,7 +62084,7 @@
             },
             "t60": {
               "return_pct": -16.2304,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 4.2634,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -62125,7 +62125,7 @@
             },
             "t60": {
               "return_pct": -52.7655,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -32.2717,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -62166,7 +62166,7 @@
             },
             "t60": {
               "return_pct": -40.9415,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -20.4477,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -62207,7 +62207,7 @@
             },
             "t60": {
               "return_pct": -1.6878,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 18.806,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -62248,7 +62248,7 @@
             },
             "t60": {
               "return_pct": -57.1899,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -36.6961,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -62289,7 +62289,7 @@
             },
             "t60": {
               "return_pct": -48.0122,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -27.5184,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -62330,7 +62330,7 @@
             },
             "t60": {
               "return_pct": -36.8009,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -16.3071,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -62371,7 +62371,7 @@
             },
             "t60": {
               "return_pct": -24.0164,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -3.5226,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -62412,7 +62412,7 @@
             },
             "t60": {
               "return_pct": -28.7433,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -8.2495,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -62453,7 +62453,7 @@
             },
             "t60": {
               "return_pct": -59.405,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -38.9112,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -62494,7 +62494,7 @@
             },
             "t60": {
               "return_pct": -58.6667,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -38.1729,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -62535,7 +62535,7 @@
             },
             "t60": {
               "return_pct": -26.2162,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -5.7224,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -62576,7 +62576,7 @@
             },
             "t60": {
               "return_pct": -35.5082,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -15.0144,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -62617,7 +62617,7 @@
             },
             "t60": {
               "return_pct": -16.6667,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 3.8271,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -62658,7 +62658,7 @@
             },
             "t60": {
               "return_pct": -29.2261,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -8.7323,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -62699,7 +62699,7 @@
             },
             "t60": {
               "return_pct": 15.7337,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 36.2275,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -62740,7 +62740,7 @@
             },
             "t60": {
               "return_pct": -23.9554,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -3.4616,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -62781,7 +62781,7 @@
             },
             "t60": {
               "return_pct": -28.5985,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -8.1047,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -62822,7 +62822,7 @@
             },
             "t60": {
               "return_pct": -17.1304,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 3.3634,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -62863,7 +62863,7 @@
             },
             "t60": {
               "return_pct": 7.8624,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 28.3562,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -62881,7 +62881,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -62921,7 +62921,7 @@
             },
             "t60": {
               "return_pct": 7.8624,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 28.3562,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -62962,7 +62962,7 @@
             },
             "t60": {
               "return_pct": -29.2261,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -8.7323,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63003,7 +63003,7 @@
             },
             "t60": {
               "return_pct": -12.0743,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 8.4195,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63044,7 +63044,7 @@
             },
             "t60": {
               "return_pct": -54.1579,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -33.6641,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63085,7 +63085,7 @@
             },
             "t60": {
               "return_pct": -41.9531,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -21.4593,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63126,7 +63126,7 @@
             },
             "t60": {
               "return_pct": -12.1813,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 8.3125,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63167,7 +63167,7 @@
             },
             "t60": {
               "return_pct": -13.4234,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 7.0704,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63208,7 +63208,7 @@
             },
             "t60": {
               "return_pct": -16.5803,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 3.9135,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63249,7 +63249,7 @@
             },
             "t60": {
               "return_pct": -14.9784,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 5.5154,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63290,7 +63290,7 @@
             },
             "t60": {
               "return_pct": -14.9701,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 5.5237,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63331,7 +63331,7 @@
             },
             "t60": {
               "return_pct": -48.0122,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -27.5184,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63372,7 +63372,7 @@
             },
             "t60": {
               "return_pct": 0.8188,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 21.3126,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63413,7 +63413,7 @@
             },
             "t60": {
               "return_pct": -43.0518,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -22.558,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63454,7 +63454,7 @@
             },
             "t60": {
               "return_pct": -32.3695,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -11.8757,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63495,7 +63495,7 @@
             },
             "t60": {
               "return_pct": 67.6724,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 88.1662,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63536,7 +63536,7 @@
             },
             "t60": {
               "return_pct": -56.4549,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -35.9611,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63577,7 +63577,7 @@
             },
             "t60": {
               "return_pct": -6.0403,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 14.4535,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63618,7 +63618,7 @@
             },
             "t60": {
               "return_pct": -25.9939,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -5.5001,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63659,7 +63659,7 @@
             },
             "t60": {
               "return_pct": 26.0188,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 46.5126,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63700,7 +63700,7 @@
             },
             "t60": {
               "return_pct": -5.5319,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 14.9619,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63718,7 +63718,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -63758,7 +63758,7 @@
             },
             "t60": {
               "return_pct": -17.1304,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 3.3634,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63799,7 +63799,7 @@
             },
             "t60": {
               "return_pct": -2.983,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 17.5108,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63840,7 +63840,7 @@
             },
             "t60": {
               "return_pct": 12.6882,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 33.182,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63881,7 +63881,7 @@
             },
             "t60": {
               "return_pct": -14.8325,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 5.6613,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63922,7 +63922,7 @@
             },
             "t60": {
               "return_pct": -1.6878,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 18.806,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -63963,7 +63963,7 @@
             },
             "t60": {
               "return_pct": -22.4339,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -1.9401,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64004,7 +64004,7 @@
             },
             "t60": {
               "return_pct": 0.1311,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 20.6249,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64045,7 +64045,7 @@
             },
             "t60": {
               "return_pct": -9.2943,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 11.1995,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64086,7 +64086,7 @@
             },
             "t60": {
               "return_pct": -23.8971,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -3.4033,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64127,7 +64127,7 @@
             },
             "t60": {
               "return_pct": -43.75,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -23.2562,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64168,7 +64168,7 @@
             },
             "t60": {
               "return_pct": 4.1958,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 24.6896,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64209,7 +64209,7 @@
             },
             "t60": {
               "return_pct": 2.5685,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 23.0623,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64250,7 +64250,7 @@
             },
             "t60": {
               "return_pct": -59.405,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -38.9112,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64291,7 +64291,7 @@
             },
             "t60": {
               "return_pct": -55.4898,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -34.996,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64332,7 +64332,7 @@
             },
             "t60": {
               "return_pct": -22.2694,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -1.7756,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64373,7 +64373,7 @@
             },
             "t60": {
               "return_pct": -64.1284,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -43.6346,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64414,7 +64414,7 @@
             },
             "t60": {
               "return_pct": -44.5402,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -24.0464,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64455,7 +64455,7 @@
             },
             "t60": {
               "return_pct": -59.7917,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -39.2979,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64496,7 +64496,7 @@
             },
             "t60": {
               "return_pct": -44.3062,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -23.8124,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64537,7 +64537,7 @@
             },
             "t60": {
               "return_pct": -46.6403,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -26.1465,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64555,7 +64555,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -64594,7 +64594,7 @@
             },
             "t60": {
               "return_pct": -16.2304,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 4.2634,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64635,7 +64635,7 @@
             },
             "t60": {
               "return_pct": -52.7655,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -32.2717,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64676,7 +64676,7 @@
             },
             "t60": {
               "return_pct": -40.9415,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -20.4477,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64717,7 +64717,7 @@
             },
             "t60": {
               "return_pct": -1.6878,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 18.806,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64758,7 +64758,7 @@
             },
             "t60": {
               "return_pct": -57.1899,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -36.6961,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64799,7 +64799,7 @@
             },
             "t60": {
               "return_pct": -9.3596,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 11.1342,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64840,7 +64840,7 @@
             },
             "t60": {
               "return_pct": -48.0122,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -27.5184,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64881,7 +64881,7 @@
             },
             "t60": {
               "return_pct": -24.0164,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -3.5226,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64922,7 +64922,7 @@
             },
             "t60": {
               "return_pct": -58.6667,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -38.1729,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -64963,7 +64963,7 @@
             },
             "t60": {
               "return_pct": -43.4263,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -22.9325,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65004,7 +65004,7 @@
             },
             "t60": {
               "return_pct": -50.9202,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -30.4264,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65045,7 +65045,7 @@
             },
             "t60": {
               "return_pct": -28.7433,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -8.2495,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65086,7 +65086,7 @@
             },
             "t60": {
               "return_pct": -36.8009,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -16.3071,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65127,7 +65127,7 @@
             },
             "t60": {
               "return_pct": -59.405,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -38.9112,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65168,7 +65168,7 @@
             },
             "t60": {
               "return_pct": -29.2261,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -8.7323,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65209,7 +65209,7 @@
             },
             "t60": {
               "return_pct": 15.7337,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 36.2275,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65250,7 +65250,7 @@
             },
             "t60": {
               "return_pct": 7.8624,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 28.3562,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65291,7 +65291,7 @@
             },
             "t60": {
               "return_pct": -35.5082,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -15.0144,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65332,7 +65332,7 @@
             },
             "t60": {
               "return_pct": -44.3062,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -23.8124,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65373,7 +65373,7 @@
             },
             "t60": {
               "return_pct": -45.5008,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -25.007,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65391,7 +65391,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -65430,7 +65430,7 @@
             },
             "t60": {
               "return_pct": 7.8624,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 28.3562,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65471,7 +65471,7 @@
             },
             "t60": {
               "return_pct": -29.2261,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -8.7323,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65512,7 +65512,7 @@
             },
             "t60": {
               "return_pct": -12.0743,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 8.4195,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65553,7 +65553,7 @@
             },
             "t60": {
               "return_pct": -54.1579,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -33.6641,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65594,7 +65594,7 @@
             },
             "t60": {
               "return_pct": -41.9531,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -21.4593,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65635,7 +65635,7 @@
             },
             "t60": {
               "return_pct": -12.1813,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 8.3125,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65676,7 +65676,7 @@
             },
             "t60": {
               "return_pct": -13.4234,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 7.0704,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65717,7 +65717,7 @@
             },
             "t60": {
               "return_pct": -16.5803,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 3.9135,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65758,7 +65758,7 @@
             },
             "t60": {
               "return_pct": -14.9784,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 5.5154,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65799,7 +65799,7 @@
             },
             "t60": {
               "return_pct": -14.9701,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 5.5237,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65840,7 +65840,7 @@
             },
             "t60": {
               "return_pct": -48.0122,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -27.5184,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65881,7 +65881,7 @@
             },
             "t60": {
               "return_pct": 0.8188,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 21.3126,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65922,7 +65922,7 @@
             },
             "t60": {
               "return_pct": -43.0518,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -22.558,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -65963,7 +65963,7 @@
             },
             "t60": {
               "return_pct": -32.3695,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -11.8757,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -66004,7 +66004,7 @@
             },
             "t60": {
               "return_pct": 67.6724,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 88.1662,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -66045,7 +66045,7 @@
             },
             "t60": {
               "return_pct": -56.4549,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -35.9611,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -66086,7 +66086,7 @@
             },
             "t60": {
               "return_pct": -6.0403,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 14.4535,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -66127,7 +66127,7 @@
             },
             "t60": {
               "return_pct": -25.9939,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -5.5001,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -66168,7 +66168,7 @@
             },
             "t60": {
               "return_pct": 26.0188,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 46.5126,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -66209,7 +66209,7 @@
             },
             "t60": {
               "return_pct": -5.5319,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 14.9619,
               "entry_date": "2026-09-29",
               "exit_date": "2026-12-28",
               "holding_trading_days": 60,
@@ -66227,7 +66227,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -66904,7 +66904,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -67581,7 +67581,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -68258,7 +68258,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -68935,7 +68935,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -69612,7 +69612,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -70289,7 +70289,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -70966,7 +70966,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -71643,7 +71643,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -72320,7 +72320,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -72997,7 +72997,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -73675,7 +73675,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -74353,7 +74353,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -75031,7 +75031,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -75708,7 +75708,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -76385,7 +76385,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -77062,7 +77062,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -77739,7 +77739,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -78416,7 +78416,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -79093,7 +79093,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -79770,7 +79770,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -80447,7 +80447,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -81124,7 +81124,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -81802,7 +81802,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -82480,7 +82480,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -83158,7 +83158,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -83836,7 +83836,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -84514,7 +84514,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       },
       "non_trading_day_duplicate": true
     },
@@ -85192,7 +85192,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -85869,7 +85869,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -86546,7 +86546,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -87216,7 +87216,7 @@
         "missing_entry": 0,
         "missing_exit": 1,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -87894,7 +87894,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -88572,7 +88572,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -89242,7 +89242,7 @@
         "missing_entry": 0,
         "missing_exit": 1,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -89920,7 +89920,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -90598,7 +90598,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -91276,7 +91276,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -91954,7 +91954,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -92632,7 +92632,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -93302,7 +93302,7 @@
         "missing_entry": 0,
         "missing_exit": 1,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -93980,7 +93980,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -94658,7 +94658,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -95328,7 +95328,7 @@
         "missing_entry": 0,
         "missing_exit": 1,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -96006,7 +96006,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -96684,7 +96684,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -97362,7 +97362,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -98040,7 +98040,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -98718,7 +98718,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -99396,7 +99396,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -100074,7 +100074,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -100752,7 +100752,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -101430,7 +101430,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -102108,7 +102108,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -102786,7 +102786,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -103464,7 +103464,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -104142,7 +104142,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -104820,7 +104820,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -105498,7 +105498,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -106176,7 +106176,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -106854,7 +106854,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -107532,7 +107532,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -108210,7 +108210,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -108888,7 +108888,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -109566,7 +109566,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -110244,7 +110244,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -110922,7 +110922,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -111600,7 +111600,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -112278,7 +112278,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -112956,7 +112956,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -113634,7 +113634,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -114312,7 +114312,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -114990,7 +114990,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -115668,7 +115668,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -116346,7 +116346,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -117024,7 +117024,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -117694,7 +117694,7 @@
         "missing_entry": 0,
         "missing_exit": 1,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -118372,7 +118372,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -119050,7 +119050,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -119728,7 +119728,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -120406,7 +120406,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -121084,7 +121084,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -121762,7 +121762,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -122440,7 +122440,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -123118,7 +123118,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -123796,7 +123796,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -124474,7 +124474,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -125152,7 +125152,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -125830,7 +125830,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -126508,7 +126508,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -127186,7 +127186,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -127864,7 +127864,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -128542,7 +128542,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -129220,7 +129220,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -129898,7 +129898,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -130558,7 +130558,7 @@
         "missing_entry": 1,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -131236,7 +131236,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -131906,7 +131906,7 @@
         "missing_entry": 0,
         "missing_exit": 1,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -132584,7 +132584,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -133262,7 +133262,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -133932,7 +133932,7 @@
         "missing_entry": 0,
         "missing_exit": 1,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -134610,7 +134610,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -135288,7 +135288,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -135966,7 +135966,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -136644,7 +136644,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -137322,7 +137322,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -138000,7 +138000,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -138678,7 +138678,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -139356,7 +139356,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -140034,7 +140034,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -140712,7 +140712,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -141390,7 +141390,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -142068,7 +142068,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -142746,7 +142746,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -143424,7 +143424,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -144102,7 +144102,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -144780,7 +144780,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -145458,7 +145458,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -146136,7 +146136,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -146814,7 +146814,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -147492,7 +147492,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -147524,7 +147524,7 @@
             },
             "t20": {
               "return_pct": 2.6104,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 6.268,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -147557,7 +147557,7 @@
             },
             "t20": {
               "return_pct": 4.4304,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 8.088,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -147590,7 +147590,7 @@
             },
             "t20": {
               "return_pct": 0.7643,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 4.4219,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -147623,7 +147623,7 @@
             },
             "t20": {
               "return_pct": 24.6862,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 28.3438,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -147656,7 +147656,7 @@
             },
             "t20": {
               "return_pct": -9.9671,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -6.3095,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -147689,7 +147689,7 @@
             },
             "t20": {
               "return_pct": -11.9149,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -8.2573,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -147722,7 +147722,7 @@
             },
             "t20": {
               "return_pct": 19.0563,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 22.7139,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -147755,7 +147755,7 @@
             },
             "t20": {
               "return_pct": -7.2115,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -3.5539,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -147788,7 +147788,7 @@
             },
             "t20": {
               "return_pct": -0.8708,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 2.7868,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -147821,7 +147821,7 @@
             },
             "t20": {
               "return_pct": 2.132,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 5.7896,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -147854,7 +147854,7 @@
             },
             "t20": {
               "return_pct": -4.5627,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -0.9051,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -147887,7 +147887,7 @@
             },
             "t20": {
               "return_pct": -12.3377,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -8.6801,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -147920,7 +147920,7 @@
             },
             "t20": {
               "return_pct": -5.0246,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -1.367,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -147953,7 +147953,7 @@
             },
             "t20": {
               "return_pct": -7.9208,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -4.2632,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -147986,7 +147986,7 @@
             },
             "t20": {
               "return_pct": -9.5679,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -5.9103,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148019,7 +148019,7 @@
             },
             "t20": {
               "return_pct": -4.3062,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -0.6486,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148052,7 +148052,7 @@
             },
             "t20": {
               "return_pct": 3.2877,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 6.9453,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148085,7 +148085,7 @@
             },
             "t20": {
               "return_pct": -3.0822,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 0.5754,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148118,7 +148118,7 @@
             },
             "t20": {
               "return_pct": -5.0119,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -1.3543,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148151,7 +148151,7 @@
             },
             "t20": {
               "return_pct": -8.4095,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -4.7519,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148170,7 +148170,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -148202,7 +148202,7 @@
             },
             "t20": {
               "return_pct": 2.6104,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 6.268,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148235,7 +148235,7 @@
             },
             "t20": {
               "return_pct": 0.9901,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 4.6477,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148268,7 +148268,7 @@
             },
             "t20": {
               "return_pct": 22.9787,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 26.6363,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148301,7 +148301,7 @@
             },
             "t20": {
               "return_pct": -3.9352,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -0.2776,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148334,7 +148334,7 @@
             },
             "t20": {
               "return_pct": 2.1148,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 5.7724,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148367,7 +148367,7 @@
             },
             "t20": {
               "return_pct": 3.6458,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 7.3034,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148400,7 +148400,7 @@
             },
             "t20": {
               "return_pct": 2.71,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 6.3676,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148433,7 +148433,7 @@
             },
             "t20": {
               "return_pct": 6.4695,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 10.1271,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148466,7 +148466,7 @@
             },
             "t20": {
               "return_pct": 20.4706,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 24.1282,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148499,7 +148499,7 @@
             },
             "t20": {
               "return_pct": -1.1044,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 2.5532,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148532,7 +148532,7 @@
             },
             "t20": {
               "return_pct": -0.8708,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 2.7868,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148565,7 +148565,7 @@
             },
             "t20": {
               "return_pct": -10.0956,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -6.438,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148598,7 +148598,7 @@
             },
             "t20": {
               "return_pct": -9.8039,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -6.1463,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148631,7 +148631,7 @@
             },
             "t20": {
               "return_pct": -20.7641,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -17.1065,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148664,7 +148664,7 @@
             },
             "t20": {
               "return_pct": -6.2187,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -2.5611,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148697,7 +148697,7 @@
             },
             "t20": {
               "return_pct": 0.4049,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 4.0625,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148730,7 +148730,7 @@
             },
             "t20": {
               "return_pct": 0.7643,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 4.4219,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148763,7 +148763,7 @@
             },
             "t20": {
               "return_pct": -1.2837,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 2.3739,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148796,7 +148796,7 @@
             },
             "t20": {
               "return_pct": 6.6002,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 10.2578,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148829,7 +148829,7 @@
             },
             "t20": {
               "return_pct": -6.5183,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -2.8607,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148848,7 +148848,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -148880,7 +148880,7 @@
             },
             "t20": {
               "return_pct": -13.1474,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -9.4898,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148913,7 +148913,7 @@
             },
             "t20": {
               "return_pct": 0.0,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 3.6576,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148946,7 +148946,7 @@
             },
             "t20": {
               "return_pct": -17.3152,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -13.6576,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -148979,7 +148979,7 @@
             },
             "t20": {
               "return_pct": 17.8808,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 21.5384,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -149012,7 +149012,7 @@
             },
             "t20": {
               "return_pct": -3.268,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 0.3896,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -149045,7 +149045,7 @@
             },
             "t20": {
               "return_pct": -22.459,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -18.8014,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -149078,7 +149078,7 @@
             },
             "t20": {
               "return_pct": 1.7926,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 5.4502,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -149111,7 +149111,7 @@
             },
             "t20": {
               "return_pct": 7.9848,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 11.6424,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -149144,7 +149144,7 @@
             },
             "t20": {
               "return_pct": 0.3067,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 3.9643,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -149177,7 +149177,7 @@
             },
             "t20": {
               "return_pct": 17.3959,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 21.0535,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -149210,7 +149210,7 @@
             },
             "t20": {
               "return_pct": 15.514,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 19.1716,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -149243,7 +149243,7 @@
             },
             "t20": {
               "return_pct": -6.2187,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -2.5611,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -149276,7 +149276,7 @@
             },
             "t20": {
               "return_pct": 13.0372,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 16.6948,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -149309,7 +149309,7 @@
             },
             "t20": {
               "return_pct": -17.5,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -13.8424,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -149342,7 +149342,7 @@
             },
             "t20": {
               "return_pct": 3.397,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 7.0546,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -149375,7 +149375,7 @@
             },
             "t20": {
               "return_pct": 5.9642,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 9.6218,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -149408,7 +149408,7 @@
             },
             "t20": {
               "return_pct": -14.9206,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -11.263,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -149441,7 +149441,7 @@
             },
             "t20": {
               "return_pct": 59.0062,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 62.6638,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -149474,7 +149474,7 @@
             },
             "t20": {
               "return_pct": 23.1257,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 26.7833,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -149507,7 +149507,7 @@
             },
             "t20": {
               "return_pct": 24.569,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 28.2266,
               "entry_date": "2026-11-27",
               "exit_date": "2026-12-28",
               "holding_trading_days": 20,
@@ -149526,7 +149526,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -150044,7 +150044,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -150562,7 +150562,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -151080,7 +151080,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -151598,7 +151598,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -152116,7 +152116,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -152634,7 +152634,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -153152,7 +153152,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -153670,7 +153670,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -154188,7 +154188,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -154706,7 +154706,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -155224,7 +155224,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -155742,7 +155742,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -156260,7 +156260,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -156778,7 +156778,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -157296,7 +157296,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -157814,7 +157814,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -158332,7 +158332,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -158850,7 +158850,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -159368,7 +159368,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -159886,7 +159886,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -160404,7 +160404,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -160922,7 +160922,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -161440,7 +161440,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -161958,7 +161958,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -162476,7 +162476,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -162994,7 +162994,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -163512,7 +163512,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -164030,7 +164030,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -164548,7 +164548,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -165066,7 +165066,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -165584,7 +165584,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -166102,7 +166102,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -166620,7 +166620,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -167138,7 +167138,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -167656,7 +167656,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -168174,7 +168174,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -168197,7 +168197,7 @@
           "returns": {
             "t5": {
               "return_pct": 3.1447,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 4.6199,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168222,7 +168222,7 @@
           "returns": {
             "t5": {
               "return_pct": 2.0443,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 3.5195,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168247,7 +168247,7 @@
           "returns": {
             "t5": {
               "return_pct": -4.9261,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -3.4509,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168272,7 +168272,7 @@
           "returns": {
             "t5": {
               "return_pct": 14.3954,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 15.8706,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168297,7 +168297,7 @@
           "returns": {
             "t5": {
               "return_pct": 9.6346,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 11.1098,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168322,7 +168322,7 @@
           "returns": {
             "t5": {
               "return_pct": -14.2497,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -12.7745,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168347,7 +168347,7 @@
           "returns": {
             "t5": {
               "return_pct": -3.7433,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -2.2681,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168372,7 +168372,7 @@
           "returns": {
             "t5": {
               "return_pct": 3.9683,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 5.4435,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168397,7 +168397,7 @@
           "returns": {
             "t5": {
               "return_pct": 5.2521,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 6.7273,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168422,7 +168422,7 @@
           "returns": {
             "t5": {
               "return_pct": 2.7716,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 4.2468,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168447,7 +168447,7 @@
           "returns": {
             "t5": {
               "return_pct": 6.7642,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 8.2394,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168472,7 +168472,7 @@
           "returns": {
             "t5": {
               "return_pct": 2.1938,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 3.669,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168497,7 +168497,7 @@
           "returns": {
             "t5": {
               "return_pct": 11.8545,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 13.3297,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168522,7 +168522,7 @@
           "returns": {
             "t5": {
               "return_pct": 2.4611,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 3.9363,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168547,7 +168547,7 @@
           "returns": {
             "t5": {
               "return_pct": 1.7316,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 3.2068,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168572,7 +168572,7 @@
           "returns": {
             "t5": {
               "return_pct": -0.207,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 1.2682,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168597,7 +168597,7 @@
           "returns": {
             "t5": {
               "return_pct": -4.7619,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -3.2867,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168622,7 +168622,7 @@
           "returns": {
             "t5": {
               "return_pct": 3.4529,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 4.9281,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168647,7 +168647,7 @@
           "returns": {
             "t5": {
               "return_pct": 0.304,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 1.7792,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168672,7 +168672,7 @@
           "returns": {
             "t5": {
               "return_pct": -14.511,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -13.0358,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168692,7 +168692,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -168715,7 +168715,7 @@
           "returns": {
             "t5": {
               "return_pct": -14.2497,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -12.7745,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168740,7 +168740,7 @@
           "returns": {
             "t5": {
               "return_pct": -10.0176,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -8.5424,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168765,7 +168765,7 @@
           "returns": {
             "t5": {
               "return_pct": 7.2,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 8.6752,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168790,7 +168790,7 @@
           "returns": {
             "t5": {
               "return_pct": 2.2267,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 3.7019,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168815,7 +168815,7 @@
           "returns": {
             "t5": {
               "return_pct": 3.866,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 5.3412,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168840,7 +168840,7 @@
           "returns": {
             "t5": {
               "return_pct": -7.185,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -5.7098,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168865,7 +168865,7 @@
           "returns": {
             "t5": {
               "return_pct": -0.4914,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 0.9838,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168890,7 +168890,7 @@
           "returns": {
             "t5": {
               "return_pct": -11.5044,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -10.0292,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168915,7 +168915,7 @@
           "returns": {
             "t5": {
               "return_pct": 25.0,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 26.4752,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168940,7 +168940,7 @@
           "returns": {
             "t5": {
               "return_pct": 13.5135,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 14.9887,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168965,7 +168965,7 @@
           "returns": {
             "t5": {
               "return_pct": 35.567,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 37.0422,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -168990,7 +168990,7 @@
           "returns": {
             "t5": {
               "return_pct": -6.5347,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -5.0595,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169015,7 +169015,7 @@
           "returns": {
             "t5": {
               "return_pct": 9.127,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 10.6022,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169040,7 +169040,7 @@
           "returns": {
             "t5": {
               "return_pct": 12.943,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 14.4182,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169065,7 +169065,7 @@
           "returns": {
             "t5": {
               "return_pct": 1.8359,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 3.3111,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169090,7 +169090,7 @@
           "returns": {
             "t5": {
               "return_pct": 3.47,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 4.9452,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169115,7 +169115,7 @@
           "returns": {
             "t5": {
               "return_pct": 1.5306,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 3.0058,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169140,7 +169140,7 @@
           "returns": {
             "t5": {
               "return_pct": -10.8193,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -9.3441,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169165,7 +169165,7 @@
           "returns": {
             "t5": {
               "return_pct": 12.2727,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 13.7479,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169190,7 +169190,7 @@
           "returns": {
             "t5": {
               "return_pct": 45.9144,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 47.3896,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169210,7 +169210,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -169233,7 +169233,7 @@
           "returns": {
             "t5": {
               "return_pct": 19.5918,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 21.067,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169258,7 +169258,7 @@
           "returns": {
             "t5": {
               "return_pct": 2.2267,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 3.7019,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169283,7 +169283,7 @@
           "returns": {
             "t5": {
               "return_pct": 11.0803,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 12.5555,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169308,7 +169308,7 @@
           "returns": {
             "t5": {
               "return_pct": -1.3405,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 0.1347,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169333,7 +169333,7 @@
           "returns": {
             "t5": {
               "return_pct": 0.0,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 1.4752,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169358,7 +169358,7 @@
           "returns": {
             "t5": {
               "return_pct": -0.7587,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 0.7165,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169383,7 +169383,7 @@
           "returns": {
             "t5": {
               "return_pct": -4.1582,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -2.683,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169408,7 +169408,7 @@
           "returns": {
             "t5": {
               "return_pct": 4.3478,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 5.823,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169433,7 +169433,7 @@
           "returns": {
             "t5": {
               "return_pct": -5.6426,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -4.1674,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169458,7 +169458,7 @@
           "returns": {
             "t5": {
               "return_pct": -10.3306,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -8.8554,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169483,7 +169483,7 @@
           "returns": {
             "t5": {
               "return_pct": 0.4684,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 1.9436,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169508,7 +169508,7 @@
           "returns": {
             "t5": {
               "return_pct": 0.4255,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 1.9007,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169533,7 +169533,7 @@
           "returns": {
             "t5": {
               "return_pct": -9.2796,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -7.8044,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169558,7 +169558,7 @@
           "returns": {
             "t5": {
               "return_pct": 25.0,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 26.4752,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169583,7 +169583,7 @@
           "returns": {
             "t5": {
               "return_pct": -10.0176,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -8.5424,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169608,7 +169608,7 @@
           "returns": {
             "t5": {
               "return_pct": -4.7859,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -3.3107,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169633,7 +169633,7 @@
           "returns": {
             "t5": {
               "return_pct": -1.8182,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -0.343,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169658,7 +169658,7 @@
           "returns": {
             "t5": {
               "return_pct": 36.0,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 37.4752,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169683,7 +169683,7 @@
           "returns": {
             "t5": {
               "return_pct": -2.3384,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": -0.8632,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169708,7 +169708,7 @@
           "returns": {
             "t5": {
               "return_pct": -0.5176,
-              "excess_vs_taiex_pct": null,
+              "excess_vs_taiex_pct": 0.9576,
               "entry_date": "2026-12-18",
               "exit_date": "2026-12-28",
               "holding_trading_days": 5,
@@ -169728,7 +169728,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -170086,7 +170086,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -170444,7 +170444,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -170802,7 +170802,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -171160,7 +171160,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -171518,7 +171518,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -171876,7 +171876,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -172234,7 +172234,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -172592,7 +172592,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
@@ -172950,7 +172950,7 @@
         "missing_entry": 0,
         "missing_exit": 0,
         "market_gap_days": [],
-        "checked_at": "2026-12-29T05:15:37+08:00"
+        "checked_at": "2026-12-29T12:07:34+08:00"
       }
     },
     {
