@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-29T18:05:52.985176+08:00",
+ "fetched_at": "2026-12-30T02:08:19.848132+08:00",
  "source": "TWSE/TPEx 重大訊息＋TWSE 月營收＋既有除權息檔（全部官方端點）",
  "keep_days": 90,
  "importance_version": "v0（2026-10-18 先.一一〇-9）",
@@ -10,8 +10,9 @@
    "kept": 169
   },
   "tpex_mops": {
-   "ok": false,
-   "error": "ChunkedEncodingError: Response ended prematurely"
+   "ok": true,
+   "rows": 53,
+   "kept": 53
   },
   "twse_revenue": {
    "ok": true,
@@ -20,11 +21,11 @@
   },
   "ex_dividend": {
    "ok": true,
-   "kept": 572,
+   "kept": 575,
    "note": "沿用既有排程產物，未額外請求"
   }
  },
- "count": 17844,
+ "count": 17665,
  "events": [
   {
    "code": "2025",
@@ -32,6 +33,16 @@
    "date": "2027-01-19",
    "type": "除權息",
    "title": "除權息交易日",
+   "source": "TWSE 除權息",
+   "url": "https://www.twse.com.tw/zh/exchangeReport/twt48u",
+   "importance": 5
+  },
+  {
+   "code": "6931",
+   "name": "",
+   "date": "2027-01-18",
+   "type": "除權息",
+   "title": "除權息交易日（現金 0.12 元）",
    "source": "TWSE 除權息",
    "url": "https://www.twse.com.tw/zh/exchangeReport/twt48u",
    "importance": 5
@@ -112,6 +123,26 @@
    "date": "2026-12-30",
    "type": "除權息",
    "title": "除權息交易日（現金 5 元）",
+   "source": "TWSE 除權息",
+   "url": "https://www.twse.com.tw/zh/exchangeReport/twt48u",
+   "importance": 5
+  },
+  {
+   "code": "4556",
+   "name": "",
+   "date": "2026-12-29",
+   "type": "除權息",
+   "title": "除權息交易日",
+   "source": "TWSE 除權息",
+   "url": "https://www.twse.com.tw/zh/exchangeReport/twt48u",
+   "importance": 5
+  },
+  {
+   "code": "6488",
+   "name": "",
+   "date": "2026-12-29",
+   "type": "除權息",
+   "title": "除權息交易日",
    "source": "TWSE 除權息",
    "url": "https://www.twse.com.tw/zh/exchangeReport/twt48u",
    "importance": 5
@@ -1789,6 +1820,564 @@
    "source": "TWSE 重大訊息",
    "url": "https://mops.twse.com.tw/mops/web/t05st01",
    "importance": 7
+  },
+  {
+   "code": "6945",
+   "name": "圓祥生技",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "本公司接獲授權合作公司信達生物製藥(蘇州)有限公司通知， 其就依莫芙普-α 提出之新藥上市許可申請已獲中國國家藥品監督 管理局(NMPA)正式受理",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "6870",
+   "name": "騰雲*",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "公告本公司股票面額由「新台幣10元」變更為「新台幣2.5元」， 公告期間：115年12月01日至116年02月28日。",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "6474",
+   "name": "維夫拉克控股",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "公告本公司名稱由「華豫寧股份有限公司」更名為「維夫拉克控股 股份有限公司」，公告期間：115年11月16日至116年2月15日",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "3489",
+   "name": "長耀地產",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "公告本公司名稱由「森寶開發股份有限公司」更名為 「長耀地產投資股份有限公司」，公告期間： 115年11月4日至116年2月3日",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "8941",
+   "name": "關中",
+   "date": "2026-12-28",
+   "type": "法說會",
+   "title": "公告本公司受邀參加宏遠證券舉辦之線上法說會",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "call_date": "2026-12-29",
+   "call_date_basis": "重大訊息說明欄「召開法人說明會之日期」",
+   "importance": 7
+  },
+  {
+   "code": "6733",
+   "name": "博晟生醫",
+   "date": "2026-12-28",
+   "type": "人事",
+   "title": "本公司董事會通過產品愛膝康(RevoCart) 美國開發及商業化授權案 (補充說明授權款項收取方式)",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "6496",
+   "name": "科懋",
+   "date": "2026-12-28",
+   "type": "法說會",
+   "title": "公告本公司受邀參加玉山金控舉辦之法人說明會",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "call_date": "2026-12-29",
+   "call_date_basis": "重大訊息說明欄「召開法人說明會之日期」",
+   "importance": 7
+  },
+  {
+   "code": "5904",
+   "name": "寶雅*",
+   "date": "2026-12-28",
+   "type": "人事",
+   "title": "公告本公司董事會通過設置永續長",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "6785",
+   "name": "昱展新藥",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "公告本公司收到「STABLE PHARMACEUTICAL COMPOSITION OF BUPRENORPHINE AND PREPARATION METHOD AND USE THEREOF」 台灣專利核准審定書。",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "6841",
+   "name": "長佳智能",
+   "date": "2026-12-28",
+   "type": "人事",
+   "title": "公告本公司董事會決議向關係人取得使用權資產(更正事實發生日)",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "3597",
+   "name": "映興",
+   "date": "2026-12-28",
+   "type": "法說會",
+   "title": "本公司受邀參加德信證券舉辦之法人說明會",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "call_date": "2026-12-29",
+   "call_date_basis": "重大訊息說明欄「召開法人說明會之日期」",
+   "importance": 7
+  },
+  {
+   "code": "5276",
+   "name": "達輝-KY",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "代重要子公司Huan Hsin Electrical SysteM Sdn Bhd向關係人取得使用權資產",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "6791",
+   "name": "虎門科技",
+   "date": "2026-12-28",
+   "type": "法說會",
+   "title": "本公司受邀參加富邦證券所舉辦之法說會",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "call_date": "2026-12-29",
+   "call_date_basis": "重大訊息說明欄「召開法人說明會之日期」",
+   "importance": 7
+  },
+  {
+   "code": "3339",
+   "name": "泰谷",
+   "date": "2026-12-28",
+   "type": "法說會",
+   "title": "公告本公司受邀參加福邦證券舉辦之線上法人說明會",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "call_date": "2026-12-30",
+   "call_date_basis": "重大訊息說明欄「召開法人說明會之日期」",
+   "importance": 7
+  },
+  {
+   "code": "3303",
+   "name": "岱稜",
+   "date": "2026-12-28",
+   "type": "法說會",
+   "title": "本公司受邀參加福邦證券舉辦之線上法人說明會",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "call_date": "2026-12-29",
+   "call_date_basis": "重大訊息說明欄「召開法人說明會之日期」",
+   "importance": 7
+  },
+  {
+   "code": "4416",
+   "name": "三圓",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "公告本公司本週到期票據、應償還借款及利息等相關資訊",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "5328",
+   "name": "華容",
+   "date": "2026-12-28",
+   "type": "法說會",
+   "title": "本公司受邀參加福邦證券舉辦之線上法人說明會",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "call_date": "2026-12-29",
+   "call_date_basis": "重大訊息說明欄「召開法人說明會之日期」",
+   "importance": 7
+  },
+  {
+   "code": "3520",
+   "name": "華盈",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "華盈向關係人國智電子取得辦公室使用權資產",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "3306",
+   "name": "鼎天",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "公告本公司財務主管、會計主管及公司治理主管任免案",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "8234",
+   "name": "新漢",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "本公司有價證券近期多次達公布注意交易資訊標準， 故公告相關訊息，以利投資人區別瞭解",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "9960",
+   "name": "邁達康",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "更正115年10月關係人交易申報明細資料",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "9960",
+   "name": "邁達康",
+   "date": "2026-12-28",
+   "type": "法說會",
+   "title": "本公司受邀參加元大證券舉辦之線上法人說明會",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "call_date": "2026-12-29",
+   "call_date_basis": "重大訊息說明欄「召開法人說明會之日期」",
+   "importance": 7
+  },
+  {
+   "code": "4147",
+   "name": "中裕",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "中裕新藥公布TMB-365/TMB-380臨床2b期中觀察結果，持 續推進長效HIV維持療法。初步療效結果為 >=95% 無病毒學 失敗，持續追蹤病毒抑制、安全性及治療耐受性",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "5351",
+   "name": "鈺創",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "公告本公司買回股份之金額達新台幣三億元以上",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "5530",
+   "name": "龍巖",
+   "date": "2026-12-28",
+   "type": "處分資產",
+   "title": "公告本公司向關係人取得不動產使用權資產",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 7
+  },
+  {
+   "code": "4139",
+   "name": "馬光-KY",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "公告更正本公司114年度永續報告書第33頁",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "3540",
+   "name": "曜越",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "公告本公司115年第一次股東臨時會重要決議事項",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "3630",
+   "name": "新鉅科",
+   "date": "2026-12-28",
+   "type": "法說會",
+   "title": "公告本公司訂於115年12月29日召開法人說明會",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "call_date": "2026-12-29",
+   "call_date_basis": "重大訊息說明欄「召開法人說明會之日期」",
+   "importance": 7
+  },
+  {
+   "code": "5202",
+   "name": "力新",
+   "date": "2026-12-28",
+   "type": "法說會",
+   "title": "公告本公司將於115年12月29日召開法人說明會",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "call_date": "2026-12-29",
+   "call_date_basis": "重大訊息說明欄「召開法人說明會之日期」",
+   "importance": 7
+  },
+  {
+   "code": "7881",
+   "name": "科明",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "公告本公司洽定上櫃買賣開始日並自同日起終止興櫃買賣",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "5536",
+   "name": "聖暉*",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "依公開發行公司資金貸與及背書保證處理準則第二十二條 第一項第三款規定公告本公司及子公司資金貸與他人事項",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "6590",
+   "name": "普鴻",
+   "date": "2026-12-28",
+   "type": "法說會",
+   "title": "本公司受邀參加富邦證券舉辦之法人說明會",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "call_date": "2026-12-29",
+   "call_date_basis": "重大訊息說明欄「召開法人說明會之日期」",
+   "importance": 7
+  },
+  {
+   "code": "5536",
+   "name": "聖暉*",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "依公開發行公司資金貸與及背書保證處理準則第二十五條第一項 第四款規定公告本公司及子公司背書保證事項",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "3523",
+   "name": "迎輝",
+   "date": "2026-12-28",
+   "type": "併購",
+   "title": "公告本公司115年11月份自結合併財務報告之公告流動比率、 速動比率及負債比率",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 9
+  },
+  {
+   "code": "6721",
+   "name": "信實",
+   "date": "2026-12-28",
+   "type": "法說會",
+   "title": "公告本公司將於115年12月29日舉行法人說明會",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "call_date": "2026-12-29",
+   "call_date_basis": "重大訊息說明欄「召開法人說明會之日期」",
+   "importance": 7
+  },
+  {
+   "code": "6599",
+   "name": "普達系統",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "公告本公司洽定上櫃買賣開始日並自同日起終止興櫃買賣",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "8109",
+   "name": "博大",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "公告本公司代理發言人及財務主管異動",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "6198",
+   "name": "瑞築",
+   "date": "2026-12-28",
+   "type": "法說會",
+   "title": "瑞築受邀參加台新證券舉辦之線上法說會",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "call_date": "2026-12-29",
+   "call_date_basis": "重大訊息說明欄「召開法人說明會之日期」",
+   "importance": 7
+  },
+  {
+   "code": "4413",
+   "name": "飛寶企業",
+   "date": "2026-12-28",
+   "type": "訴訟",
+   "title": "公告本公司接獲臺灣高等法院就投保中心提起之民事損害 賠償訴訟更二審判決",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 7
+  },
+  {
+   "code": "8436",
+   "name": "大江",
+   "date": "2026-12-28",
+   "type": "法說會",
+   "title": "本公司受邀參加凱基證券舉辦之法人說明會",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "call_date": "2026-12-30",
+   "call_date_basis": "重大訊息說明欄「召開法人說明會之日期」",
+   "importance": 7
+  },
+  {
+   "code": "6971",
+   "name": "惠民實業",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "代子公司公告違反空氣污染防制法裁處罰鍰新台幣312萬元",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "3303",
+   "name": "岱稜",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "公告本公司依公開發行公司資金貸與及背書保證處理準則第22條 第1項第3款規定辦理公告",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "3252",
+   "name": "海灣",
+   "date": "2026-12-28",
+   "type": "訴訟",
+   "title": "公告本公司接獲最高法院民事裁定，鄭金鴻所提抗告遭駁回",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 7
+  },
+  {
+   "code": "7744",
+   "name": "崴寶",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "本公司依公開發行公司資金貸與及背書保證處理準則 第二十二條第一項第三款規定公告",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "4743",
+   "name": "合一",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "公告本公司到手香萃取物取得台灣「到手香萃取物及其製備方法」 發明專利",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "5903",
+   "name": "全家",
+   "date": "2026-12-28",
+   "type": "處分資產",
+   "title": "代重要子公司全台物流股份有限公司公告取得不動產使用權資產",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 7
+  },
+  {
+   "code": "5903",
+   "name": "全家",
+   "date": "2026-12-28",
+   "type": "處分資產",
+   "title": "代子公司日翊文化行銷股份有限公司公告取得不動產使用權資產",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 7
+  },
+  {
+   "code": "5903",
+   "name": "全家",
+   "date": "2026-12-28",
+   "type": "人事",
+   "title": "代重要子公司全台物流(股)公司公告董事會 (代行股東會職權)重要決議事項",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "5903",
+   "name": "全家",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "代重要子公司全台物流(股)公司公告法人股東重新 指派董監事",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "5903",
+   "name": "全家",
+   "date": "2026-12-28",
+   "type": "人事",
+   "title": "代重要子公司全台物流(股)公司公告推選董事長",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "5903",
+   "name": "全家",
+   "date": "2026-12-28",
+   "type": "人事",
+   "title": "代重要子公司全台物流(股)公司公告董事會 (代行股東會職權)通過解除新任董事競業限制案",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "4304",
+   "name": "勝昱",
+   "date": "2026-12-28",
+   "type": "其他",
+   "title": "公告本公司115年第一次股東臨時會流會",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
+  },
+  {
+   "code": "4304",
+   "name": "勝昱",
+   "date": "2026-12-28",
+   "type": "人事",
+   "title": "公告本公司法人董事代表人變動",
+   "source": "TPEx 重大訊息",
+   "url": "https://mops.twse.com.tw/mops/web/t05st01",
+   "importance": 5
   },
   {
    "code": "6629",
@@ -188922,2356 +189511,6 @@
    "source": "TWSE 重大訊息",
    "url": "https://mops.twse.com.tw/mops/web/t05st01",
    "importance": 5
-  },
-  {
-   "code": "01004T",
-   "name": "",
-   "date": "2026-09-30",
-   "type": "除權息",
-   "title": "除權息交易日（現金 0.2211 元）",
-   "source": "TWSE 除權息",
-   "url": "https://www.twse.com.tw/zh/exchangeReport/twt48u",
-   "importance": 5
-  },
-  {
-   "code": "5904",
-   "name": "寶雅*",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司股票面額變更由「新台幣10元」變更為「新台幣1元」 公告期間：115年7月2日至115年10月1日",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "4530",
-   "name": "天意能創",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司名稱由「宏易創新國際股份有限公司」 更名為「天意能創股份有限公司」， 公告期間：115年7月09日至115年10月08日。",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "4747",
-   "name": "強生*",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司股票面額由「新台幣10元」變更為「新台幣5元」 公告期間：115年7月22日至115年10月21日",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "3629",
-   "name": "地心引力",
-   "date": "2026-09-30",
-   "type": "增減資",
-   "title": "公告本公司董事會決議減資彌補虧損召開重大訊息說明記者會內容",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "6174",
-   "name": "安碁",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司國內第三次無擔保轉換公司債收足應募價款",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "5345",
-   "name": "馥鴻",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司115年第一次股東臨時會重要決議事項",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "5457",
-   "name": "宣德",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司代理發言人異動",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6264",
-   "name": "富裔",
-   "date": "2026-09-30",
-   "type": "併購",
-   "title": "公告本公司115年8月自結合併財務報告之負債比率 、流動比率及速動比率",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 9
-  },
-  {
-   "code": "5345",
-   "name": "馥鴻",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告本公司獨立董事林學祥辭任，於115年09月30日生效",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "5345",
-   "name": "馥鴻",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告本公司獨立董事林學祥辭任審計委員會職務",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6023",
-   "name": "元大期貨",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "元大期貨公告董事會決議通過發行次順位普通公司債",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "4907",
-   "name": "富宇",
-   "date": "2026-09-30",
-   "type": "財務",
-   "title": "更正本公司115年度第二季財務報告附表一及iXBRL申報 之為他人背書保證資訊。",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 8
-  },
-  {
-   "code": "7792",
-   "name": "安葆",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "本公司有價證券近期多次達公布注意交易資訊標準， 故公告相關訊息，以利投資人區別暸解",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6129",
-   "name": "普誠",
-   "date": "2026-09-30",
-   "type": "增減資",
-   "title": "公告本公司115年現金增資認股基準日等相關事宜 (補充公告每股增資發行價格、代收股款及存儲專戶行庫)",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "5351",
-   "name": "鈺創",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司買回股份期間屆滿執行情形",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "8472",
-   "name": "納維康",
-   "date": "2026-09-30",
-   "type": "併購",
-   "title": "公告115年08月自結合併財務報告負債比率.流動比率.速動比率",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 9
-  },
-  {
-   "code": "4804",
-   "name": "大略-KY",
-   "date": "2026-09-30",
-   "type": "財務",
-   "title": "公告本公司115年08月份自結財務報表之自結負債比率、 自結流動比率及自結速動比率",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 8
-  },
-  {
-   "code": "4502",
-   "name": "健信",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司及子公司115年08月之負債比率、流動比率及速動比率",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6462",
-   "name": "神盾",
-   "date": "2026-09-30",
-   "type": "財務",
-   "title": "公告本公司115年8月份自結個體財務報告之流動比率、 速動比率及銀行可使用融資額度情形",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 8
-  },
-  {
-   "code": "4416",
-   "name": "三圓",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司之關係人退票事宜",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "8044",
-   "name": "網家",
-   "date": "2026-09-30",
-   "type": "財務",
-   "title": "公告本公司115年8月自結財務比率",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 8
-  },
-  {
-   "code": "3710",
-   "name": "連展投控",
-   "date": "2026-09-30",
-   "type": "併購",
-   "title": "公告115年8月份自結合併財務報告之 負債比率、流動比率及速動比率",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 9
-  },
-  {
-   "code": "3710",
-   "name": "連展投控",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "代重要子公司Grand Assets Limited公告董事長異動",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "8444",
-   "name": "綠河-KY",
-   "date": "2026-09-30",
-   "type": "併購",
-   "title": "公告本公司115年8月自結合併財務報告之負債比率、流動比率及 速動比率",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 9
-  },
-  {
-   "code": "3276",
-   "name": "宇環",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司內部稽核主管異動",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "3064",
-   "name": "泰偉",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代重要子公司泰偉開發顧問股份有限公司公告 召開115年股東臨時會事宜",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6418",
-   "name": "詠昇",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司內部財務主管、會計主管、公司治理主管、代理發言人 異動",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "3628",
-   "name": "盈正",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司公司治理主管異動",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "3628",
-   "name": "盈正",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司代理發言人異動",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6233",
-   "name": "旺玖",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告董事會決議通過買回公司股份",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "5410",
-   "name": "國眾",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司內部稽核主管異動",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "7743",
-   "name": "金利食安",
-   "date": "2026-09-30",
-   "type": "法說會",
-   "title": "本公司受邀參加永豐金證券舉辦之法人說明會",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "3521",
-   "name": "台鋼建設",
-   "date": "2026-09-30",
-   "type": "併購",
-   "title": "公告本公司115年08月份自結合併財務報表 之流動比率、速動比率及負債比率",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 9
-  },
-  {
-   "code": "3064",
-   "name": "泰偉",
-   "date": "2026-09-30",
-   "type": "併購",
-   "title": "公告本公司115年8月份自結合併財務報表之流動比率、速動 比率及負債比率",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 9
-  },
-  {
-   "code": "4745",
-   "name": "合富-KY",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司康君諮詢管理(上海)公告累計取得理財產品達公告標準",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "4563",
-   "name": "百德",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告本公司法人董事改派代表人",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "3587",
-   "name": "閎康",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司115年第一次股東臨時會重要決議事項",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "3625",
-   "name": "西勝",
-   "date": "2026-09-30",
-   "type": "併購",
-   "title": "公告本公司115年08月份自結合併財務報表之流動比率、 速動比率及負債比率。",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 9
-  },
-  {
-   "code": "6997",
-   "name": "博弘",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "本公司代重要子公司宏庭科技(股)公司公告董事會一致推舉 陳仲儒先生擔任董事長",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "5209",
-   "name": "新鼎",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "代子公司萬鼎工程服務股份有限公司公告董事會通過 投資成立鈜鼎建設股份有限公司",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6021",
-   "name": "美好證",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司買回庫藏股執行完畢(更正已買回股份總金額及 平均每股買回價格)",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "4541",
-   "name": "晟田",
-   "date": "2026-09-30",
-   "type": "增減資",
-   "title": "本公司115年現金增資股款催繳公告",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "8277",
-   "name": "商丞",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告本公司儲存事業群總經理退休",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6167",
-   "name": "久正",
-   "date": "2026-09-30",
-   "type": "併購",
-   "title": "公告本公司與子公司簡易合併案(合併基準日異動)。",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 9
-  },
-  {
-   "code": "4123",
-   "name": "晟德",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代重要子公司豐華生物科技(股)公司公告向關係人取得使用權資產 (調整租賃面積及增加管理費)",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6167",
-   "name": "久正",
-   "date": "2026-09-30",
-   "type": "併購",
-   "title": "代子公司公告與本公司簡易合併案(合併基準日異動)。",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 9
-  },
-  {
-   "code": "8277",
-   "name": "商丞",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "【補充公告】公告本公司審計委員會及薪酬委員會之成員變動",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "1815",
-   "name": "富喬",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司Fulltech Fiber Glass (Thailand) Co., Ltd.公告取得廠務工程",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "7715",
-   "name": "裕山",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "代子公司定捷科技工程股份有限公司公告董事長異動",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "7715",
-   "name": "裕山",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "代子公司定捷科技工程股份有限公司公告總經理任命",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "7715",
-   "name": "裕山",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "代子公司定捷科技工程股份有限公司公告單一法人股東 指派董事及監察人之代表人",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "7715",
-   "name": "裕山",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "代子公司定捷科技工程股份有限公司公告決議解除第一屆 新任董事競業禁止之限制",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "3466",
-   "name": "德晉",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司公司治理主管異動",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "7782",
-   "name": "光速火箭",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "更正本公司115年7月關係人交易申報資訊",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "5209",
-   "name": "新鼎",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "本公司代子公司萬鼎工程服務股份有限公司公告資金貸與 達公開發行公司資金貸與及背書保證處理準則第二十二條 第一項第三款標準",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "8424",
-   "name": "惠普",
-   "date": "2026-09-30",
-   "type": "法說會",
-   "title": "更正法說會中英文簡報內容。",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "2740",
-   "name": "華軒",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司內部稽核主管異動",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "3522",
-   "name": "御嵿",
-   "date": "2026-09-30",
-   "type": "併購",
-   "title": "公告本公司115年08月自結合併財務報告之負債比率、 流動比率及速動比率。",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 9
-  },
-  {
-   "code": "3522",
-   "name": "御嵿",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "115年09月銀行融資額度與使用情形暨未來三個月現金收支 預估情形",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6023",
-   "name": "元大期貨",
-   "date": "2026-09-30",
-   "type": "處分資產",
-   "title": "元大期貨更正公告與利害關係人共同申請變更自有不動產都市更新案權利變換計畫",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "5511",
-   "name": "德昌",
-   "date": "2026-09-30",
-   "type": "增減資",
-   "title": "公告本公司董事會決議認購鑽全實業股份有限公司私募普通股",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "3224",
-   "name": "三顧",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "本公司貸與曾孫公司MetaTech (S) Pte Ltd. 美金500萬元",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "3529",
-   "name": "力旺",
-   "date": "2026-09-30",
-   "type": "法說會",
-   "title": "本公司舉辦2026年第3季線上法人說明會",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "5493",
-   "name": "三聯",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司Sara Electronic Instruments S.R.L. 公告決議召集股東臨時會",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "5493",
-   "name": "三聯",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司Sara Electronic Instruments S.R.L. 公告股東臨時會重要決議事項",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6123",
-   "name": "上奇",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司內部稽核主管異動",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "8477",
-   "name": "創業家",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告本公司獨立董事辭任",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "8477",
-   "name": "創業家",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告本公司審計委員會及薪資報酬委員會委員辭任",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "5014",
-   "name": "建錩",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司江蘇得來速不銹鋼有限公司公告 新增資金貸與",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "4946",
-   "name": "辣椒",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司最近一年累積處分有價證券達公告標準",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "8477",
-   "name": "創業家",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司代理發言人異動",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "5321",
-   "name": "美而快",
-   "date": "2026-09-30",
-   "type": "併購",
-   "title": "公告本公司115年08月份自結合併財務報表之負債比率、 流動比率及速動比率",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 9
-  },
-  {
-   "code": "5321",
-   "name": "美而快",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司未來三個月預計之現金收支狀況及上一月份之銀 行融資額度使用情形",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6844",
-   "name": "諾貝兒",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司內部稽核主管異動",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "5439",
-   "name": "高技",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司財務主管、會計主管、公司治理主管暨發言人 異動",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "5439",
-   "name": "高技",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司內部稽核主管異動",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "8171",
-   "name": "天宇",
-   "date": "2026-09-30",
-   "type": "財務",
-   "title": "公告本公司115年8月份自結應收帳款餘額(含已逾期及未逾期) 、占資產及股本比例",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 8
-  },
-  {
-   "code": "4120",
-   "name": "友華",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "本公司處分康霈生技股份有限公司普通股",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "4120",
-   "name": "友華",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "本公司董事會決議處分康霈生技股份有限公司普通股",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "4304",
-   "name": "勝昱",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告本公司董事會通過總經理委任案",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "8084",
-   "name": "巨虹",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司今日召開重大訊息說明記者會新聞稿",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "8084",
-   "name": "巨虹",
-   "date": "2026-09-30",
-   "type": "停復牌",
-   "title": "公告本公司接獲證券櫃檯買賣中心通知列為變更交易方法， 買賣本公司有價證券時應先收足款券始得辦理買賣",
-   "source": "TPEx 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 8
-  },
-  {
-   "code": "6177",
-   "name": "達麗",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代海外子公司DA LI Corridors LLC公告取得美國亞利桑那州商辦",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6949",
-   "name": "沛爾生醫*-創",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司股票面額由「新台幣10元」變更為「新台幣0.5元」， 公告期間：115年08月06日至115年11月05日。",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "1721",
-   "name": "國慶科技",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司名稱由「三晃股份有限公司」更名為 「國慶科技股份有限公司」 ，公告期間：115年07月01日至115年9月30日。",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2072",
-   "name": "世紀風電",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司名稱由「世紀離岸風電設備股份有限公司」更名 為「世紀能源設備股份有限公司」，公告期間：115年8月26日至 115年11月25日。",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2368",
-   "name": "金像電",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "澄清媒體報導",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6579",
-   "name": "研揚",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告本公司董事會決議擬取得及處分有價證券",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6579",
-   "name": "研揚",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "澄清媒體有關本公司之報導",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2524",
-   "name": "京城",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告董事會決議簽訂高雄市左營區新康段25地號個案工程營造契約。",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2516",
-   "name": "新建",
-   "date": "2026-09-30",
-   "type": "重大訂單",
-   "title": "公告本公司得標工程：捷運三鶯線延伸桃園八德段(LB14站 至出土段(含))土建、其他機電及全線軌道統包工程",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 9
-  },
-  {
-   "code": "4722",
-   "name": "國精化",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代重要子公司江門國精合成材料有限公司公告財務主管及 會計主管異動",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "1529",
-   "name": "樂事綠能",
-   "date": "2026-09-30",
-   "type": "併購",
-   "title": "公告本公司115年08月自結合併損益",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 9
-  },
-  {
-   "code": "3008",
-   "name": "大立光",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司擴大採用再生能源",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "3008",
-   "name": "大立光",
-   "date": "2026-09-30",
-   "type": "法說會",
-   "title": "本公司召開法人說明會事宜",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "2497",
-   "name": "怡利電",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "代重要子公司統亞電子科技股份有限公司公告董事會決議 發放股利",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2497",
-   "name": "怡利電",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "代重要子公司統亞電子科技股份有限公司公告董事會決議 盈餘轉增資發行新股",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2497",
-   "name": "怡利電",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "代重要子公司統亞電子科技股份有限公司公告董事會通過 股利基準日",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6230",
-   "name": "尼得科超眾",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告本公司法人董事尼得科株式會社代表人辭任",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2328",
-   "name": "廣宇",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代重要子公司TEAM UNION INTERNATIONAL LIMITED 公告書面股東會重要決議",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2328",
-   "name": "廣宇",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代重要子公司EAST HONEST HOLDINGS LIMITED 公告書面股東會重要決議",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2312",
-   "name": "金寶",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告本公司經理人異動",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "3711",
-   "name": "日月光投控",
-   "date": "2026-09-30",
-   "type": "處分資產",
-   "title": "代子公司環維電子(上海)有限公司公告向日月光集成電路製造(中國)有限公司 取得不動產使用權資產",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "6115",
-   "name": "鎰勝",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司研發主管異動",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2606",
-   "name": "裕民",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告子公司裕民航運(新加坡)公司取得營業用資產之相關資料",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2614",
-   "name": "東森",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司東凱租賃股份有限公司公告新增資金貸與金額 達最近期財務報表淨值百分之二以上",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6472",
-   "name": "保瑞",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代重要子公司保盛藥業股份有限公司公告處分 Megestrol Acetate Oral Suspension藥證 及相關權利案",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2885",
-   "name": "元大金",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "元大金控代子公司元大期貨(香港)公告董事異動事",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "1905",
-   "name": "華紙",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告本公司總經理異動",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "8996",
-   "name": "高力",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "係因有價證券於集中交易市場達公布注意交易資訊標準，故 公布基本資料及相關財務業務等重大訊息，以利投資人區別瞭解。",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "1905",
-   "name": "華紙",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司發言人異動",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "3701",
-   "name": "大眾控",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司廣上科技(廣州)股份有限公司公告背書保證相關事項",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "4119",
-   "name": "旭富",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告本公司法人董事代表人辭任。",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "5607",
-   "name": "遠雄港",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司內部稽核主管留職停薪到期復職",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "4119",
-   "name": "旭富",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司重要營運主管辭職。",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "4119",
-   "name": "旭富",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "代重要子公司新高製藥(股)有限公司公告法人董事代表人辭任。",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "7812",
-   "name": "稜研科技*-創",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "本公司創新板上市掛牌首五個營業日穩定價格操作結果",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6405",
-   "name": "悅城",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "澄清媒體報導",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "3037",
-   "name": "欣興",
-   "date": "2026-09-30",
-   "type": "處分資產",
-   "title": "本公司取得不動產相關訊息",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "6541",
-   "name": "泰福-KY",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司人事異動",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6861",
-   "name": "睿生光電",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "因本公司有價證券於集中交易市場達公布注意交易資訊標準， 故公布相關財務業務等重大訊息，以利投資人區別瞭解",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6541",
-   "name": "泰福-KY",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代重要子公司Tanvex BioPharma USA, Inc.及 台灣泰福生技股份有限公司公告人事異動",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "1216",
-   "name": "統一",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司統一企業(中國)投資有限公司公告取得理財產品",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6165",
-   "name": "浪凡",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告本公司董事長異動",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "7689",
-   "name": "大鵬科CLMX",
-   "date": "2026-09-30",
-   "type": "法說會",
-   "title": "本公司受邀參加富邦證券舉辦之法人說明會。",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "6541",
-   "name": "泰福-KY",
-   "date": "2026-09-30",
-   "type": "增減資",
-   "title": "公告本公司董事會決議私募方式辦理國內 無擔保普通公司債",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "3701",
-   "name": "大眾控",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司廣上科技(廣州)股份有限公司公告 2026年臨時股東會重要決議事項",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "3701",
-   "name": "大眾控",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司廣上科技(廣州)有限公司公告新增自然人監事",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "3701",
-   "name": "大眾控",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "代重要子公司廣上科技(廣州)股份有限公司公告董事長選任",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2890",
-   "name": "永豐金",
-   "date": "2026-09-30",
-   "type": "增減資",
-   "title": "永豐金控公告本公司現金增資發行新股6.4億股之發行條件 及認股基準日等相關事宜(補充公告發行價格等)",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "3701",
-   "name": "大眾控",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "代重要子公司廣上科技(廣州)股份有限公司公告 聘任總經理",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "3711",
-   "name": "日月光投控",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司矽品精密工業(股)公司公告取得廠務工程",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "9933",
-   "name": "中鼎",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代重要子公司俊鼎機械廠(股)公司公告115年第二季除息基準日",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "9941",
-   "name": "裕融",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司公司治理主管、永續長及代理發言人異動",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "1605",
-   "name": "華新",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司研發主管異動",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "7822",
-   "name": "倍利科",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司會計主管異動",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "5292",
-   "name": "華懋",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司重要營運主管職務調整",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "5292",
-   "name": "華懋",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "申請庫藏股買回達一定標準申報-",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2208",
-   "name": "台船",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "台船公司工安意外停工說明。",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2881",
-   "name": "富邦金",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "富邦金控代富邦人壽保險(香港)公告取得 LCP XI (Offshore), L.P.",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6887",
-   "name": "寶綠特-KY",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "取消子公司寶綠特資源再生科技股份有限公司購買土地與廠房 (原於115/05/13公告)",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6887",
-   "name": "寶綠特-KY",
-   "date": "2026-09-30",
-   "type": "增減資",
-   "title": "取消參與子公司寶綠特資源再生科技股份有限公司現金增資 (原於115/05/13公告)",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "2881",
-   "name": "富邦金",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "富邦金控代富邦證創投公告取得「富邦人壽保險股份有限公司」 之使用權資產",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2890",
-   "name": "永豐金",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "永豐金控代子公司永豐金證券公告一年內累積向永豐證創投 取得有價證券交易金額達新台幣三億元以上",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6887",
-   "name": "寶綠特-KY",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告取消115年7月8日董事會決議通過投資設立子公司案。",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6887",
-   "name": "寶綠特-KY",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告本公司董事會通過集團資深副總經理任命案",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6887",
-   "name": "寶綠特-KY",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告本公司董事會通過總管理處總經理任命案",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6887",
-   "name": "寶綠特-KY",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告本公司董事會通過綠色工程事業群總經理任命案",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "1229",
-   "name": "聯華",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "代重要子公司聯華置產(股)公司公告董事會決議 不分派115年第2季股利",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6887",
-   "name": "寶綠特-KY",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告本公司董事會通過綠色材料事業群總經理任命案",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2610",
-   "name": "華航",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司華信航空股份有限公司公告租賃辦公室",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2520",
-   "name": "冠德",
-   "date": "2026-09-30",
-   "type": "法說會",
-   "title": "本公司受邀參加國泰證券舉辦之法人說明會",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "2887",
-   "name": "台新新光金",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "本公司代子公司新光銀行公告向新光人壽保險股份有限公司取得使用權資產",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2912",
-   "name": "統一超",
-   "date": "2026-09-30",
-   "type": "處分資產",
-   "title": "代子公司統一速達股份有限公司公告取得不動產使用權資產",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "2546",
-   "name": "根基",
-   "date": "2026-09-30",
-   "type": "法說會",
-   "title": "本公司受邀參加國泰證券舉辦之法人說明會",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "2881",
-   "name": "富邦金",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "富邦金控代子公司台北富邦商業銀行股份有限公司 公告授信資產之債權處分",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2889",
-   "name": "國票金",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告本公司獨立董事對第九屆董事會第五次會議討論事項 第四案表示保留意見",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "7760",
-   "name": "享溫馨",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司註銷庫藏股辦理變更登記完成",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2002",
-   "name": "中鋼",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告本公司總經理異動",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "1527",
-   "name": "鑽全",
-   "date": "2026-09-30",
-   "type": "增減資",
-   "title": "公告本公司董事會決議通過以私募方式辦理現金增資發行普通股",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "2892",
-   "name": "第一金",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司第一金人壽保險股份有限公司 公告公司治理主管異動",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "1529",
-   "name": "樂事綠能",
-   "date": "2026-09-30",
-   "type": "增減資",
-   "title": "本公司董事會通過對子公司森欣能源股份有限公司現金增資案",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "2368",
-   "name": "金像電",
-   "date": "2026-09-30",
-   "type": "增減資",
-   "title": "公告本公司115年第一次私募普通股收足股款暨增資基準日",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "2892",
-   "name": "第一金",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司第一金人壽保險股份有限公司 公告總機構法令遵循主管異動",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "4958",
-   "name": "臻鼎-KY",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司發行海外第六次無擔保轉換公司債已依中國證監會發布 之「境內企業境外發行證券和上市管理試行辦法」進行備案",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "3311",
-   "name": "閎暉",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "本公司及子公司依「公開發行公司資金貸與及背書保證處理準則」 第二十二條第一項第二款及第三款規定公告",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "3311",
-   "name": "閎暉",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司Xiamen FDK Corporation公告，新增資金貸與 金額達新臺幣一千萬元以上且達本公司最近期財務報表 淨值百分之二以上",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "1527",
-   "name": "鑽全",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告本公司董事會決議召開115年第一次股東臨時會相關事宜",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2610",
-   "name": "華航",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "與先啟資訊系統股份有限公司房屋租賃合約",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2890",
-   "name": "永豐金",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "永豐金證券代子公司永豐證創投公告一年內累積處分有價證券予 永豐金證券交易金額達新臺幣三億元以上",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "3055",
-   "name": "蔚華科",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "代重要子公司蔚華電子科技（上海）有限公司公告 總經理異動案",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "5215",
-   "name": "科嘉-KY",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司蘇州嘉吉/科德/嘉財/艾普來/百宏/嘉皇/嘉駿 公告一年內累積處分同一有價證券達實收資本額20%",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "5215",
-   "name": "科嘉-KY",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司蘇州嘉吉/科德/嘉財/艾普來/百宏/嘉皇/嘉駿 公告一年內累積取得同一有價證券達實收資本額20%",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "1530",
-   "name": "亞崴",
-   "date": "2026-09-30",
-   "type": "增減資",
-   "title": "本公司董事會決議認購鑽全實業股份有限公司 私募普通股。",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "4155",
-   "name": "訊映",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司調整現金股利總額",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2889",
-   "name": "國票金",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "(更正)公告本公司獨立董事對第九屆董事會第五次會議討論事項 第四案表示保留意見",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "3027",
-   "name": "盛達",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "本公司對中國普天信息產業股份有限公司及普天國際貿易 有限公司提付仲裁說明",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "4155",
-   "name": "訊映",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "本公司董事會授權董事長訂定現金股利除息基準日及發放日 等相關事宜",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2891",
-   "name": "中信金",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "代子公司台灣人壽保險股份有限公司公告 解除經理人競業禁止之限制",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2891",
-   "name": "中信金",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "代子公司台灣人壽保險股份有限公司公告董事會決議 擬參與國內公共投資",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2891",
-   "name": "中信金",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "中信金控代子公司台灣人壽保險股份有限公司公告針對 「清水地區自然養生及觀光遊憩園區BOT案」增加投資預算。",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6184",
-   "name": "大豐電",
-   "date": "2026-09-30",
-   "type": "訴訟",
-   "title": "本公司就與全球數位媒體股份有限公司106至109年11月頻道 授權費用爭議之再審訴訟結果說明(補充公告)",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "6573",
-   "name": "虹揚-KY",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告取消本公司原經董事會決議擬與印度Simpson & Co. Ltd.及其集團公司簽署合作意向書",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6184",
-   "name": "大豐電",
-   "date": "2026-09-30",
-   "type": "訴訟",
-   "title": "代子公司台灣數位寬頻有線電視(股)公司公告就與全球數位 媒體股份有限公司106至109年11月頻道授權費用爭議之再審訴訟 結果說明(補充公告)",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "1702",
-   "name": "南僑",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司發言人及代理發言人異動",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6239",
-   "name": "力成",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司買回公司股份執行完畢",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "9933",
-   "name": "中鼎",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司新增背書保證金額達新臺幣三千萬元以上且 逾最近期財務報表淨值百分之五以上者之相關資料。",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "1218",
-   "name": "泰山",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司115年第1次股東臨時會重要決議事項",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2601",
-   "name": "益航",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司新增資金貸與金額達資金貸與及背書保證 處理準則第二十二條第一項第三款公告標準",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2601",
-   "name": "益航",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司First Steamship S.A.公告新增資金貸與金額 達處理準則第22條第一項第三款公告標準",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2601",
-   "name": "益航",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司對子公司新增背書保證達處理準則 第二十五條第一項第二款、第三款、第四款公告標準",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2601",
-   "name": "益航",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "終止本公司與子公司薪昇暘開發(股)公司及非關係人 簽訂新北市土城區永福段55地號之合建契約",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2601",
-   "name": "益航",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "終止本公司與子公司薪昇暘開發(股)公司及非關係人 簽訂新北市土城區永福段70地號之合建契約",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2601",
-   "name": "益航",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "終止本公司與子公司薪昇暘開發(股)公司及非關係人 簽訂新北市土城區永福段73、74地號之合建契約",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2601",
-   "name": "益航",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "本公司擬與子公司薪昇暘開發及關係人台鋼建設 簽訂新北市土城區永福段55、55-1地號三方合作興建契約",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2601",
-   "name": "益航",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "本公司與子公司薪昇暘及關係人台鋼建設簽訂 新北市土城區永福段70、73、74地號三方合作興建契約",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2408",
-   "name": "南亞科",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司取得廠務設備及工程",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "3045",
-   "name": "台灣大",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司台固媒體公告向台灣固網股份有限公司取得一筆使用權資產",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2317",
-   "name": "鴻海",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司富泰華工業(深圳)有限公司公告取得廠房之使用權資產",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2323",
-   "name": "中環",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司取得有價證券",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2317",
-   "name": "鴻海",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司Argyle Holdings Limited公告取得Big Innovation Holdings Limited股份",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2317",
-   "name": "鴻海",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司Big Innovation Holdings Limited公告取得iCana Holdings Ltd.股份",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2317",
-   "name": "鴻海",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司iCana Holdings Ltd.公告取得安科諾科技有限公司股權",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2323",
-   "name": "中環",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司處分有價證券",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "1529",
-   "name": "樂事綠能",
-   "date": "2026-09-30",
-   "type": "增減資",
-   "title": "代重要子公司森欣能源(股)公司決議現金增資發行新股暨 增資基準日",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "6958",
-   "name": "日盛台駿",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司日盛全台通小客車租賃(股)公司依資金貸與及背書保證 處理準則第二十二條第一項第三款公告資金貸與事項",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "5880",
-   "name": "合庫金",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司合作金庫證券股份有限公司公告財務主管 及會計主管異動",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6128",
-   "name": "上福",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司業務部副總異動",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2891",
-   "name": "中信金",
-   "date": "2026-09-30",
-   "type": "處分資產",
-   "title": "代子公司中國信託商業銀行股份有限公司公告 向台灣人壽保險股份有限公司取得不動產使用權資產",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "5880",
-   "name": "合庫金",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "代孫公司合作金庫證券投資顧問股份有限公司公告 第2屆法人代表人董事及監察人名單",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2885",
-   "name": "元大金",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "元大金控代子公司元大銀行公告向元大證券原取得使用權資 產範圍調整",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2891",
-   "name": "中信金",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代台灣人壽公告核准投資 台灣創新資本有限合夥(暫定)",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2891",
-   "name": "中信金",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司台灣人壽公告自115年會計年度開始日後變動會計政策",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2891",
-   "name": "中信金",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "中信金控代子公司台灣人壽保險股份有限公司 公告董事會決議授權總經理洽談租賃及委託興建合約。",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "5880",
-   "name": "合庫金",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "代孫公司合作金庫證券投資顧問股份有限公司公告 第2屆董事長",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "5880",
-   "name": "合庫金",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "代孫公司合作金庫證券投資顧問股份有限公司公告 董事會續聘總經理",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2801",
-   "name": "彰銀",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "本公司參與辦理臺北市中山區長春段一小段764及764-1地號等2筆土地 都市更新案。(補充說明)",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6176",
-   "name": "瑞儀",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司買回股份期間屆滿及執行情形",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "4178",
-   "name": "永笙-KY",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代重要子公司StemCyte, Inc. (美國永生公司)公告向臺灣 衛生福利部食品藥物管理署申請臍帶血細胞製劑REGENECYTE再 生醫療製劑查驗登記(NDA)",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "3041",
-   "name": "揚智",
-   "date": "2026-09-30",
-   "type": "訴訟",
-   "title": "澄清並說明子公司接獲法院之民事裁定書之相關事宜",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "6794",
-   "name": "向榮生技",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "本公司開發中新藥ELIXCYTE-CKD向台灣衛生福利部食品 藥物管理署(TFDA)提出治療慢性腎臟病第II/III期臨床試驗 審查(IND)",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2883",
-   "name": "凱基金",
-   "date": "2026-09-30",
-   "type": "增減資",
-   "title": "公告本公司董事會決議辦理現金增資發行普通股案",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "2883",
-   "name": "凱基金",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "代子公司凱基證券所屬之KGI Capital Asia Limited公告 董事會決議就PT KGI Sekuritas Indonesia股權處分案 簽訂股權買賣契約之第二次增補協議",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "1439",
-   "name": "雋揚",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "(補充)公告本公司董事會決議處分轉投資事業「漢神購物中心股份有限公司」部分股權",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "1439",
-   "name": "雋揚",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司重大訊息說明記者會新聞稿",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2883",
-   "name": "凱基金",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "代子公司凱基人壽公告調整大同大樓都更案都市更新事業 計畫及權利變換計畫(第二次修正)",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "6695",
-   "name": "芯鼎",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司執行長辭職案",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "5244",
-   "name": "弘凱",
-   "date": "2026-09-30",
-   "type": "人事",
-   "title": "公告本公司總經理及子公司弘凱光電(深圳) 有限公司總經理異動",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "5244",
-   "name": "弘凱",
-   "date": "2026-09-30",
-   "type": "其他",
-   "title": "公告本公司發言人異動",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 5
-  },
-  {
-   "code": "2885",
-   "name": "元大金",
-   "date": "2026-09-30",
-   "type": "處分資產",
-   "title": "元大金控代子公司元大證金更正公告與利害關係人共同辦理 自有不動產都市更新案權利變換計畫",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "2885",
-   "name": "元大金",
-   "date": "2026-09-30",
-   "type": "處分資產",
-   "title": "元大金控代子公司元大證券更正公告與利害關係人共同辦理 自有不動產都市更新案權利變換計畫",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "2885",
-   "name": "元大金",
-   "date": "2026-09-30",
-   "type": "處分資產",
-   "title": "元大金控代子公司元大銀行更正公告與利害關係人共同辦理 自有不動產都市更新案權利變換計畫",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "2885",
-   "name": "元大金",
-   "date": "2026-09-30",
-   "type": "處分資產",
-   "title": "元大金控代子公司元大投信更正公告與利害關係人共同辦理 自有不動產都市更新案權利變換計畫",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
-  },
-  {
-   "code": "3447",
-   "name": "展達",
-   "date": "2026-09-30",
-   "type": "訴訟",
-   "title": "代子公司展達通訊(蘇州)有限公司公告民事訴訟案之一審訴訟結果",
-   "source": "TWSE 重大訊息",
-   "url": "https://mops.twse.com.tw/mops/web/t05st01",
-   "importance": 7
   }
  ]
 }
