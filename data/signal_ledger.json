@@ -2,8 +2,8 @@
  "meta": {
   "created_at": "2026-10-11T14:17:33.521387+08:00",
   "schema_note": "B19 前瞻訊號台帳（非回測）：每筆在事件發生後 4 日內事前寫入，寫入後內容不可修改；entry_close 為寫入日之後第一個交易日收盤（避免前視）；returns.t5/t20/t60 由 update_signal_ledger_returns.py 只回填 null 欄位。status=待驗證線索 者不得影響任何評分。規格 research/B19_SIGNAL_LEDGER_SPEC.md。非投資建議。",
-  "last_build_at": "2026-12-30T01:18:11.107313+08:00",
-  "total_signals": 8481,
+  "last_build_at": "2026-12-30T02:24:09.045531+08:00",
+  "total_signals": 8515,
   "source": ".github/scripts/build_signal_ledger.py（讀 events.json L1＋news.json L3＋price_history.json）",
   "last_returns_backfill_at": "2026-12-29T19:36:20.995272+08:00",
   "entry_skipped": {
@@ -356750,6 +356750,1161 @@
    "anchor_trade_date": "2026-12-29",
    "weight": 1.0,
    "ref_close": 2140.0,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "549047f3d254894c",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "8941",
+   "event_date": "2026-12-28",
+   "title": "公告本公司受邀參加宏遠證券舉辦之線上法說會",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0024,
+   "pre_vol_spike": 0.758,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 42.4,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "d92722fc5eb2bd71",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "6496",
+   "event_date": "2026-12-28",
+   "title": "公告本公司受邀參加玉山金控舉辦之法人說明會",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0364,
+   "pre_vol_spike": 1.366,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 18.65,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "a7fb3663a4969682",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "3597",
+   "event_date": "2026-12-28",
+   "title": "本公司受邀參加德信證券舉辦之法人說明會",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0547,
+   "pre_vol_spike": 0.513,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 27.8,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "4f4d3d01924a2214",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "6791",
+   "event_date": "2026-12-28",
+   "title": "本公司受邀參加富邦證券所舉辦之法說會",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.011,
+   "pre_vol_spike": 0.187,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 93.0,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "e8e12a1d89d18ad1",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "3339",
+   "event_date": "2026-12-28",
+   "title": "公告本公司受邀參加福邦證券舉辦之線上法人說明會",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0,
+   "pre_vol_spike": 0.896,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 25.95,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "b4c60b107cc06d05",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "3303",
+   "event_date": "2026-12-28",
+   "title": "本公司受邀參加福邦證券舉辦之線上法人說明會",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0071,
+   "pre_vol_spike": 0.594,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 49.5,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "5b9b65644c2caf0f",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "5328",
+   "event_date": "2026-12-28",
+   "title": "本公司受邀參加福邦證券舉辦之線上法人說明會",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0791,
+   "pre_vol_spike": 0.572,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 32.35,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "13b91b3a9c875173",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "9960",
+   "event_date": "2026-12-28",
+   "title": "本公司受邀參加元大證券舉辦之線上法人說明會",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0119,
+   "pre_vol_spike": 0.273,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-16",
+   "weight": 1.0,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "6d9eb364e7e71d47",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "處分資產",
+   "code": "5530",
+   "event_date": "2026-12-28",
+   "title": "公告本公司向關係人取得不動產使用權資產",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0414,
+   "pre_vol_spike": 0.562,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 41.6,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "3465080156b2a02e",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "3630",
+   "event_date": "2026-12-28",
+   "title": "公告本公司訂於115年12月29日召開法人說明會",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0327,
+   "pre_vol_spike": 0.757,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 20.6,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "087ff1d4d8c2354b",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "5202",
+   "event_date": "2026-12-28",
+   "title": "公告本公司將於115年12月29日召開法人說明會",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0724,
+   "pre_vol_spike": 0.406,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 14.2,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "0d777df3b3fef3b6",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "6590",
+   "event_date": "2026-12-28",
+   "title": "本公司受邀參加富邦證券舉辦之法人說明會",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0711,
+   "pre_vol_spike": 0.575,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 208.0,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "d44d4253040285db",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "併購",
+   "code": "3523",
+   "event_date": "2026-12-28",
+   "title": "公告本公司115年11月份自結合併財務報告之公告流動比率、 速動比率及負債比率",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.07,
+   "pre_vol_spike": 1.569,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 11.3,
+   "ref_close_date": "2026-12-28",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "fc2ba549063a0025",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "6721",
+   "event_date": "2026-12-28",
+   "title": "公告本公司將於115年12月29日舉行法人說明會",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0233,
+   "pre_vol_spike": 0.741,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 46.5,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "a8bdb9c7b71ddc32",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "6198",
+   "event_date": "2026-12-28",
+   "title": "瑞築受邀參加台新證券舉辦之線上法說會",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0128,
+   "pre_vol_spike": 3.824,
+   "reflected": "fresh",
+   "pre_volume_spike": true,
+   "anchor_trade_date": "2026-12-24",
+   "weight": 0.5,
+   "ref_close": 19.3,
+   "ref_close_date": "2026-12-24",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "57e2751b308bf880",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "訴訟",
+   "code": "4413",
+   "event_date": "2026-12-28",
+   "title": "公告本公司接獲臺灣高等法院就投保中心提起之民事損害 賠償訴訟更二審判決",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0778,
+   "pre_vol_spike": 0.232,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-23",
+   "weight": 1.0,
+   "ref_close": 15.7,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "12c07889224b04b5",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "法說會",
+   "code": "8436",
+   "event_date": "2026-12-28",
+   "title": "本公司受邀參加凱基證券舉辦之法人說明會",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0183,
+   "pre_vol_spike": 1.569,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 96.3,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "8ec093b047b73208",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "訴訟",
+   "code": "3252",
+   "event_date": "2026-12-28",
+   "title": "公告本公司接獲最高法院民事裁定，鄭金鴻所提抗告遭駁回",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0071,
+   "pre_vol_spike": 1.149,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 1.0,
+   "ref_close": 14.35,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "df6646669324c93e",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "處分資產",
+   "code": "5903",
+   "event_date": "2026-12-28",
+   "title": "代重要子公司全台物流股份有限公司公告取得不動產使用權資產",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0187,
+   "pre_vol_spike": 6.152,
+   "reflected": "fresh",
+   "pre_volume_spike": true,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 0.5,
+   "ref_close": 190.5,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "5a4429dd5ef541c1",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L1",
+   "source": "TPEx 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "處分資產",
+   "code": "5903",
+   "event_date": "2026-12-28",
+   "title": "代子公司日翊文化行銷股份有限公司公告取得不動產使用權資產",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0187,
+   "pre_vol_spike": 6.152,
+   "reflected": "fresh",
+   "pre_volume_spike": true,
+   "anchor_trade_date": "2026-12-28",
+   "weight": 0.5,
+   "ref_close": 190.5,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "abff501e20b67da1",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/11162/9969615",
+   "type": "媒體報導",
+   "code": "2412",
+   "event_date": "2026-12-30",
+   "title": "電信業備戰跨年夜 中華電5G A+首度進駐跨年場域",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0029,
+   "pre_vol_spike": 0.45,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-29",
+   "weight": 1.0,
+   "ref_close": 172.0,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "e49f3fc0342a0521",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E6%AD%B7%E5%8F%B2%E5%9B%9E%E6%B8%AC%E7%A4%BA%E8%AD%A6%E7%BE%8E%E8%82%A12027%E6%81%90%E8%BF%8E%E5%8B%95%E7%9B%AA-%E5%B0%88%E5%AE%B6%E6%8F%902%E6%8B%9B%E5%8C%96%E8%A7%A3%E5%8D%87%E6%81%AF%E7%86%8A%E5%B8%82%E9%A2%A8%E9%9A%AA-161118187.html",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2026-12-30",
+   "title": "歷史回測示警美股2027恐迎動盪 專家提2招化解升息熊市風險",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0085,
+   "pre_vol_spike": 0.576,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-29",
+   "weight": 1.0,
+   "ref_close": 46.65,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "16f20aa478d1a5b6",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E6%A0%BC%E6%96%AF%E7%A7%91%E6%8A%80-%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8%E8%91%A3%E4%BA%8B%E6%9C%83%E6%B1%BA%E8%AD%B0%E8%BE%A6%E7%90%86115%E5%B9%B4%E5%BA%A6%E7%8F%BE%E9%87%91%E5%A2%9E%E8%B3%87%E7%99%BC%E8%A1%8C%E6%96%B0%E8%82%A1%E6%A1%88-%E8%AA%BF%E6%95%B4%E7%99%BC%E8%A1%8C%E8%82%A1%E6%95%B8-160400750.html",
+   "type": "媒體報導",
+   "code": "6940",
+   "event_date": "2026-12-30",
+   "title": "格斯科技* 公告本公司董事會決議辦理115年度現金增資發行新股案(調整發行股數)",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0089,
+   "pre_vol_spike": 0.86,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2024-12-31",
+   "weight": 1.0,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "4f588bdb832499e1",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E6%A0%BC%E6%96%AF%E7%A7%91%E6%8A%80-%E5%85%AC%E5%91%8A%E6%9C%AC%E5%85%AC%E5%8F%B8%E8%B2%A1%E5%8B%99%E4%B8%BB%E7%AE%A1-%E5%85%AC%E5%8F%B8%E6%B2%BB%E7%90%86%E4%B8%BB%E7%AE%A1%E5%8F%8A%E6%9C%83%E8%A8%88%E4%B8%BB%E7%AE%A1%E7%95%B0%E5%8B%95%E6%A1%88-160300110.html",
+   "type": "媒體報導",
+   "code": "6940",
+   "event_date": "2026-12-30",
+   "title": "格斯科技* 公告本公司財務主管、公司治理主管及會計主管異動案",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0089,
+   "pre_vol_spike": 0.86,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2024-12-31",
+   "weight": 1.0,
+   "ref_close": null,
+   "ref_close_date": null,
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "782c0c917dcc9cf8",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/11074/9969413",
+   "type": "媒體報導",
+   "code": "6599",
+   "event_date": "2026-12-29",
+   "title": "普達系統明年營收向上",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.4255,
+   "pre_vol_spike": 0.775,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-29",
+   "weight": 1.0,
+   "ref_close": 21.6,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "73a275acfa96d0e3",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/11074/9969300",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2026-12-29",
+   "title": "加百裕 BBU 擬2027量產",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0085,
+   "pre_vol_spike": 0.576,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-29",
+   "weight": 1.0,
+   "ref_close": 46.65,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "e2252e9a6f25ad2d",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/11074/9969300",
+   "type": "媒體報導",
+   "code": "3323",
+   "event_date": "2026-12-29",
+   "title": "加百裕 BBU 擬2027量產",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0693,
+   "pre_vol_spike": 0.725,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-29",
+   "weight": 1.0,
+   "ref_close": 23.15,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "9b59012fa0ebdb6a",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/11074/9969334",
+   "type": "媒體報導",
+   "code": "6697",
+   "event_date": "2026-12-29",
+   "title": "東捷資訊搶資安商機 將導入後量子密碼技術",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0363,
+   "pre_vol_spike": 1.429,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-29",
+   "weight": 1.0,
+   "ref_close": 71.6,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "c9ecb192baeadfa1",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9969491",
+   "type": "媒體報導",
+   "code": "1314",
+   "event_date": "2026-12-29",
+   "title": "中石化高雄亞灣土地未脫標 持續推進資產活化",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0219,
+   "pre_vol_spike": 0.856,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-29",
+   "weight": 1.0,
+   "ref_close": 7.01,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "3121589739ec8e73",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9969484",
+   "type": "媒體報導",
+   "code": "2454",
+   "event_date": "2026-12-29",
+   "title": "最大韭菜？皇翔短短一周處分250張聯發科股票 損失近1億元",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0405,
+   "pre_vol_spike": 0.558,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-29",
+   "weight": 1.0,
+   "ref_close": 3675.0,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "c63d5f8b0667b74a",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9969451",
+   "type": "媒體報導",
+   "code": "8028",
+   "event_date": "2026-12-29",
+   "title": "昇陽半導體董事會核准20.95億元預算 購置生產設備",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.049,
+   "pre_vol_spike": 0.857,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-29",
+   "weight": 1.0,
+   "ref_close": 136.0,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "59da00c7a4d202ca",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L3",
+   "source": "中央社財經",
+   "source_id": "https://www.cna.com.tw/news/afe/202612290317.aspx",
+   "type": "媒體報導",
+   "code": "8028",
+   "event_date": "2026-12-29",
+   "title": "昇陽半導體董事會核准20.95億元預算 購置生產設備",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.049,
+   "pre_vol_spike": 0.857,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-29",
+   "weight": 1.0,
+   "ref_close": 136.0,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "4adff95209c3c9d3",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9969407",
+   "type": "媒體報導",
+   "code": "6697",
+   "event_date": "2026-12-29",
+   "title": "東捷資訊強化 AI 資安布局 宣布聯手奧登資訊",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0363,
+   "pre_vol_spike": 1.429,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-29",
+   "weight": 1.0,
+   "ref_close": 71.6,
+   "ref_close_date": "2026-12-29",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "c60925a7750cd467",
+   "recorded_at": "2026-12-30T02:24:09.045531+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9969404",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2026-12-29",
+   "title": "普鴻法說會／聚焦 PQC、資安國造市場 2027營運動能再升溫",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0085,
+   "pre_vol_spike": 0.576,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-29",
+   "weight": 1.0,
+   "ref_close": 46.65,
    "ref_close_date": "2026-12-29",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
    "entry_close": null,
