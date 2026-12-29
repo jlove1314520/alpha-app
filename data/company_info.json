@@ -33,7 +33,7 @@
       "generated_at": "2026-09-29T23:33:27.123025+08:00"
     },
     "official_industry_2026_10_13": {
-      "applied_at": "2026-12-22T06:41:54+08:00",
+      "applied_at": "2026-12-29T08:16:31+08:00",
       "sources": [
         "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
         "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O",
@@ -42,17 +42,17 @@
       ],
       "note": "官方清單內的上市／上櫃／興櫃公司 industry 改用官方產業別代碼對應名稱；清單外（ETF 等）維持原值。腳本 scripts/apply_official_industry.py。",
       "counts": {
-        "twse_t187ap03_L": 1101,
+        "twse_t187ap03_L": 1102,
+        "added_company": 2,
+        "changed": 2,
         "tpex_t187ap03_O": 903,
-        "tpex_t187ap03_R": 376,
-        "added_company": 4,
-        "changed": 4
+        "tpex_t187ap03_R": 375
       },
       "unknown_codes": {},
       "code_name_conflicts": {},
       "ambiguity_before": {
         "label_differs_from_official": 0,
-        "missing": 4,
+        "missing": 2,
         "codes_with_multiple_spellings": 0,
         "extra_spellings": 0,
         "examples": {}
@@ -24593,6 +24593,18 @@
       "name": "欣亞",
       "industry": "資訊服務業",
       "industry_code": "30",
+      "industry_source": "tpex_t187ap03_R"
+    },
+    "7874": {
+      "name": "禾碩康-KY",
+      "industry": "其他",
+      "industry_code": "20",
+      "industry_source": "twse_t187ap03_L"
+    },
+    "7986": {
+      "name": "長聯科技",
+      "industry": "生技醫療",
+      "industry_code": "22",
       "industry_source": "tpex_t187ap03_R"
     }
   }
