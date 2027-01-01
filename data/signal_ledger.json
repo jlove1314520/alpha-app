@@ -2,8 +2,8 @@
  "meta": {
   "created_at": "2026-10-11T14:17:33.521387+08:00",
   "schema_note": "B19 前瞻訊號台帳（非回測）：每筆在事件發生後 4 日內事前寫入，寫入後內容不可修改；entry_close 為寫入日之後第一個交易日收盤（避免前視）；returns.t5/t20/t60 由 update_signal_ledger_returns.py 只回填 null 欄位。status=待驗證線索 者不得影響任何評分。規格 research/B19_SIGNAL_LEDGER_SPEC.md。非投資建議。",
-  "last_build_at": "2027-01-01T02:19:10.385888+08:00",
-  "total_signals": 8698,
+  "last_build_at": "2027-01-01T10:16:46.905813+08:00",
+  "total_signals": 8713,
   "source": ".github/scripts/build_signal_ledger.py（讀 events.json L1＋news.json L3＋price_history.json）",
   "last_returns_backfill_at": "2027-01-01T01:15:27.653667+08:00",
   "entry_skipped": {
@@ -365600,6 +365600,545 @@
    "anchor_trade_date": "2026-12-31",
    "weight": 1.0,
    "ref_close": 2150.0,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "571f3114747c9664",
+   "recorded_at": "2027-01-01T10:16:46.905813+08:00",
+   "layer": "L3",
+   "source": "經濟日報焦點",
+   "source_id": "https://money.udn.com/money/story/5599/9974020",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2027-01-01",
+   "title": "金融時報2027十大預測 世界主要央行年底將降息、荷莫茲海峽不會完全重啟、日圓看升…",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0021,
+   "pre_vol_spike": 0.563,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 47.0,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "66e65071fe3eb42e",
+   "recorded_at": "2027-01-01T10:16:46.905813+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9974038",
+   "type": "媒體報導",
+   "code": "2308",
+   "event_date": "2027-01-01",
+   "title": "台灣環保節能教父 台達電鄭崇華辭世",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.1263,
+   "pre_vol_spike": 0.598,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 1115.0,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "171cdb0cbae313ec",
+   "recorded_at": "2027-01-01T10:16:46.905813+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9974062",
+   "type": "媒體報導",
+   "code": "2308",
+   "event_date": "2027-01-01",
+   "title": "台達電世代交替 鄭崇華寫下接班教科書",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.1263,
+   "pre_vol_spike": 0.598,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 1115.0,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "fe6f718cbdcb35b4",
+   "recorded_at": "2027-01-01T10:16:46.905813+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9974042",
+   "type": "媒體報導",
+   "code": "2308",
+   "event_date": "2027-01-01",
+   "title": "台達電鄭崇華重砲預言 封存核四Stupid",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.1263,
+   "pre_vol_spike": 0.598,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 1115.0,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "23ac46faa8dd84c2",
+   "recorded_at": "2027-01-01T10:16:46.905813+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9974044",
+   "type": "媒體報導",
+   "code": "2308",
+   "event_date": "2027-01-01",
+   "title": "台達電鄭崇華愛地球...催動永續轉型",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.1263,
+   "pre_vol_spike": 0.598,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 1115.0,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "a22c7c253015dd2f",
+   "recorded_at": "2027-01-01T10:16:46.905813+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5607/9974052",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2027-01-01",
+   "title": "台股2026飆漲近萬點 2027挑戰連五紅",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0021,
+   "pre_vol_spike": 0.563,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 47.0,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "5b2ead39c52c88f3",
+   "recorded_at": "2027-01-01T10:16:46.905813+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/11162/9974024",
+   "type": "媒體報導",
+   "code": "7765",
+   "event_date": "2027-01-01",
+   "title": "美國加速淘汰高風險加密技術 資安商機升溫 中華資安、創泓等台廠受惠",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.2652,
+   "pre_vol_spike": 1.181,
+   "reflected": "caution",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 0.5,
+   "ref_close": 854.0,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "2563a33dcd3f0cb2",
+   "recorded_at": "2027-01-01T10:16:46.905813+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E7%87%9F%E5%BB%BA%E7%A7%91%E6%8A%80%E5%91%8A%E5%88%A5%E5%96%AE%E6%89%93%E7%8D%A8%E9%AC%A5-%E5%A4%96%E5%AA%92%E4%BC%B0-2027-%E5%B9%B4%E8%BF%8E%E5%8B%99%E5%AF%A6%E6%95%B4%E5%90%88%E6%BD%AE-173213749.html",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2027-01-01",
+   "title": "營建科技告別單打獨鬥 外媒估 2027 年迎務實整合潮",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0021,
+   "pre_vol_spike": 0.563,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 47.0,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "2b1cb3393af3c2d2",
+   "recorded_at": "2027-01-01T10:16:46.905813+08:00",
+   "layer": "L3",
+   "source": "經濟日報焦點",
+   "source_id": "https://money.udn.com/money/story/5599/9974232",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2027-01-01",
+   "title": "新加坡濱海灣跨年煙火秀迎2027 國際遊客嗨慶新年",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0021,
+   "pre_vol_spike": 0.563,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 47.0,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "b06e37309dbc8fe3",
+   "recorded_at": "2027-01-01T10:16:46.905813+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5607/9973766",
+   "type": "媒體報導",
+   "code": "2301",
+   "event_date": "2027-01-01",
+   "title": "AI電源商機5年估成長93倍！800V高壓直流成新趨勢 光寶科等6檔台股受矚",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.1418,
+   "pre_vol_spike": 1.207,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 229.5,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "27659d08f296b3d9",
+   "recorded_at": "2027-01-01T10:16:46.905813+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5607/9974023",
+   "type": "媒體報導",
+   "code": "2454",
+   "event_date": "2027-01-01",
+   "title": "半導體三強市值暴增 台積、聯發科、日月光投控去年共成長逾20兆元",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0655,
+   "pre_vol_spike": 0.58,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 3740.0,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "2dc951692bd04393",
+   "recorded_at": "2027-01-01T10:16:46.905813+08:00",
+   "layer": "L3",
+   "source": "經濟日報證券",
+   "source_id": "https://money.udn.com/money/story/5607/9974023",
+   "type": "媒體報導",
+   "code": "3711",
+   "event_date": "2027-01-01",
+   "title": "半導體三強市值暴增 台積、聯發科、日月光投控去年共成長逾20兆元",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0292,
+   "pre_vol_spike": 0.511,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 511.0,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "49093b0e073b1910",
+   "recorded_at": "2027-01-01T10:16:46.905813+08:00",
+   "layer": "L3",
+   "source": "中央社財經",
+   "source_id": "https://www.cna.com.tw/news/ahel/202701010002.aspx",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2027-01-01",
+   "title": "台北101跨年煙火迎2027 五大章節點亮夜空",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0021,
+   "pre_vol_spike": 0.563,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 47.0,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "be5648aca8157a37",
+   "recorded_at": "2027-01-01T10:16:46.905813+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/0056%E5%AD%98%E5%88%B0%E6%9C%88%E9%A0%983%E8%90%AC%E5%B0%B1%E9%80%80%E4%BC%91-%E4%BB%96%E5%9B%9E%E6%B8%AC16%E6%AC%A1%E5%9A%87%E5%A3%9E-5%E6%AC%A1%E7%AC%AC-%E5%B9%B4%E5%B0%B1%E5%A4%B1%E6%95%97-153000814.html",
+   "type": "媒體報導",
+   "code": "0056",
+   "event_date": "2026-12-31",
+   "title": "0056存到月領3萬就退休？ 他回測16次嚇壞：5次第一年就失敗",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0257,
+   "pre_vol_spike": 0.514,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 45.46,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "85699fbefecdc371",
+   "recorded_at": "2027-01-01T10:16:46.905813+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9974009",
+   "type": "媒體報導",
+   "code": "7869",
+   "event_date": "2026-12-31",
+   "title": "前3季就賺一股本！從樹林鐵皮屋到國際認證配電盤，宏于電機如何讓大廠刻上它名字？",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0029,
+   "pre_vol_spike": 1.033,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 171.0,
    "ref_close_date": "2026-12-31",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
    "entry_close": null,
