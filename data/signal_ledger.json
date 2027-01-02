@@ -2,8 +2,8 @@
  "meta": {
   "created_at": "2026-10-11T14:17:33.521387+08:00",
   "schema_note": "B19 前瞻訊號台帳（非回測）：每筆在事件發生後 4 日內事前寫入，寫入後內容不可修改；entry_close 為寫入日之後第一個交易日收盤（避免前視）；returns.t5/t20/t60 由 update_signal_ledger_returns.py 只回填 null 欄位。status=待驗證線索 者不得影響任何評分。規格 research/B19_SIGNAL_LEDGER_SPEC.md。非投資建議。",
-  "last_build_at": "2027-01-02T02:38:13.825294+08:00",
-  "total_signals": 8772,
+  "last_build_at": "2027-01-02T10:19:18.510810+08:00",
+  "total_signals": 8785,
   "source": ".github/scripts/build_signal_ledger.py（讀 events.json L1＋news.json L3＋price_history.json）",
   "last_returns_backfill_at": "2027-01-02T01:26:04.385572+08:00",
   "entry_skipped": {
@@ -368196,6 +368196,473 @@
    "anchor_trade_date": "2026-12-31",
    "weight": 1.0,
    "ref_close": 2150.0,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "145f2418ce1d316a",
+   "recorded_at": "2027-01-02T10:19:18.510810+08:00",
+   "layer": "L1",
+   "source": "TWSE 重大訊息",
+   "source_id": "https://mops.twse.com.tw/mops/web/t05st01",
+   "type": "併購",
+   "code": "2402",
+   "event_date": "2027-01-01",
+   "title": "公告本公司自行結算115年12月合併營收約新台幣11.53億元。",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0443,
+   "pre_vol_spike": 0.498,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 41.25,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "b6dbe7d5055a13e3",
+   "recorded_at": "2027-01-02T10:19:18.510810+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/2027%E5%B9%B4ai%E8%82%A1%E6%80%8E%E9%BA%BC%E9%81%B8-%E6%99%A8%E6%98%9F%E6%AC%BD%E9%BB%9E12%E6%AA%94-%E4%BC%B0%E5%80%BC%E5%81%8F%E4%BD%8E-%E5%90%8D%E5%96%AE-%E5%8F%B0%E7%A9%8D%E9%9B%BB-230000737.html",
+   "type": "媒體報導",
+   "code": "2330",
+   "event_date": "2027-01-02",
+   "title": "2027年AI股怎麼選？晨星欽點12檔「估值偏低」名單 台積電、輝達全上榜",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0412,
+   "pre_vol_spike": 0.538,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 2150.0,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "7d2ab6ceb804a437",
+   "recorded_at": "2027-01-02T10:19:18.510810+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/ces-2027%E4%B8%8B%E9%80%B1%E7%99%BB%E5%A0%B4-%E8%8B%B1%E7%89%B9%E7%88%BEnova-lake%E8%88%87%E4%BA%BA%E5%BD%A2%E6%A9%9F%E5%99%A8%E4%BA%BA%E6%88%90%E7%84%A6%E9%BB%9E-224701311.html",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2027-01-02",
+   "title": "CES 2027下週登場 英特爾Nova Lake與人形機器人成焦點",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0021,
+   "pre_vol_spike": 0.563,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 47.0,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "360e57692954be25",
+   "recorded_at": "2027-01-02T10:19:18.510810+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/two%E5%9F%B7%E8%A1%8C%E9%95%B7%E6%94%9C%E6%89%8B%E9%81%8A%E6%88%B2%E5%A4%A7%E7%8D%8E%E5%89%B5%E8%BE%A6%E4%BA%BA-%E5%B0%87%E6%96%BCces-2027%E6%8E%A2%E8%A8%8E%E4%BA%92%E5%8B%95%E5%A8%9B%E6%A8%82%E6%9C%AA%E4%BE%86-224631577.html",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2027-01-02",
+   "title": "Take-Two執行長攜手遊戲大獎創辦人 將於CES 2027探討互動娛樂未來",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0021,
+   "pre_vol_spike": 0.563,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 47.0,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "ae78c485de4d37fc",
+   "recorded_at": "2027-01-02T10:19:18.510810+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E7%88%86%E6%96%99%E7%A8%B1%E4%BB%BB%E5%A4%A9%E5%A0%822027%E9%A6%96%E5%A0%B4direct%E5%B0%87%E6%96%BC2%E6%9C%88%E7%99%BB%E5%A0%B4-%E6%96%B03d%E7%91%AA%E5%88%A9%E6%AD%90%E6%81%90%E7%BC%BA%E5%B8%AD-222852099.html",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2027-01-02",
+   "title": "爆料稱任天堂2027首場Direct將於2月登場 新3D瑪利歐恐缺席",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0021,
+   "pre_vol_spike": 0.563,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 47.0,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "cb80683d66af7a6a",
+   "recorded_at": "2027-01-02T10:19:18.510810+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/0050%E5%A5%97%E5%9C%A8116%E5%85%83%E5%B1%B1%E9%A0%82-%E9%9D%A02%E6%8B%9B%E5%8D%8A%E5%B9%B4%E5%9B%9E%E6%9C%AC-%E5%88%86%E6%9E%90%E5%B8%AB%E6%95%99%E7%B5%82%E6%A5%B5%E8%A7%A3%E6%B3%95-220530233.html",
+   "type": "媒體報導",
+   "code": "0050",
+   "event_date": "2027-01-02",
+   "title": "0050套在116元山頂！靠2招半年回本？分析師教終極解法",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0442,
+   "pre_vol_spike": 0.532,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 90.9,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "d8dde5cb13bbdec9",
+   "recorded_at": "2027-01-02T10:19:18.510810+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9975623",
+   "type": "媒體報導",
+   "code": "2211",
+   "event_date": "2027-01-02",
+   "title": "張榮發辭世十年爭產仍未歇 長榮鋼遭告再掀張家攻防",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0051,
+   "pre_vol_spike": 0.531,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 78.4,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "135d5147a6bdeed5",
+   "recorded_at": "2027-01-02T10:19:18.510810+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/2026%E5%B9%B4%E5%90%AB%E6%81%AF%E7%B8%BE%E6%95%88%E6%A6%9C-0050-00878%E8%A2%AB%E6%93%A0%E6%8E%89-00927-00891-213230978.html",
+   "type": "媒體報導",
+   "code": "0050",
+   "event_date": "2027-01-02",
+   "title": "2026年含息績效榜》0050、00878被擠掉！00927、00891、00888...10檔獲利逾5成 達人：投百萬入帳62萬元",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0442,
+   "pre_vol_spike": 0.532,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 90.9,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "340774690e305d96",
+   "recorded_at": "2027-01-02T10:19:18.510810+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/%E5%8D%97%E4%BA%9E%E7%A7%91569%E5%85%83-272%E5%85%83%E8%B7%8C%E7%BF%BB%E4%BA%86-%E6%9D%9C%E9%87%91%E9%BE%8D%E6%9B%9D%E8%B2%B7%E9%80%B2%E6%88%90%E6%9C%AC%E5%83%B9-%E5%BC%B5%E9%83%BD%E4%B8%8D%E8%B3%A3-%E8%A4%87%E8%A3%BD%E8%88%AA%E6%B5%B7%E7%8E%8B%E6%A8%A1%E5%BC%8F-210930490.html",
+   "type": "媒體報導",
+   "code": "2408",
+   "event_date": "2027-01-02",
+   "title": "南亞科569元→272元跌翻了！杜金龍曝買進成本價「一張都不賣」 複製航海王模式：領高股息等復甦",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": true,
+    "independent_l3_sources": [
+     "Yahoo股市"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": -0.0145,
+   "pre_vol_spike": 0.682,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 272.5,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "85ea76e6a80d4bad",
+   "recorded_at": "2027-01-02T10:19:18.510810+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/2027%E5%A4%96%E8%B3%87%E6%AD%B8%E9%9A%8A%E7%AC%AC-%E6%A7%8D-4%E6%AA%94%E5%BC%B7%E6%A3%92%E8%A2%AB%E9%BB%9E%E5%90%8D-%E8%AA%B0%E5%85%88%E5%99%B4%E5%87%BA%E4%B8%BB%E5%8D%87%E6%AE%B5-210530534.html",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2027-01-02",
+   "title": "2027外資歸隊第一槍？4檔強棒被點名 誰先噴出主升段",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0021,
+   "pre_vol_spike": 0.563,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 47.0,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "467d3253dd5d59dc",
+   "recorded_at": "2027-01-02T10:19:18.510810+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/2027%E5%B1%85%E5%AE%B6%E9%A2%A8%E6%B0%B4%E5%90%89%E4%BD%8D%E5%87%BA%E7%88%90-%E4%B9%9D%E7%B4%AB%E5%85%A5%E4%B8%AD%E5%AE%AE-%E8%B2%A1%E4%BD%8D-%E6%96%87%E6%98%8C%E4%BD%8D-%E8%B2%B4%E4%BA%BA%E4%BD%8D-202500902.html",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2027-01-02",
+   "title": "2027居家風水吉位出爐！九紫入中宮 財位、文昌位、貴人位一次掌握",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0021,
+   "pre_vol_spike": 0.563,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 47.0,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "5e474ab5fcd2b3a5",
+   "recorded_at": "2027-01-02T10:19:18.510810+08:00",
+   "layer": "L3",
+   "source": "Yahoo股市",
+   "source_id": "https://tw.stock.yahoo.com/news/ai-%E4%BB%A3%E7%90%86%E6%94%BB%E6%93%8A%E4%B8%89%E5%B0%8F%E6%99%82%E6%94%BB%E7%A0%B4%E9%98%B2%E7%B7%9A-%E8%B3%87%E5%AE%89%E6%A9%9F%E6%A7%8B%E7%99%BC%E5%B8%83-2027-%E5%B9%B4%E4%B8%83%E5%A4%A7%E5%A8%81%E8%84%85%E9%A0%90%E6%B8%AC-192351843.html",
+   "type": "媒體報導",
+   "code": "2027",
+   "event_date": "2027-01-02",
+   "title": "AI 代理攻擊三小時攻破防線 資安機構發布 2027 年七大威脅預測",
+   "status": "訊號",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "Yahoo股市",
+     "中央社財經",
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0021,
+   "pre_vol_spike": 0.563,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 47.0,
+   "ref_close_date": "2026-12-31",
+   "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
+   "entry_close": null,
+   "entry_date": null,
+   "returns": {
+    "t5": null,
+    "t20": null,
+    "t60": null
+   }
+  },
+  {
+   "id": "0715d01e92449805",
+   "recorded_at": "2027-01-02T10:19:18.510810+08:00",
+   "layer": "L3",
+   "source": "經濟日報產業",
+   "source_id": "https://money.udn.com/money/story/5612/9975480",
+   "type": "媒體報導",
+   "code": "2356",
+   "event_date": "2027-01-02",
+   "title": "SpaceX 新模型 Grok 5 評測超越Gemini 鴻海、緯創、英業達等可望受惠",
+   "status": "待驗證線索",
+   "cross_validation": {
+    "l1_l2_corroborated": false,
+    "independent_l3_sources": [
+     "經濟日報"
+    ],
+    "own_data": "not_implemented"
+   },
+   "run_before": 0.0214,
+   "pre_vol_spike": 0.838,
+   "reflected": "fresh",
+   "pre_volume_spike": false,
+   "anchor_trade_date": "2026-12-31",
+   "weight": 1.0,
+   "ref_close": 40.65,
    "ref_close_date": "2026-12-31",
    "entry_rule": "寫入日之後第一個交易日收盤（回填腳本只填一次）",
    "entry_close": null,
